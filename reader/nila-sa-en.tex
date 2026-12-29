@@ -1,13 +1,14 @@
-% Nilakantha's commentary on the Aryabhatiya. Compile with pdfLaTeX, three times.
+% Nilakantha's commentary on the Aryabhatiya: the English, and after it the Sanskrit. Compile with pdfLaTeX, three times.
 \pdfminorversion=7
-\documentclass[10pt]{article}
-\usepackage[a4paper,left=20mm,right=20mm,top=22mm,bottom=20mm,headheight=16pt,headsep=11pt,footskip=24pt]{geometry}
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=41mm,right=41mm,top=26mm,bottom=26mm,headheight=16pt,headsep=14pt,footskip=28pt]{geometry}
 \input{preamble}
-
+\WithSatrue
 \begin{document}
 \pagestyle{nila}
-\InputIfFileExists{front}{}{}
+\input{front}
 \input{body}
-\ifBoth\end{paracol}\fi
-\InputIfFileExists{backmatter}{}{}
+\input{notes}
+\input{formulas}
+\input{backmatter}
 \end{document}

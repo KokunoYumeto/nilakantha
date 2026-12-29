@@ -41,7 +41,29 @@ def with_notes(e, L):      # the English with marks for its notes, then the note
         j = max(j, a); out += e[a:j] + chr(0xE200 + k); a = j
     return out + e[a:], [t for j, t in M]
 def printed(p): n = int(p[1:]); return n - (0 if p[0] != 'G' or n <= 55 else 2 if n <= 87 else 4)
-NOTES = {}
+NOTES = {}; NB, FB = [], []      # the notes and the formulas in the order of the book, as they stand at its back (since 29 December 2026 there are no footnotes)
+def marks(p, a, b, e):      # the notes of a piece: they go to the back; what stays is a label at the right of the paragraph
+    L = [(e.find(w) if w else len(e), w, t) for n in range(a, b + 1) for w, t in NOTES.get('%s.%d' % (p, n), [])]
+    if not L: return ''
+    key = 'm%s.%d' % (p, a); n0, f0 = len(NB), len(FB)
+    for i, w, t in sorted(L, key=lambda x: x[0] if x[0] >= 0 else len(e)):
+        g = re.match(r'In today’s notation(?:, ([^:]*))?: ((?:\\\(.+?\\\)[,;]? ?)+)\.? ?(.*)$', t, re.S)
+        if g: FB.append((len(FB) + 1, key, p, note(g[2].strip().rstrip('.')), note(g[3]), en(g[1][0].upper() + g[1][1:] + ': ') if g[1] else ''))
+        else: NB.append((len(NB) + 1, key, p, en(w), note(t).replace('tatkālamadhyapariniṣṭhitalambaka', r'tatkālamadhya\-pariniṣṭhita\-lambaka')))      # the one word that is longer than the room at the end of its line
+    return r'\Mk{%s}{%d}{%d}{%d}{%d}' % (key, n0 + 1 if len(NB) > n0 else 0, len(NB) if len(NB) > n0 else 0, f0 + 1 if len(FB) > f0 else 0, len(FB) if len(FB) > f0 else 0)
+def verse_of(p):
+    v = U[p]['verses']; return en(titles.CHAPTERS[p[0]][0]) + (', ' + ('verse ' if len(v) == 1 else 'verses ') + ('%d' % v[0] if len(v) == 1 else '%d–%d' % (v[0], v[-1])) if v else '')
+def in_order(chap):      # the running heads, in the order of the pages
+    H = lambda k: (k, en(back.W.HEAD[k][0]), back.W.HEAD[k][1]); D = {c[0]: c for c in chap}; L = back.W.LAST; i = L.index('readings')
+    return [c for c in chap if c[0] not in L] + [H('notes'), H('formulas')] + [D.get(k, H(k)) for k in L[:i]] + [H('sanskrit')] + [('s-' + c[0], c[2], c[2]) for c in chap if c[0] in CH.values()] + [D.get(k, H(k)) for k in L[i:]]
+def back_lists():
+    for name, L, row in (('notes', NB, lambda x: r'\Nt{%d}{%s}{%s}{%s}' % (x[0], x[1], x[3], x[4])), ('formulas', FB, lambda x: r'\Ft{%d}{%s}{%s}{%s}{%s}' % (x[0], x[1], x[3], x[4], x[5]))):
+        o = [back.opening(name)]; last = None
+        for x in L:
+            if x[2] != last: last = x[2]; o.append(r'\NtHead{p%s}{%s}{%s}' % (last, verse_of(last), en(titles.T[last][0])))
+            o.append(row(x))
+        (SRC / (name + '.tex')).write_text('\n'.join(o) + '\n', encoding='utf-8', newline='\n')
+    print('notes', len(NB), 'formulas', len(FB))
 def body(rows):
     out = []; chap = []; seen = set(); page = [None]; cur = HD = None
     for p, a, b, k, e in rows:
@@ -55,15 +77,13 @@ def body(rows):
                 seen.add(p[0]); t = titles.CHAPTERS[p[0]]; key = CH[p[0]]; out.append(r'\HeadB{%s}{%s}{%s}{%s}{%s}{%s}' % (key, pdf(t[0]), en(t[0]), en(t[1]), t[2], t[3])); chap.append((key, en(t[0]), t[2]))
             v = u['verses']; te, ts = titles.T[p]; vs = '%d' % v[0] if len(v) == 1 else '%d–%d' % (v[0], v[-1]) if v else ''; key = 'p' + p
             out.append(r'\HeadC{%s}{%s}{%s}{%s}{%s}{%s}' % (key, pdf((vs + '. ' if vs else '') + te), ('Verse ' if len(v) == 1 else 'Verses ') + vs if v else '', en(te), ('आर्या ' if len(v) == 1 else 'आर्याः ') + vs.translate(DN) if v else '', ts)); by = 'G18' <= p <= 'G26'; chap.append((key, en(titles.CHAPTERS[p[0]][0]) + (', ' + ('verse ' if len(v) == 1 else 'verses ') + vs if v else '') + (' (Nārāyaṇa)' if by else ''), titles.CHAPTERS[p[0]][2] + (' ' + vs.translate(DN) if v else '') + (' (नारायणः)' if by else '')))
-        X = [x for x in u['items'] if a <= x['n'] <= b]; s = ''; me = ''; e, T = with_notes(e, [q for n in range(a, b + 1) for q in NOTES.get('%s.%d' % (p, n), [])]); e = en(e)
+        X = [x for x in u['items'] if a <= x['n'] <= b]; s = ''; me = ''; mk = marks(p, a, b, e); e = en(e)
         if k == 'v' and back.source(p, a, b): e += r' \Src{%s}' % en(back.source(p, a, b))
-        if k == 'a' and T: e = re.sub('[\uE200-\uE2FF]', '', e) + r'\footnotemark{}'; LATER = r'\footnotetext{%s}' % r'\par '.join(T)
-        else: e = re.sub('(?<=[\uE200-\uE2FF])(?=[\uE200-\uE2FF])', r'\\NoteSep{}', e); e = re.sub('[\uE200-\uE2FF]', lambda m: r'\Note{%s}' % T[ord(m[0]) - 0xE200], e); LATER = ''
         for x in X:
             if x['page'] != page[0]: page[0] = x['page']; n = printed(x['page']); s += r'\PrSa{%s}{%d}' % (x['page'], n); me = me or r'\PrEn{%s}{%d}' % (x['page'], n)
             s += sa(x['t'].replace('\n', '\uE000')).replace('\uE000', r'\\ ' if x['k'] in 'av' else ' ') + ' '
         s = s.strip(); lab = '%d' % a if a == b else '%d–%d' % (a, b)
-        out.append((r'\VerseA{%s%s}{%s}' if k == 'a' else r'\VerseQ{%s%s}{%s}' if k == 'v' else r'\Row{%s%s}{%s}') % (me, e, s) if not LATER else (r'\VerseN{%s%s}{%s}{%s}' % (me, e, s, LATER)))
+        out.append((r'\VerseA{%s%s}{%s}' if k == 'a' else r'\VerseQ{%s%s}{%s}' if k == 'v' else r'\Row{%s%s}{%s}') % (me + mk, e, s))
     return out, chap
 def write(name):
     if name == 'final' and (TR / 'notes.json').exists(): NOTES.update(json.load(open(TR / 'notes.json', encoding='utf-8')))
@@ -71,8 +91,8 @@ def write(name):
     at = [i for i, x in enumerate(T) if x.startswith('\\HeadB{')] + [len(T)]; assert at[0] == 0 and len(at) == 4
     for k in range(3): (SRC / ('body-%d.tex' % (k + 1))).write_text('\n'.join(T[at[k]:at[k + 1]]) + '\n', encoding='utf-8', newline='\n')
     (SRC / 'body.tex').write_text('% the text, one file for each chapter\n\\input{body-1}\n\\input{body-2}\n\\input{body-3}\n', encoding='utf-8', newline='\n')
-    back.build(SRC, chap, sys.modules[__name__]); (SRC / 'chapters.tex').write_text('\n'.join(r'\AddChapter{%s}{%s}{%s}' % c for c in chap) + '\n', encoding='utf-8', newline='\n')
-    files = [SRC / 'body-1.tex', SRC / 'body-2.tex', SRC / 'body-3.tex', SRC / 'chapters.tex', SRC / 'style.tex'] + [SRC / f for f in ('front.tex', 'backmatter.tex') if (SRC / f).exists()]; txt = ''.join(f.read_text(encoding='utf-8') for f in files)
+    back.build(SRC, chap, sys.modules[__name__]); back_lists(); (SRC / 'chapters.tex').write_text('\n'.join(r'\AddChapter{%s}{%s}{%s}' % c for c in in_order(chap)) + '\n', encoding='utf-8', newline='\n')
+    files = [SRC / 'body-1.tex', SRC / 'body-2.tex', SRC / 'body-3.tex', SRC / 'chapters.tex', SRC / 'style.tex'] + [SRC / f for f in ('front.tex', 'backmatter.tex', 'notes.tex', 'formulas.tex', 'sanskrit.tex') if (SRC / f).exists()]; txt = ''.join(f.read_text(encoding='utf-8') for f in files)
     have = set(re.findall('[^\x00-\x7f\u0900-\u097f]', txt)); C = [c for c in rc.C if c in have]; print('letters without a form:', ''.join(sorted(have - set(rc.C) - set('“”‘’–—…āēīōūñÑáéíóúàèìòùäëïöüçâêîôûĀĪŪṭḍ°·§×½¼¾')))); (SRC / 'chars.tex').write_text('\n'.join(r'\newunicodechar{%s}{\Uni{%04X}{%s}}' % (c, ord(c), rc.C[c]) for c in C) + '\n', encoding='utf-8', newline='\n')
     deva_tex.emit(files, SRC / 'sa-glyphs.tex')
 def run(which, n):

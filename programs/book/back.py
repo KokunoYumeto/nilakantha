@@ -30,6 +30,8 @@ def source(p, a, b, B=[]):      # what stands behind a quoted verse: the book an
         if how in ('named', 'own') and not X: return ''
         return n + (' ' + runs(X) if X else '')
     return ''
+OPENING = {}
+def opening(k): return OPENING[k]      # the title and the first words of the notes and of the formulas (make_book.py writes the two lists)
 def build(SRC, chap, m, both=True):
     en0, sa = m.en, m.sa
     def en(s):      # !..! Sanskrit words, ~address|text~ a link outside, @key{text} a link inside, {{G12.250}} a place: chapter and page of the print
@@ -38,25 +40,27 @@ def build(SRC, chap, m, both=True):
         s = re.sub(r'!([^!\s][^!]*)!', lambda x: keep(r'\SA{%s}' % sa(x[1])), s); s = re.sub(r'~([^|~]+)\|([^~]+)~', lambda x: keep(r'\href{%s}{%s}' % (x[1].replace('_', r'\_').replace('%', r'\%'), x[2])), s); s = re.sub(r'@(\w+)\{([^}]*)\}', lambda x: keep(r'\Go{%s}{%s}' % (x[1], x[2])), s); s = re.sub(r'\{\{(\w\d\d\.\d+)\}\}', lambda x: keep(to(x[1])), s)
         return re.sub('\uF000(.)\uF001', lambda x: K[ord(x[1]) - 0xF100], en0(s))
     to = place
-    F, P = [], []; only = (lambda k, x: r'\ifBoth ' + x + r'\fi' if k == 'readings' else x)      # both PDFs read the same files; the list of the readings belongs to the one with the Sanskrit
+    F, P = [], []; WITH = ('sanskrit', 'readings'); ORDER = ['notes', 'formulas'] + [y for x in W.LAST for y in (['sanskrit', x] if x == 'readings' else [x])]; only = (lambda k, x: r'\ifWithSa ' + x + r'\fi' if k in WITH else x)      # both PDFs read the same files; the Sanskrit and the list of the readings belong to one of them
     # ---- cover
-    F.append(r'''\thispagestyle{empty}\AtKey{cover}\bookmark[dest=cover,level=0]{%s}
-\Twin\RowC{\ENhead{\Series{\ifBoth SANSKRIT AND ENGLISH\else READING EDITION IN ENGLISH\fi}}\vskip 7mm\ENhead{\fontsize{21}{26}\selectfont\color{Ink}%s}\vskip 4pt\ENhead{\fontsize{12.5}{16}\selectfont\color{Ink}%s}}{\SAhead{\fontsize{11}{15}\selectfont\color{Ochre}%s}\vskip 5mm\SAhead{\fontsize{25}{38}\selectfont\color{Ink}%s}\SAhead{\fontsize{14}{21}\selectfont\color{Ink}%s}}\EndTwin\Rule\vskip 10pt''' % (W.COVER['outline'], en(W.COVER['title']), en(W.COVER['author']), sa(W.COVER['line_sa']), sa(W.COVER['title_sa']), sa(W.COVER['author_sa'])))
-    F.append(r'\noindent\hbox to\textwidth{\vtop{\vskip 0pt\hsize=\ifBoth 92mm\else 78mm\fi\ENset\fontsize{10.4}{13.8}\selectfont %s\par}\hfil\vtop{\vskip 0pt\hbox{\ifBoth\input{coverfig}\else\scalebox{.92}{\input{coverfig}}\fi}}}\vskip 9pt' % en(W.COVER['text']))
-    PARTS = [('about', *W.HEAD['about']), ('contents', *W.HEAD['contents']), ('ganita', 'Mathematics', 'गणितपादः'), ('kalakriya', 'The Reckoning of Time', 'कालक्रियापादः'), ('gola', 'The Sphere', 'गोलपादः')] + [(k, *W.HEAD[k]) for k in W.LAST if both or k != 'readings']
-    F += [only(k, r'\CRow{%s}{0}{%s}{%s}{0}' % (k, en(e), sa(a))) for k, e, a in PARTS]; F.append(r'\vfill\Rule\vskip 5pt{\ENset\sffamily\fontsize{9}{11.5}\selectfont\color{Ink}{\fontsize{8.4}{10.9}\selectfont\noindent\textbf{Earlier translations into English.} %s\par}\vskip 4pt\noindent Generated under the coordination of Floris Alderliefste\par\vskip 2pt\fontsize{7.6}{9.8}\selectfont\noindent %s\par}\clearpage' % (en(W.COVER['earlier']), en(W.COVER['work'])))
+    F.append(r'''\WideText\thispagestyle{empty}\AtKey{cover}\bookmark[dest=cover,level=0]{%s}
+\ENhead{\Series{\ifWithSa SANSKRIT AND ENGLISH\else READING EDITION IN ENGLISH\fi}}\vskip 9mm\SAhead{\fontsize{27}{40}\selectfont\color{Ink}%s}\SAhead{\fontsize{13.4}{21}\selectfont\color{Ink}%s}\vskip 5mm\ENhead{\fontsize{23}{28}\selectfont\color{Ink}%s}\vskip 4pt\ENhead{\fontsize{13}{17}\selectfont\color{Ink}%s}\vskip 5mm\Rule\vskip 6mm''' % (W.COVER['outline'], sa(W.COVER['title_sa']), sa(W.COVER['author_sa']), en(W.COVER['title']), en(W.COVER['author'])))
+    F.append(r'\noindent\hbox to\textwidth{\vtop{\vskip 0pt\hsize=84mm\ENset\fontsize{11}{15.4}\selectfont\raggedright %s\par}\hfil\vtop{\vskip 0pt\hbox{\scalebox{.96}{\input{coverfig}}}}}\vskip 7mm' % en(W.COVER['text']))
+    PARTS = [('about', *W.HEAD['about']), ('contents', *W.HEAD['contents']), ('ganita', 'Mathematics', 'गणितपादः'), ('kalakriya', 'The Reckoning of Time', 'कालक्रियापादः'), ('gola', 'The Sphere', 'गोलपादः')] + [(k, *W.HEAD[k]) for k in ORDER if both or k not in WITH]
+    F.append(r'\begin{multicols}{2}\raggedcolumns\textwidth\linewidth'); F += [only(k, r'\CRow{%s}{0}{%s}{%s}{0}' % (k, en(e), sa(a))) for k, e, a in PARTS]; F.append(r'\end{multicols}'); F.append(r'\vfill\Rule\vskip 6pt{\ENset\sffamily\fontsize{8.8}{11.8}\selectfont\color{Ink}\noindent\textbf{Earlier translations into English.} %s\par\vskip 5pt\noindent\textbf{Generated under the coordination of Floris Alderliefste.} %s\par}\clearpage' % (en(W.COVER['earlier']), en(W.COVER['work'])))
     title = lambda k, over, over_sa: r'\Ptitle{%s}{%s}{%s}{%s}{%s}{%s}' % (k, W.HEAD[k][0], over, W.HEAD[k][0], sa(over_sa), sa(W.HEAD[k][1]))
+    OPENING.update({k: title(k, 'AFTER THE TEXT', 'परिशिष्टम्') + '\n' + r'\Full{%s}' % en(t) for k, t in (('notes', W.NOTES_INTRO), ('formulas', W.FORMULAS_INTRO))})
     # ---- about, contents
-    F.append(title('about', 'BEFORE THE TEXT', 'उपक्रमः') + r'\TwoCol{%s}' % '\n'.join(r'\Par{%s%s}' % (r'\textbf{%s} ' % en(h) if h else '', en(t)) for h, t in W.ABOUT))
+    F.append(title('about', 'BEFORE THE TEXT', 'उपक्रमः') + r'%s' % '\n'.join(r'\Full{%s%s}' % (r'\textbf{%s} ' % en(h) if h else '', en(t)) for h, t in W.ABOUT))
     F.append(title('contents', 'BEFORE THE TEXT', 'उपक्रमः'))
     for p, u in U.items():
         if p[0] != (F[-1] if isinstance(F[-1], str) and len(F[-1]) == 1 else None) and p[1:] == '01': t = titles.CHAPTERS[p[0]]; F.append(r'\CRow{%s}{0}{\textcolor{Ink}{\textbf{%s}}}{\textcolor{Ink}{%s}}{5}' % (m.CH[p[0]], en(t[0]), sa(t[2])))
         v = u['verses']; vs = '%d' % v[0] if len(v) == 1 else '%d–%d' % (v[0], v[-1]) if v else ''; te, ts = titles.T[p]; F.append(r'\CRow{p%s}{5}{%s%s}{%s%s}{0}' % (p, vs + '. ' if vs else '', en(te), sa(vs.translate(DN)) + '. ' if vs else '', sa(ts)))
-    F += [only(k, r'\CRow{%s}{0}{%s}{%s}{%d}' % (k, en(W.HEAD[k][0]), sa(W.HEAD[k][1]), 5 if i == 0 else 0)) for i, k in enumerate(k for k in W.LAST if both or k != 'readings')]
-    F.append(r'\clearpage')
-    N = iter(range(1, 20)); app = lambda k: (lambda n: title(k, 'APPENDIX\\quad /\\quad ' + (r'\ifBoth %d\else %d\fi' % (n, n - 1) if k in W.LAST[W.LAST.index('readings') + 1:] else str(n)), 'परिशिष्टम् %s' % str(n).translate(DN)))(next(N))
+    F += [only(k, r'\CRow{%s}{0}{%s}{%s}{%d}' % (k, en(W.HEAD[k][0]), sa(W.HEAD[k][1]), 5 if i == 0 else 0)) for i, k in enumerate(k for k in ORDER if both or k not in WITH)]
+    F.append(r'\clearpage\restoregeometry')
+    (SRC / 'sanskrit.tex').write_text(title('sanskrit', 'THE ORIGINAL', 'मूलम्') + '\n' + r'\Full{%s}\Santrue\input{body-1}\input{body-2}\input{body-3}\Sanfalse' % en(W.SANSKRIT_INTRO) + '\n', encoding='utf-8', newline='\n')
+    N = iter(range(1, 20)); app = lambda k: (lambda n: title(k, 'APPENDIX\\quad /\\quad ' + (r'\ifWithSa %d\else %d\fi' % (n, n - 1) if k in W.LAST[W.LAST.index('readings') + 1:] else str(n)), 'परिशिष्टम् %s' % str(n).translate(DN)))(next(N))
     # ---- glossary
-    P.append(app('words') + '\n'.join(r'\Full{%s}' % en(x) for x in W.WORDS_INTRO)); rows = nw = 0; last = None
+    P.append(r'\WideText'); P.append(app('words') + '\n'.join(r'\Full{%s}' % en(x) for x in W.WORDS_INTRO)); rows = nw = 0; last = None
     for x in GL.words():      # the words of his world, with what the old authors say
         if x['sect'] != last: last = x['sect']; P.append(r'\GGroup{%s}' % en(GL.SECT[last]))
         P.append(r'\Wd{%s}{%s}{%s}{%s}' % (sa(x['deva']), breaks(en0(x['lat'].replace(', the four-faced one', ''))), en(x['en']), en(x['what'])))
@@ -94,7 +98,7 @@ def build(SRC, chap, m, both=True):
             assert n, keys; P.append(r'\Bk{%s}{%s}{%s: %s.}' % (en(name), en(what), '1 verse' if n == 1 else '%d verses' % n, ', '.join(out)))
     left = {k: sum(b - a + 1 for p, a, b, pl in v) for k, v in D.items() if k not in used}; print('quoted books without a line:', left)
     # ---- Madhava's Sines
-    M = json.load(open(TR / 'madhava.json', encoding='utf-8')); P.append(app('sines') + r'\Full{%s}\begin{center}\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{5pt}\ENset\fontsize{9.4}{12.4}\selectfont\scalebox{\ifBoth 1\else .875\fi}{\begin{tabular}{@{}rrllrrrr@{}}\toprule & arc & & & minutes & seconds & thirds & difference\\\midrule' % en(W.SINES_INTRO))
+    M = json.load(open(TR / 'madhava.json', encoding='utf-8')); P.append(app('sines') + r'\Full{%s}\begin{center}\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{5pt}\ENset\fontsize{9.4}{12.4}\selectfont\scalebox{1}{\begin{tabular}{@{}rrllrrrr@{}}\toprule & arc & & & minutes & seconds & thirds & difference\\\midrule' % en(W.SINES_INTRO))
     for n, w, l, a, b, c, ex, d in M: k = n * 225; P.append(r'%d & $%d^\circ%s$ & \SA{%s} & \emph{%s} & %d & %d & %d & $%s$\\' % (n, k // 60, "%d'" % (k % 60) if k % 60 else '', sa(w), en0(lat(w)), a, b, c, ('%+.2f' % float(d))))
     P.append(r'\bottomrule\end{tabular}}\end{center}')
     # ---- the eclipses and the planets, calculated again
@@ -109,7 +113,7 @@ def build(SRC, chap, m, both=True):
         n, who = x; pg, t = (older.KAYE if who == 'K' else older.RODET)[n]; P.append(r'\Old{%d}{%s}{(%s)}{%s}' % (n, en(re.sub(r'« ?| ?»', lambda z: '“' if '«' in z[0] else '”', t)), en('Kaye 1908, p. %d' % pg if who == 'K' else 'Rodet 1879, p. %d' % pg), en(ours(n))))
     # ---- readings
     if both:
-        P.append(r'\ifBoth' + '\n' + app('readings') + '\n'.join(r'\Full{%s}' % en(x) for x in W.READINGS_INTRO)); R = readings.rows(list(U.values())); R = [r for r in R if r[3] != 'reference']
+        P.append(r'\ifWithSa\input{sanskrit}' + '\n' + app('readings') + '\n'.join(r'\Full{%s}' % en(x) for x in W.READINGS_INTRO)); R = readings.rows(list(U.values())); R = [r for r in R if r[3] != 'reference']
         for c in 'GKL':
             out = []; last = None
             for p, n, page, k, new, old in R:

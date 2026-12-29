@@ -1,8 +1,10 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 490 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 352 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 868 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 572 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
+
+The English stands first, whole, in one column and without footnotes; Āryabhaṭa's verses stand in it in Sanskrit too. After it come the notes, his rules in today's notation, and the glossary, and then the whole Sanskrit text. A small label beside a paragraph leads to its notes and formulas, and the page numbers of the print, in the left margin, lead from the English to the Sanskrit and back. (Until 29 December 2026 the two languages stood side by side, with notes at the foot of the page. That was hard to read.)
 
 **Earlier translations.** Āryabhaṭa's verses have long been in English: the mathematics since G. R. Kaye (1908), the whole *Āryabhaṭīya* since P. C. Sengupta (1927) and W. E. Clark (1930), and with the old commentators at hand since K. S. Shukla and K. V. Sarma (1976); an English version with Parameśvara's commentary, made by AI from the edition of 1874, stands in [Source Library](https://sourcelibrary.org/book/aryabhatiya-with-the-bhatadipika-commentary-aryabhata). Of Nīlakaṇṭha's commentary we know of no older translation of the whole. Parts have been translated: by K. Ramasubramanian and M. D. Srinivas (2010) from what he says about roots, the circumference, and the endless series; by K. Mahesh, D. G. Sooryanarayan, and K. Ramasubramanian (2021) proofs in which figures are cut apart; by Kim Plofker (2007) a part of the proof for the sum of cubes. When our English was finished, every verse was read beside Clark and beside Shukla and Sarma, and the passages of 2010 beside ours. They agree nearly everywhere; notes in the book say where Nīlakaṇṭha reads or explains a verse differently. The translations of 1927, 2007, and 2021 we could not compare, because we had no readable copy, and that of Source Library we have not compared yet.
 
@@ -52,7 +54,7 @@ The translator did not have the earlier translations; what comparing them gave i
 | `text/` | The pages as they stand in the print, line by line. `# ` marks a verse of Āryabhaṭa, `> ` a verse that is quoted, `¶` a new paragraph. In `(X?Y)` the manuscripts have X and the editors propose Y; what stands alone in brackets they supplied. |
 | `reading/` | How the Sanskrit was read. |
 | `translation-20261228/` | How the English was made. |
-| `reader/` | The LaTeX of the two books, `nila-sa-en.tex` and `nila-en.tex`, for pdfLaTeX. The Devanagari is drawn from `sa-glyphs.tex`, so no font for it is needed. |
+| `reader/` | The LaTeX of the two books, `nila-sa-en.tex` and `nila-en.tex`, for pdfLaTeX. `page.tex` has the layout. The Devanagari is drawn from `sa-glyphs.tex`, so no font for it is needed. |
 | `programs/` | The programs, with their data. |
 
 ## Please check us
