@@ -56,7 +56,7 @@ We know of no older translation of the whole commentary into any language. Parts
 
 Nobody behind this edition is an expert on Sanskrit or on Indian astronomy. It was made by a person who checks whether things make sense, and by AI models that know something about both. If you know these texts and see something that is wrong, a word that should be chosen differently, or a better way to do all this, please tell us in an [issue](https://github.com/KokunoYumeto/nilakantha/issues). A line is enough, and it need not be polite.
 
-The glossary above all can be checked piece by piece: `glossary.tsv` has each word with our English, `quotations.tsv` the old sentences on which the choice of the loaded words rests. It is not a list for this book alone. The same words occur in [Brahmagupta’s two books](https://github.com/KokunoYumeto/brahmagupta), and [our common glossary](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/glossaries) sets the lists of all our books side by side.
+The glossary above all can be checked piece by piece: `glossary.tsv` has each word with our English, `quotations.tsv` the old sentences on which the choice of the loaded words rests. It is not a list for this book alone. The same words occur in [Brahmagupta’s two books](https://github.com/KokunoYumeto/brahmagupta), and [this page](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/sanskrit.md) shows them side by side, with the reason where the English differs.
 
 ## To translate the book into another language
 
