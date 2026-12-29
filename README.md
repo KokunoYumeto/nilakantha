@@ -1,5 +1,7 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
+> **The English is being redone (since 29 December 2026).** The first version was made by GPT-6.2 Sol, from instructions of ours that let it speak freely, and we then corrected it word by word. That is not enough. In places it is freer than the Sanskrit allows, and its astronomical terms (epicycle, eccentric, anomaly, node, latitude, six o'clock circle, and others) are those of Greek and Latin astronomy, although Nīlakaṇṭha explains his own. The glossary is being made again from the explanations of the old astronomers, and the whole translation is being gone through again with the Sanskrit. The Sanskrit text is not affected. [More about this](SOURCES_NOT_USED.md).
+
 [PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 870 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 574 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
@@ -36,7 +38,7 @@ At two places in the first chapter something is lost, in the manuscripts too: at
 
 The translator did not have the earlier translations; what comparing them gave is said at the top of this page and in the book.
 
-**Sources we do not use.** Monier-Williams's Sanskrit dictionary, Max Müller's *Ṛgveda*, the *Sūryasiddhānta* of Burgess and Whitney, and Kaye's writings on Indian mathematics are famous, and they are not used here, nor what later books took over from them. Their authors worked to replace the religion of the people whose texts they translated, or bent the evidence toward a result they wanted. [The reasons, in their own words and with the pages](SOURCES_NOT_USED.md).
+**Sources we do not use.** Monier-Williams's Sanskrit dictionary, Max Müller's *Ṛgveda*, Whitney's notes on the *Sūryasiddhānta* (1860), and Kaye's writings on Indian mathematics are famous, and they are not used here, nor what later books took over from them. Their authors worked to replace the religion of the people whose texts they translated, or bent the evidence toward a result they wanted. [The reasons, in their own words and with the pages](SOURCES_NOT_USED.md).
 
 ## The files
 
