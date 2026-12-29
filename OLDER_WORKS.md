@@ -13,7 +13,7 @@ The quotations were read on the printed pages.
 
 ## A correction in this edition
 
-In the first version, the words *satyāṃ devatām* in Āryabhaṭa's verse (at G01.20) were translated “the only true god.” The Sanskrit says that the deity is real; “only” does not stand there. This and the other corrections are listed in [`glossary/changes.tsv`](glossary/changes.tsv), and the Sanskrit sentences on which the English of the cultural words rests in [`glossary/witnesses.tsv`](glossary/witnesses.tsv).
+On 29 December 2026 a revision by Claude Opus 5.6 put “the only true god” for the words *satyāṃ devatām* in Āryabhaṭa's verse (at G01.20); the translation before it had “the truest divinity.” The Sanskrit says that the deity is real; “only” does not stand there. It was corrected on the same day. This and the other corrections are listed in [`glossary/changes.tsv`](glossary/changes.tsv), and the Sanskrit sentences on which the English of the cultural words rests in [`glossary/witnesses.tsv`](glossary/witnesses.tsv).
 
 ## Changes to this page
 

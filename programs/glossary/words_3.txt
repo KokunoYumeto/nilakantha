@@ -68,7 +68,7 @@ W Manu ¦ 2.170 ¦ g_manusmRti ¦ tatrāsya mātā sāvitrī pitā tv ācārya u
 E Sāvitrī, a name.
 
 ## svādhyāya, vedāṅga, rahasya | स्वाध्याय, वेदाङ्ग, रहस्य | what a pupil learns
-W Patañjali ¦ Mahābhāṣya, Paspaśā ¦ g_pataJjali-vyAkaraNamahAbhASya ¦ brāhmaṇena niṣkāraṇaḥ dharmaḥ ṣaḍaṅgaḥ vedaḥ adhyeyaḥ jñeyaḥ iti ¦ a Brahmin has to study and to know the Veda with its six limbs, as what is right, and without asking for a further reason
+W Patañjali ¦ Mahābhāṣya, Paspaśā ¦ g_pataJjali-vyAkaraNamahAbhASya ¦ brāhmaṇena niṣkāraṇaḥ dharmaḥ ṣaḍaṅgaḥ vedaḥ adhyeyaḥ jñeyaḥ iti ¦ a Brahmin has to study and to know the Veda with its six limbs, as his dharma, and without asking for a further reason
 W the Śikṣā, quoted in the Vācaspatya ¦ vedāṅga ¦ scan: Vācaspatya, p. 4967 ¦ chandaḥ pādau tu vedasya hastau kalpo'tha paṭhyate / jyotiṣāmayanaṃ cakṣurniruktaṃ śrotramucyate / śikṣā ghrāṇaṃ tu vedasya mukhaṃ vyākaraṇaṃ smṛtam ¦ meter is the feet of the Veda, the books on the rites its hands, the science of the stars its eyes, the explaining of words its ears, phonetics its nose, and grammar its mouth
 W Medhātithi ¦ on Manu 2.140 ¦ scan: Manu with six commentaries, 1886, p. 204 ¦ rahasyamupaniṣadaḥ ¦ "what is taught in private": the Upaniṣads
 W Medhātithi ¦ on Manu 4.98 ¦ scan: Manu with six commentaries, 1886, p. 504 ¦ chandāṃsi mantrabrāhmaṇasamudāyātmakān vedān paṭhet ¦ "the meters": the Vedas, which are made up of the mantras and the Brāhmaṇas

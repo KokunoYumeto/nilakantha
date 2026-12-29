@@ -56,10 +56,10 @@ E the Purāṇas, the name of a class of books, at the first place "the old acco
 
 ## mantra, vidhi, arthavāda | मन्त्र, विधि, अर्थवाद | three kinds of sentences in the Veda
 W Yāska ¦ Nirukta 7.12 ¦ g_yAska-nirukta ¦ mantrā.mananāt ¦ mantra: from thinking
-W Śabara ¦ Mīmāṃsāsūtra 1.1.2 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ codaneti kriyāyāḥ pravartakaṃ vacanam āhuḥ ¦ they call it a command: a sentence that makes one act
-W Jaimini ¦ Mīmāṃsāsūtra 1.2.7 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ vidhinā tv ekavākyatvāt stutyarthena vidhīnāṃ syuḥ ¦ since they form one sentence with a command, they are there to praise what is commanded
-E mantra, a name, with this note; vidhi: a command to do something, a rule; arthavāda: words of praise.
-X "injunction", "Vedic formulas".
+W Śabara ¦ Mīmāṃsāsūtra 1.1.2 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ codaneti kriyāyāḥ pravartakaṃ vacanam āhuḥ ¦ that is what they call a sentence that makes one act
+W Jaimini ¦ Mīmāṃsāsūtra 1.2.7 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ vidhinā tv ekavākyatvāt stutyarthena vidhīnāṃ syuḥ ¦ since they form one sentence with an instruction, they are there to praise what it tells one to do
+E mantra, a name, with this note; vidhi: an instruction to do something, a rule; arthavāda: words of praise.
+X "injunction", "Vedic formulas"; "command", as this book had it until the evening of 29 December: a command needs somebody who commands, and for Mīmāṃsā the Veda was made by nobody.
 
 ## upāsana, sandhyā | उपासन, सन्ध्या | keeping the mind on something; where day and night meet
 W Śaṅkara ¦ on Taittirīya 1.3 ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ upāsanaṃ ca yathāśāstraṃ tulyapratyayasantatir asaṅkīrṇā cātatpratyayaiḥ ¦ upāsana is an unbroken flow of one and the same thought, as the teaching gives it, with no other thought mixed in
@@ -98,12 +98,12 @@ W Yāska ¦ Nirukta 1.4 ¦ g_yAska-nirukta ¦ ācāryaḥ.kasmād.ācārya.ācā
 W Manu ¦ 2.140 ¦ g_manusmRti ¦ upanīya tu yaḥ śiṣyaṃ vedam adhyāpayed dvijaḥ / sakalpaṃ sarahasyaṃ ca tam ācāryaṃ pracakṣate ¦ the twice-born who takes a pupil in and teaches him the Veda, with its rites and with the Upaniṣads, is called an ācārya
 E teacher; for Āryabhaṭa: the master, the teacher.
 
-## dharma; sukṛta, puṇya; pāpa | धर्म; सुकृत, पुण्य; पाप | what is right and does good; the good and the wrong one has done
+## dharma; sukṛta, puṇya; pāpa | धर्म; सुकृत, पुण्य; पाप | what does good; the good and the bad one has done
 W Śabara ¦ Mīmāṃsāsūtra 1.1.2 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ ya eva śreyaskaraḥ, sa eva dharmaśabdenocyate ¦ just what brings about the better is called by the word dharma
 W Amara ¦ 1.4.24 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ syāddharmamastriyāṃ puṇyaśreyasī sukṛtaṃ vṛṣaḥ ¦ dharma, puṇya, śreyas, sukṛta: one meaning
 W Nīlakaṇṭha himself ¦ on 3.9, K07.6 ¦ nilakantha ¦ tiraścāṃ manuṣyāṇāṃ ca vīryotkarṣo dharmotkarṣaśca utsarpiṇyākhyāvasthā ¦ when the strength and the dharma of animals and of people grow, that state is called the rise
-E dharma: what is right; dharmasūtra: the rules on what is right; sukṛta: the good one has done; puṇya: good, what does good; pāpa: wrong, one who does wrong.
-X "righteous", "merit".
+E dharma: what does good; dharmasūtra: the rules on what does good; sukṛta: the good one has done; puṇya: good, what does good; pāpa: bad, what is bad.
+X "righteous", "merit"; "what is right", as this book had it until the evening of 29 December: none of the old authors quoted here says it.
 
 ## karman, yajña, kratu, soma | कर्मन्, यज्ञ, क्रतु, सोम | rites and offerings
 W Śaṅkara ¦ on Bṛhadāraṇyaka 1.4.16 ¦ g_bRhadAraNyakopaniSadkANva-recension-comm ¦ yāgo devatāmuddiśya svatvaparityāgaḥ, sa eva parityāgaḥ, sa eva āsecanādhiko homaḥ ¦ an offering is giving up what is one's own, with a god in mind; the same with pouring into the fire is a homa

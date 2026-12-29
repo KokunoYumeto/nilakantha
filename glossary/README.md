@@ -20,7 +20,7 @@ On the evening of 29 December the words were also held against each other, as on
 
 Of the quotations, 140 were found letter for letter in the text by a program, and 87 were read on the page of a print. The digital texts are those of the Göttingen Register of Electronic Texts in Indian Languages (GRETIL), of the Sanskrit Wikisource, and of the Cologne Digital Sanskrit Dictionaries.
 
-This list was made after the translation, on 29 December 2026, and not before it, as it should have been. For one day the book stood here with words of our own, such as "the shining ones" for the gods and "the elder ones" for the asuras. No commentator supports them. `changes.tsv` shows where they stood.
+This list was made after the translation, on 29 December 2026, and not before it, as it should have been. For one day the book stood here with words of our own, such as "the shining ones" for the gods and "the elder ones" for the asuras. Shining is one of the four origins that Yāska names for *deva*; the word itself means the gods. `changes.tsv` shows where they stood.
 
 We did not reach these commentaries: Yallaya and Raghunātharāja on the *Āryabhaṭīya*, Śaṅkaranārāyaṇa on the *Laghubhāskarīya*, Śrīdhara on the *Viṣṇupurāṇa*, Rāmānuja's *Śrībhāṣya*, and Kumārila's *Tantravārttika*. If you have them, or know Sanskrit and see that something here is wrong or one-sided, please tell us in an [issue](https://github.com/KokunoYumeto/nilakantha/issues).
 

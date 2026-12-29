@@ -33,7 +33,7 @@ W Śaṅkara ¦ on Bṛhadāraṇyaka 1.4.1 ¦ g_bRhadAraNyakopaniSadkANva-recen
 W Medhātithi ¦ on Manu 1.9 ¦ scan: Manu with six commentaries, 1886, p. 17 ¦ brahmā hiraṇyagarbha eva ¦ Brahmā is the golden embryo
 W Medhātithi ¦ on Manu 1.9 ¦ scan: Manu with six commentaries, 1886, p. 17 ¦ kathaṃ tarhi svayaṃ jajñe svayaṃbhūtaśca tatra brahmocyate. naiṣa doṣaḥ. pitṛnāmnā putro vyapadiśyate. ātmā jajña ātmana iti ¦ how then is he born, and yet called the Self-existent? There is nothing wrong with that. The son is called by the father’s name: "the self was born of the self"
 W Kullūka ¦ on Manu 1.9 ¦ scan: Manu with six commentaries, 1886, p. 17 ¦ svayaṃ paramātmaiva hiraṇyagarbharūpatayā prādurbhūtaḥ ¦ the highest self itself came to light in the form of the golden embryo
-W Viṣṇupurāṇa ¦ 1.3.3-4 ¦ g_viSNupurANa-crit ¦ nārāyaṇākhyo bhagavān brahmā lokapitāmahaḥ // ViP_1,3.3 utpannaḥ procyate vidvan nitya evopacārataḥ ¦ Brahmā, who is called Nārāyaṇa, the grandfather of the world, is said to have arisen, wise one, but only in a manner of speaking; he is everlasting
+W Viṣṇupurāṇa ¦ 1.3.3-4 ¦ g_viSNupurANa-crit ¦ nārāyaṇākhyo bhagavān brahmā lokapitāmahaḥ // ViP_1,3.3 utpannaḥ procyate vidvan nitya evopacārataḥ ¦ Brahmā, who is called Nārāyaṇa, the grandfather of the world, is said to have arisen, wise one, but only in a manner of speaking; he is eternal
 W Viṣṇupurāṇa ¦ 1.3.5 ¦ g_viSNupurANa-crit ¦ nijena tasya mānena āyur varṣaśataṃ smṛtam ¦ by his own measure his life is said to be a hundred years
 W Medhātithi ¦ on Manu 1.10 ¦ scan: Manu with six commentaries, 1886, p. 18 ¦ brahmā nārāyaṇo maheśvara ityeka evārthaḥ ¦ Brahmā, Nārāyaṇa, Maheśvara: it is one and the same
 W Bhāskara I ¦ on 2.1, G01.46 ¦ bhaskara ¦ sarvāsāṃ devatānāṃ pradhānatamo brahmā ¦ Brahmā is the first in rank of all the gods
@@ -75,7 +75,7 @@ W Bhāskara I ¦ on 1.1, A01.60 ¦ bhaskara ¦ atastāṃ paramātmanaḥ kāra�
 W Bhāskara I ¦ on 1.1, A01.34 ¦ bhaskara ¦ atha kathaṃ kaḥ śabdaḥ pulliṅgaḥ, satyā devatā strīliṅgaḥ, paraṃ brahma napuṃsakaliṅgaḥ ? tairbhinnaliṅgairekaṃ vastvabhidhīyate ¦ but why is the word Ka masculine, "the real deity" feminine, and "the highest brahman" neuter? With these words of different gender one thing is named
 W Bhāskara I ¦ on 1.1, A01.22-23 ¦ bhaskara ¦ athavā asau bhagavān prajāpatirviśvarūpaḥ ¦ or: Prajāpati has everything for its form; and so it can be one and many at once
 E the deity that is real; devatāprasāda: the kindness of the deity.
-X "the only true god", as this book had it until the evening of 29 December: that is the English of John 17:3 and has nothing to do with this verse; "the truest divinity".
+X "the only true god", put there by the revision of 29 December 2026 and taken out on the same day: "only" does not stand in the Sanskrit; "the truest divinity", as in the first translation.
 
 ## prasāda, devatāprasāda | प्रसाद, देवताप्रसाद | a clear mind, and kindness
 W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā, on 4.49 ¦ scan: Sarma 1977, p. 2 ¦ devatāprasādo mativaimalyahetureva. na ca punaḥ brahmā ādityo vā svayamevāgatya upadiśet ¦ the prasāda of the god is only the cause of the clearness of the mind. Nor would Brahmā or the Sun come himself and teach

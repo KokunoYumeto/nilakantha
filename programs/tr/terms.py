@@ -113,7 +113,7 @@ TERMS = [
  ('Series and the grinding', [
   ('श्रेढी; गच्छ, पद; आदि, मुख; चय, उत्तर; अन्त्यधन; मध्यधन; सर्वधन', 'series; number of terms; first term; common difference; last term; middle term; sum of all terms', ''),
   ('चितिघन; वर्गचितिघन; घनचितिघन; चितिवर्ग', 'the pile; the pile of squares; the pile of cubes; the square of the pile', 'चिति is a pile of bricks in layers. The word चितिवर्ग means the square of 1 + 2 + 3 + ...'),
-  ('कुट्टाकार; अग्र; अधिकाग्र, ऊनाग्र', 'the grinding; remainder; the greater remainder, the smaller remainder', 'Note at its first place: usually called pulverizer, after Colebrooke, 1817.'),
+  ('कुट्टाकार; अग्र; अधिकाग्र, ऊनाग्र', 'the grinding; remainder; the greater remainder, the smaller remainder', 'Note at its first place: crushing to small pieces. Not "pulverizer".'),
   ('अपवर्तन; दृढ', 'reduction; reduced', 'दृढ is firm: nothing divides both any more.'),
   ('मति; वल्ली', 'the number thought of; creeper', 'The creeper is the column of quotients, one hanging below the other.')]),
  ('Time', [
