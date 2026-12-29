@@ -1,6 +1,6 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-> **The English is being redone (since 29 December 2026).** The first version was made by GPT-6.2 Sol, from instructions of ours that let it speak freely, and we then corrected it word by word. That is not enough. In places it is freer than the Sanskrit allows, and its astronomical terms (epicycle, eccentric, anomaly, node, latitude, six o'clock circle, and others) are those of Greek and Latin astronomy, although Nīlakaṇṭha explains his own. The glossary is being made again from the explanations of the old astronomers, and the whole translation is being gone through again with the Sanskrit. The Sanskrit text is not affected. [More about this](SOURCES_NOT_USED.md).
+> **The English is under revision (since 29 December 2026).** The first version was made by GPT-6.2 Sol and is in places freer than the Sanskrit. It is being checked sentence by sentence against the Sanskrit. The Sanskrit text is not affected.
 
 [PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 870 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 574 pages
 
@@ -38,7 +38,7 @@ At two places in the first chapter something is lost, in the manuscripts too: at
 
 The translator did not have the earlier translations; what comparing them gave is said at the top of this page and in the book.
 
-**Sources we do not use.** Monier-Williams's Sanskrit dictionary, Max Müller's *Ṛgveda*, Whitney's notes on the *Sūryasiddhānta* (1860), and Kaye's writings on Indian mathematics are famous, and they are not used here, nor what later books took over from them. Their authors worked to replace the religion of the people whose texts they translated, or bent the evidence toward a result they wanted. [The reasons, in their own words and with the pages](SOURCES_NOT_USED.md).
+**Older dictionaries and translations.** For some of them the authors state an aim that bears on how they translated. They are not taken as an authority here; their renderings are checked against the Sanskrit like any others. [Which works, and what their authors say](OLDER_WORKS.md).
 
 ## The files
 
@@ -54,7 +54,7 @@ The translator did not have the earlier translations; what comparing them gave i
 | `observations.tsv` | What Parameśvara and Nīlakaṇṭha saw in the sky, beside today’s calculation. The program is `programs/tr/sky.py`. |
 | `madhava-24-sines.tsv` | Mādhava's 24 Sines: the words, the numbers in them, and the exact values. |
 | `readings.tsv` | The readings of the editors and of the manuscripts. |
-| `SOURCES_NOT_USED.md` | Famous old books on these texts that are not used here, each with the reason and the page. |
+| `OLDER_WORKS.md` | Older dictionaries and translations: how far we rely on them, with the pages. |
 | `text/` | The pages as they stand in the print, line by line. `# ` marks a verse of Āryabhaṭa, `> ` a verse that is quoted, `¶` a new paragraph. In `(X?Y)` the manuscripts have X and the editors propose Y; what stands alone in brackets they supplied. |
 | `reading/` | How the Sanskrit was read. |
 | `translation-20261228/` | How the English was made. |
