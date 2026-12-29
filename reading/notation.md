@@ -9,7 +9,7 @@ THE PAGE
 THE TEXT
 5. Copy every letter as it is printed. Nothing is corrected, completed, joined or separated. The spaces are those of the print. A hyphen at the end of a line stays: `-`.
 6. Round brackets in the text are printed there by the editor; copy them with everything in them: `(न)`, `(ने?हृते)`.
-7. Nasals as printed: the point ं stays a point, ङ् ञ् ण् न् म् before a consonant stay letters. For ळ write ल everywhere (the print has ल in two shapes and ळ in words like गोळ; the edition has one letter). The sign ऽ, the strokes । and ॥, commas, quotation marks and dashes are copied. Figures in Devanagari stay in Devanagari.
+7. Nasals as printed: the point ं stays a point, ङ् ञ् ण् न् म् before a consonant stay letters. For ळ write ल everywhere (the print has ल in two shapes and ळ in words like गोळ; the edition has one letter). Exception, put in on 28 December: नाळस्य and विरळा on G055, line 14, where ळ is the digit 9 in Mādhava's Sines. The sign ऽ, the strokes । and ॥, commas, quotation marks and dashes are copied. Figures in Devanagari stay in Devanagari.
 8. Āryabhaṭa's numbers in syllables, such as मखि भखि फखि धकि, are copied as printed, however strange they look.
 
 LOOK TWICE AT

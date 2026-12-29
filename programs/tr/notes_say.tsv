@@ -1,0 +1,905 @@
+# place	kind	words of the remark	text, y or -	words it hangs on      (written by choose.py)
+G01.1	term	श्रीः	y	
+G01.4	term	सोमसुत्वन्	y	
+G01.7	term	ब्रह्म	y	
+G01.8	term	वाक्	y	
+G01.8	term	अज	y	
+G01.8	term	क्षपाकृत्	y	
+G01.9	term	कल्प	y	
+G01.9	term	वैवस्वताख्यसप्तममन्वन्तरे	y	
+G01.9	term	चतुर्युगे कल्यादितः	y	
+G01.9	term	ज्योतिःशास्त्राणि	-	
+G01.10	term	आर्या	y	
+G01.18	term	मङ्गलाचरण	-	
+G01.20	term	कम्	y	
+G01.20	term	सत्यां देवताम्	-	
+G01.20	term	परं ब्रह्म	y	
+G01.25	term	भूतात्मा	-	
+G01.27	term	चतुर्मुखः	y	
+G01.31	term	पुराणम्	y	
+G01.35	term	स्वयम्भू	y	
+G01.35	term	द्विजन्मनाम्	y	
+G01.35	term	वेदाङ्गम्	y	
+G01.35	term	ब्रह्म	y	
+G01.47	term	सुकृतम्	-	
+G01.47	term	प्रतिकञ्चुकम्	y	
+G01.64	term	भावे वा ल्युट्	y	
+G03.1	term	परिकर्मचतुष्टयम्	y	
+G04.3	term	अन्त्याङ्कः	y	
+G04.22	formula	यावति फले गृहीते तदधस्तनात् तत्फलवर्गशोधनं कर्तुं शक्यं तावदेव फलं ग्राह्यम्	y	
+G04.35	term	वर्गाक्षराणि; अवर्गाक्षराणि	y	
+G04.40	term	कटपयादित्वम्	y	
+G04.44	doubt	वर्गाक्षरैरेव ... ख्युघृ इत्यादिभिः	y	
+G04.50	term	प्लुताः	y	
+G04.60	term	परार्धः	y	
+G04.86	formula	गुण्यगुणकाराङ्कयोः स्थानैक्यमेकोनम्	y	
+G04.87	term	कवाटद्वयसन्धिन्यायः	y	
+G04.106	term	रूपविभागः	y	
+G04.126	formula	खण्डद्वयस्याभिहतिर्द्विनिघ्नी तत्खण्डवर्गैक्ययुता कृतिः	y	
+G04.199	formula	शून्यात् प्रभृत्येकादिद्विचयं श्रेढीफलमेव	y	
+G04.211	formula	वर्गेण महतेष्टेन हताच्छेदांशयोर्वधात् पदं गुणपदक्षुण्णच्छिद्भक्तम्	y	
+G04.221	formula	द्व्यादिगुणोत्तरराशीनां वर्गा द्व्यादिवर्गगुणोत्तराः	-	
+G04.240	term	खण्डगुणन	y	
+G04.245	formula	वर्गीकृतयोः संवर्गे संवर्गे वर्गीकृते च तुल्यमेव फलम्	-	
+G04.274	formula	त्रयाणां घातः स तावानेव स्याद् यावांस्त्रिष्वप्येकैको राशिरितराभ्यासावृत्तः	-	
+G04.281	formula	गुणद्वयस्य संवर्गो भागहारद्वयस्य च	y	
+G04.283	term	अंशीभूता करणी	y	
+G04.288	term	भागानुबन्धभागापवाहयोः	y	
+G04.291	formula	गुणपदक्षुण्णच्छिद्भक्तम्	-	
+G04.305	formula	स्वत्र्यंशं त्र्यंशचतुरंशं च युक्त्वा त्र्यंशतुरीयचतुस्त्रिंशांशे ततस्त्यक्ते	y	
+G04.309	term	क्रतौ शालादिकर्मणि	y	
+G04.311	term	भगवान्	-	
+G04.323	formula	तत्फलवर्गं क्षिप्त्वांशीभूतं च तत्फलं पूर्वमूलात् त्याज्यम्	y	
+G04.327	formula	व्येकपदघ्नचयो मुखयुक् स्यादन्त्यधनम्	y	
+G04.335	term	वर्गगतिः	y	
+G04.335	formula	द्विगुणेन मूलेन समा र्वगगतिर्	y	
+G04.344	term	दशमस्थानात्	y	
+G04.350	term	हस्त	y	
+G04.350	term	कोष्ठ	-	
+G04.361	formula	चत्वारोऽपि बाहवो मूलफलयोगतुल्याः	-	
+G04.371	term	अवरोपणम्	y	
+G04.372	formula	तत्पराभ्य एव विकलाफलवर्गः शोध्यः	y	
+G04.382	formula	द्विगुणेनेतरेणैव लब्धयुक्तेन	y	
+G04.384	doubt	अभितो हरणं भूयः	-	
+G04.386	doubt	कर्णवर्गाद्वा दोःकोट्योः कतरेणचित् द्विघ्नेन लभ्यहीनेन	y	
+G04.390	term	श्रेढीक्षेत्र	y	
+G04.390	formula	एकद्व्यादिवर्गाणां एकादिद्विचयश्रेढीफलतुल्यत्वात्	y	
+G04.415	term	आर्या	-	
+G04.428	term	विश्वतोमुखत्वम्	y	
+G05.2	term	अघनात्; घनात्	y	
+G05.26	term	पङ्क्त्याम्	-	
+G05.31	term	शून्यचिह्नम्	y	
+G05.54	formula	स्थाप्यो घनोऽन्त्यस्य ततोऽन्त्यवर्गः	y	
+G05.67	term	एकान्तरिते; एकान्तरितत्वम्	y	
+G05.72	formula	तत्स्थानसङ्ख्यायास्त्रिगुणाया द्व्यूनैव घनस्थानसङ्ख्या	y	
+G05.87	term	खण्डवर्गद्वारा	-	
+G05.152	doubt	घातहतौ	-	
+G05.163	term	हस्तचतुष्कमिते	-	
+G05.173	term	सौम्यात्; याम्याच्च	y	
+G05.175	term	वायौ	y	
+G05.177	term	अग्निकोणे	y	
+G05.183	formula	त्रिष्वेकमितरेणापि हतं घनफलं भवेत्	-	
+G05.189	formula	खण्डाभ्यां वा हतो राशिस्त्रिघ्नः खण्डघनैक्ययुक्	y	
+G05.193	formula	इष्टोनयुग्राशिवधो वेष्टवर्गघ्नराशियुक्	y	
+G06.2	term	समदलकोटी	y	
+G06.2	term	ऊर्ध्वभुजा	y	
+G06.38	term	आबाधात्मकयोः	y	
+G06.48	formula	योगान्तरघाततुल्यं हि वर्गान्तरम्	y	
+G06.50	formula	राश्योरन्तरवर्गेण द्विघ्ने घाते युते तयोः वर्गयोगो भवेद्	y	
+G06.71	formula	भुवि तल्लब्धं क्षिप्त्वार्धिते महत्याबाधा स्यात्	y	
+G06.77	formula	बाहुतदर्धवर्गविवरमूलमेव समदलकोटिः	y	
+G06.85	term	पातरेखा	y	
+G06.92	term	विषमचतुरश्र	y	
+G06.110	term	अरस्थानीयानि	y	
+G06.155	doubt	आयामैकतरभुजयोः	-	
+G06.201	term	हस्त	-	
+G06.204	doubt	तच्चान्तरालमेकसंख्यस्य कर्णस्य कोट्या तुल्यम्	y	
+G06.237	formula	चत्वारः खण्डाः सूत्रत्रयसंपातकोणान्तरगताः, तद्बाहुमध्यान्तरगतौ च द्वौ	y	
+G06.242	doubt	ऊर्ध्वभुजासमलम्बकोटिकर्णकम्	-	
+G06.278	formula	द्विघ्ना कर्णकृतिर्भक्ता त्रिभिरूर्ध्वभुजाकृतिः	y	
+G06.288	slip	त्र्यंशोनः कर्णवर्गः	The calculation that follows takes 3/4 of the square of the hypotenuse, not 2/3.	
+G06.301	term	नवाश्रक्षेत्रम्	y	
+G06.303	formula	तत्संबन्धित्र्यश्रफलस्य तदुच्छ्रितिहननेनैव घनफलं स्यात्	-	
+G07.1	term	आर्यार्धाभ्याम्	-	
+G07.22	slip	द्वन्द्वानां सर्वेषामायतचतुरश्रत्वं स्यात्	With finitely many pieces the outer edges stay curved. The rectangle comes out only in the limit.	
+G07.24	term	द्व्यणुकादिक्रमेण	y	
+G07.53	doubt	द्वादशषष्टिशतत्रयादिसंख्यानाम्	-	
+G08.5	term	नियतम्; अनियतम्	y	
+G08.8	term	समलम्बम्; विषमलम्बम्	y	
+G10.13	formula	एकेनैव मानेन मीयमानयोरुभयोः क्वापि न निरवयवत्वं स्यात्	y	
+G10.31	term	निखर्व	y	
+G10.37	term	व्याप्यव्यापकभाव	y	
+G11.9	term	कलार्धज्याः	y	
+G11.16	term	समचापज्यार्धानि	y	
+G11.59	formula	तत्कर्णार्धतुल्या द्वितीया ज्या	y	
+G11.77	formula	उत्क्रमेण खण्डा गणिता उत्क्रमज्याख्या बाणाः	y	
+G11.87	formula	चतुरशीत्युत्तरशतत्रयगुणिते परिधिमानं स्यात्	y	
+G12.6	term	चापज्यार्धम्	y	
+G12.16	term	वीप्सा	y	
+G12.42	term	भगवता	-	
+G12.64	formula	त्रैराशिकद्वयं कार्यं चापे चापे	y	
+G12.65	term	मातृपितृरेखे	y	
+G12.121	doubt	स्वेषुगूढयोः	y	
+G12.142	slip	पूर्वत्र चापमध्यगयोः कोट्योरन्तरस्यानीयमानत्वात्	The earlier calculation took the Cosines at the two ends of one arc, not at the midpoints of two.	
+G12.158	term	खण्डगुणनन्यायेन	y	
+G12.175	formula	समस्तज्यावर्गो गुणकारः त्रिज्यावर्गो भागहारः	y	
+G12.194	formula	अन्त्यादिखण्डयुक्तं त्याज्यं स्यात् पूर्वपूर्वगुणसिद्ध्यै	y	
+G12.203	formula	भाजकाद् गुणकारेण निहताद् येनकेनचित्	y	
+G12.209	term	भगवत्	-	
+G12.215	formula	तत्तदन्तरयुक्तः पूर्वखण्डः स्वेच्छायाः पिण्डज्यायास्त्याज्यः	y	
+G12.229	doubt	तस्यैव नभोमध्ये स्थितिस्तामेवाध्यर्धपञ्चदशघटिकातिभ्रान्ताम्	y	
+G12.247	formula	इति ते कृतसंस्कारे स्वगुणौ धनुषोस्तयोः	y	
+G12.249	number	विबुधनेत्रादिना	-	
+G12.256	term	महाज्या	y	
+G12.341	formula	त्रैराशिकचतुष्टयं वा कार्यम्	y	
+G12.349	formula	अन्तरपरम्परायामप्योजानां युग्मानां च कोटिभिर्भुजाभिश्च	y	
+G12.354	formula	अन्योन्ययोगविरहानुगुणे	y	
+G12.372	term	वायुकोण; अग्निकोण	y	
+G12.381	term	द्वितीयज्या	y	
+G12.422	doubt	योगे	y	
+G12.487	term	मृदङ्गाकार	y	
+G12.510	formula	सत्र्यंशादिषुवर्गाज्ज्यावर्गाढ्यात् पदं धनुः प्रायः	y	
+G12.546	formula	कोटिर्वर्गान्तरं भुजः । कृतियोगस्तयोरेवं कर्णः	y	
+G12.585	term	परस्परनिजेतराभ्यां	y	
+G12.597	term	भास्कर	y	
+G12.598	doubt	तद्भुजाकोटी च	-	
+G12.607	formula	इष्टयोराहतिर्द्विघ्नी … इष्टयोर्वर्गान्तरम्	y	
+G12.610	slip	सदृशयोर्वियोगः	The two Sines are unequal; “unlike” would be right.	
+G12.705	doubt	प्रागायताया विंशतिसङ्ख्यायाः	y	
+G12.709	term	वायुकोणपदगता	y	
+G12.765	term	प्रतियोगिनी	y	
+G12.789	term	विस्तृतिगुणेन	y	
+G12.789	formula	जीवे परस्परनिजेतरमौर्विकाभ्यामभ्यस्य … विस्तृतिगुणेन विभाज्यः	y	
+G12.807	slip	भुजाकोट्योर्योगे	The sentence before and the difference of the squares ask for subtraction.	
+G12.811	formula	तज्ज्यार्धवर्गे तच्छरवर्गं सत्र्यंशं क्षिप्त्वा	-	
+G12.848	formula	राश्योरन्तरवर्गेण द्विघ्ने घाते युते तयोः वर्गयोगः	-	
+G12.861	formula	एकान्तरमेव कर्णकोटियुगं सर्वत्रापि	y	
+G12.867	term	परार्ध	y	
+G12.896	formula	आद्येनैवं क्रमात् … लब्धोनितैर्युतैः खण्डकैः	y	
+G12.900	term	चापज्यार्धम्	-	
+G12.917	formula	अष्टांशतुल्यमेव हि तदर्धचापज्यान्तरम्	y	
+G12.925	formula	तद्योगो द्वितीयचापमध्यगता भुजाज्या । तद्वियोगः प्रथमचापमध्यगतार्धज्या ।	y	
+G12.930	formula	तां व्यासार्धात् त्यक्त्वा	y	
+G12.946	formula	भुजाखण्डः स पठितकोटिहताया लभ्यते शरखण्डश्च भुजाहतायाः	y	
+G12.954	term	अर्धायतचतुरश्रं	y	
+G12.996	slip	अष्टमनवमचापखण्डयुगलस्य ज्याखण्डः	The difference of the two arrows is meant. The Sine difference belongs to intervals 16 and 17, as the next sentence says.	
+G12.1021	formula	राश्यन्तमभितः स्थितस्य चापस्य शरखण्डः	y	
+G12.1026	term	वाच्यवाचकभावः	y	
+G12.1028	formula	लवाढ्योनो हरो हरः	y	
+G12.1031	doubt	तद्भुजाकोट्योः शरखण्डस्य च	y	
+G12.1067	slip	दक्षिणोत्तरायता भुजा	In the second circle the base runs east–west, as he says at {{G12.1050}} and {{G12.1070}}.	
+G12.1069	term	ईशपादस्था	y	
+G12.1070	term	अग्निकोणपादस्था	-	
+G12.1074	doubt	भुजाखण्डस्य	y	
+G12.1078	term	प्रस्थ	y	
+G12.1078	term	कुडुब	y	
+G12.1079	term	खारी	y	
+G12.1093	term	विधेयाकाङ्क्षा	-	
+G12.1101	doubt	चतुर्गुणनं कार्यम्	y	
+G12.1109	doubt	प्रथमात् प्रभृति द्व्यधिकत्वात्	-	
+G12.1128	term	तर्क	y	
+G12.1139	formula	तदूनेन व्यासेन पुनरपि तमेव वर्गं हृत्वा	y	
+G12.1141	formula	तच्छरवर्गं ज्यावर्गे युक्त्वा मूलीकृतं तत् चापार्धसमस्तज्या	y	
+G12.1146	term	वसन्ततिलकेन	y	
+G12.1182	slip	प्रथमज्याया विशोध्यः	From the square of the first Sine, as at {{G12.1184}}.	
+G12.1183	doubt	एवमानीतफलेन	y	
+G12.1193	slip	द्वितीयज्याकोट्याः	The Cosine of the first Sine is meant, as at {{G12.1191}}.	
+G12.1199	formula	पूर्वोक्तमेव लम्बतया ग्राह्यम्	y	
+G12.1216	term	आबाधा	-	
+G13.12	term	विषमचतुरश्र	y	
+G13.30	term	उपाधिभिः	y	
+G13.49	term	मेरौ	y	
+G13.73	doubt	हरवादे	y	
+G15.7	term	महाशङ्कु	y	
+G15.10	formula	कलात्मकस्य भूव्यासार्धस्य महाशङ्कोश्च विशेषः	-	
+G16.5	term	आर्यार्धैः	-	
+G16.21-22	slip	पञ्चमो राशिः … पञ्च राशयः	With the hypotenuse, which is drawn already, there are six, as at {{G16.43}}.	
+G16.39	formula	एवमेवान्येषामप्यल्पक्षेत्रगतानां महाक्षेत्रगतानां च पञ्चानां मिथः सम्बन्धः	y	
+G16.91	formula	शङ्कुभुजाविवरे अपि द्वे	y	
+G16.124	slip	तेषामग्राणि संहितानि स्युः	They meet only if the upright is at least as long as the base.	
+G16.160	formula	राश्योरन्तरवर्गेण द्विघ्ने घाते युते तयोः । वर्गयोगो भवेदेवम्	-	
+G16.198-199	formula	कर्णवर्गात् कोटिवर्गमपास्य … कर्णवर्गाद् बाहुवर्गमपास्य	-	
+G16.203	term	नाव्याप्तिः … नाप्यतिव्याप्तिः	y	
+G16.221-222	doubt	चतुर्भुजार्ध	y	
+G16.230-231	formula	तयोर्योगान्तराहतिः । वर्गान्तरं भवेदेवं	-	
+G17.16	formula	जीवार्धवर्गे शरभक्तयुक्ते व्यासप्रमाणम्	y	
+G17.25	formula	समस्तज्यावर्गो व्यासहृतस्तच्छरः	y	
+G17.27	formula	राशिजीवासमभ्यस्तसमबाणसमुत्थितं कृतिमूलम्	y	
+G17.28	doubt	तत्पदाहतेः	y	
+G17.46	formula	अर्धज्याशरवर्गयोगश्चतुर्भिर्हृतस्ततोऽर्धस्यार्धज्यावर्गः	y	
+G17.53	doubt	समस्तज्या पुनस्तस्योत्सेधः	y	
+G17.76	slip	तत्तत्समस्तज्यावर्गस्य	The two quarters give the square of the Sine of the halved arc, not of its full chord.	
+G17.92	slip	व्यासार्धाप्तत्वात्	The divisor is the whole diameter.	
+G17.93	doubt	पूर्वशरवर्गचतुरंशभूताद् व्यासहृतेनाधिकत्वात्	y	
+G17.94	formula	शरवर्गस्य षोडशांशाद् ईषदाधिक्यम्	In today’s notation: \(a(\theta/2)^2/a(\theta)^2>1/16\), and the ratio goes to \(1/16\) when \(\theta\) goes to 0. The arrow squares approach successive sixteenths from above.	
+G17.97	term	परार्धदशकत्वम्	y	
+G17.100	term	गुणोत्तर	-	
+G17.127	slip	अर्धीकृत्य … द्विगुणनम्	-	
+G17.150	formula	एकोनच्छेदांशसाम्यम्	y	
+G17.165	formula	द्वादशांशस्य चतुष्कपरम्पराघातांशक एकः	y	
+G17.181	term	गुणवर्गजं फलम्	y	
+G17.186	slip	गच्छतुल्यानां तेषां द्विकानाम्	-	
+G17.188	slip	परस्परगुण	-	
+G17.188	formula	अक्षरसङ्ख्यातुल्यस्थानेषु द्विकानि	y	
+G17.200	formula	व्येकेन गुणेन … हरणम्	y	
+G17.202	doubt	अस्यानन्त्याद् व्येकमित्युक्तम्	y	
+G17.221	term	पुच्छभागस्य	-	
+G17.244	formula	सत्र्यंशादिषुवर्गाज्ज्यावर्गाढ्यात् पदं धनुः प्रायः	y	
+G17.259	term	महावर्गगुणन	y	
+G17.274	formula	योगान्तराहतिरेव वर्गान्तरम्	y	
+G17.282	term	वर्गवर्ग	y	
+G17.285	slip	हार्यः	A divisor is meant, not a dividend.	
+G17.303	formula	समस्तज्याघनात् षड्गुणितेन व्यासार्धवर्गेण हृतम्	y	
+G17.305	formula	शिष्टचापघनषष्ठभागतः	y	
+G17.335	number	कपीशनिचयः	In letters, the last digits first: *ka* 1, *vī* 4, *śa* 5, *ni* 0, *ca* 6, *yaḥ* 1.	41 thirds
+G17.335	formula	अभीष्टधनुषः कृत्या … घनेनैवं धनुष्यन्ततः	y	
+G17.344	formula	चापघनाद् व्यासार्धवर्गेण षड्गुणितेन हृत्वा	-	
+G17.345	formula	मिथः कोटिहतयोर्योगवियोगतः	-	
+G17.348	term	कौषीतकिनाढ्येन	-	
+G17.357	term	महाशङ्कुमहाछायाभ्याम्	-	
+G17.373	term	भुजाकोट्योर्विभागः	y	
+G17.426	slip	रेखां कृत्वा कुर्यात्	-	
+G17.432	term	अवान्तरकर्ण	y	
+G17.456	doubt	ते सम्बद्धाग्रे रेखे कुर्यात्	-	
+G17.458	term	ईशकोण, निर्ऋतिकोण	y	
+G17.462	term	प्रथमपदवर्गक्षेत्रम्	-	
+G17.466	term	वायव्यकोण	-	
+G17.467	term	आग्नेयकोण	-	
+G17.498	formula	महाक्षेत्रमपि सम्पूर्णं स्यात्	y	
+G17.510	slip	सकलेन गुणकारेण द्विगुणितम्	Once, not twice: the next sentence accounts for the other copies of the cross products.	
+G17.541	term	लाक्षादिना	y	
+G17.550	term	अर्धायतचतुरश्राणि	-	
+G17.552	doubt	प्रथमक्षेत्रतुल्य ........ संबद्धकर्णाकारेण	-	
+G17.589	formula	तयोर्वर्गान्तरं च योगेऽन्तरेण गुणिते स्यात्	-	
+G17.593	term	खण्डगुणन	-	
+G18.1	term	सम्पातशरयोः	y	
+G18.11	term	सम्पातधनुषी	-	
+G18.12	term	सम्पातजीवा	y	
+G18.24	term	स्वशरोनस्याधिकव्यासस्य स्वशरोनो न्यूनव्यासः	-	
+G18.28	term	शरसमानयोगक्षेमावेव	y	
+G18.53	term	ग्रासोनव्यासौ	y	
+G18.69	formula	ग्रासोनव्यासयोः शरसमानयोगक्षेमत्वं	y	
+G18.126	term	सम्पर्कार्धाद्	-	
+G18.155	formula	यदि त्रिज्यावृत्त इयच्चापार्धं तदा बिम्बार्धवृत्ते कियदिति	y	
+G18.185	formula	तत्तद्बिम्बार्धचापार्धयोः संवर्गः	y	
+G18.196	term	द्विसमत्र्यश्रं क्षेत्रम्	-	
+G18.209	slip	भूम्यर्धतुल्ये	The base is half the ground, but the upright is the perpendicular, as at {{G18.203}} and {{G18.210}}.	
+G18.213	slip	भुजाकोटी च	-	
+G18.222	formula	तेषां योगे कृते ग्रस्तभागसम्बन्धीन्येव क्षेत्रफलानि	y	
+G18.228	term	चन्द्रकक्ष्यागताः कला	y	
+G19.2	doubt	........इष्टधनं भवतीत्यर्थः	y	
+G19.6	term	श्रेढीक्षेत्रविशेषे	-	
+G19.65	slip	सार्धयोर्द्वितीयतृतीययोः पदयोश्चयेन गुणितयोस्तद्धनं स्यात्	This is the part that comes from the increments alone, 10. With the first term, 2, the middle value is 12, as at {{G19.43}}.	
+G20.6	term	श्रेढीक्षेत्रम्	-	
+G20.42	doubt	तुल्यभुजकानि, न्यूनेऽन्त्य(धन)मुखयोगतुल्यकोटिकानि	y	
+G20.64	formula	तस्य च भुजाकोटी … योगेन तुल्ये	y	
+G21.7	term	उपचितिः	y	
+G21.13	formula	एवं जातो यो राशिः सोऽत्र चितिघन इत्युच्यते	y	
+G22.6	term	सङ्कलितवर्गः	y	
+G22.154	formula	अन्त्यधनहीनचितितुल्यभुजाकोटिकेन चतुर्थेन क्षेत्रेण	y	
+G23.2	term	सम्पर्क	y	
+G23.11	slip	गुणो / गुणके	-	
+G24.9	formula	वर्गयोगः पुनर्द्विगुणितस्य संवर्गस्य राश्यन्तरवर्गस्य च योग एव	-	
+G25.2	term	सफलम्	y	
+G25.4	term	पण	y	
+G25.50	formula	पूर्वोक्तया सङ्ख्यया हृतं कालगुणितं मूलफलमेव मूलफलस्य फलम्	y	
+G25.65	formula	मूलफलफलस्यार्धं विशोध्य शिष्टं कालेन हरेत्	y	
+G25.72	term	प्रफल	y	
+G26.43	term	व्यस्तत्रैराशिक	y	
+G26.48	formula	प्रमाणेन फलं हत्वा विभजेदिच्छया	y	
+G26.69	term	कौषीतकिना	-	
+G26.72	term	स्वर्गते	y	
+G27.13	formula	गुणकारच्छेदयोर्हारकस्य चेति त्रयाणामाहतिर्हारकः गुणकारयोर्हारकच्छेदस्य च संवर्गो हार्यः	y	
+G27.22	term	शेषत्वम्	y	
+G27.28	term	वर्ण	y	
+G27.44	term	लुप्तरेफेण पर्णशब्देन	y	
+G27.51	term	रूप	-	
+G28.5	term	मीमांसायाम्	y	
+G28.6	term	वार्त्तिक	y	
+G28.17	term	मौढ्ये	y	
+G29.4	doubt	सर्वधनस्य व्येकपदहृतस्य	y	
+G29.7	slip	उद्दिष्टसमुदाययोगात्	-	
+G29.10	formula	एकैकोनराशिसमुदाये पृथक् पृथक् त्यक्ते शिष्टं तत्तद्राशिसंख्या	-	
+G30.1	term	निष्क	y	
+G30.6	term	गुलिका	y	
+G31.1	term	जवः	y	
+G31.19	formula	तं कालं दिनादिकं स्वस्वदिनगत्या हत्वा	-	
+G32.1	term	कुट्टाकार	y	
+G32.27	formula	मतिगुणमधिकाग्रभागहारशिष्टं तदग्रान्तरे	y	
+G32.53	term	साग्रकुट्टाकार	y	
+G32.54	term	निरग्रकुट्टाकार	y	
+G32.75	term	गन्तव्यशेषः	y	
+G32.75	term	गतशेषः	y	
+G32.78	formula	शेष एव तयोर्घातयोर्विशेषः	y	
+G32.94	slip	क्षेप्यशेषे	-	
+G32.96	slip	न्यूनः	For subtraction the multiple of the dividend has to be greater; compare {{G32.77}}.	
+G32.99	formula	उपरिशेषो गुणकारः अधस्थो राशिः फलम्	y	
+G32.123	doubt	पुनश्चतुर्भिः षड्भिरष्टाभिर्नवभिः	*Ayuta*, 10,000, is taken over from the words before. The numbers could also be plain 4, 6, 8, and 9.	
+G32.127	doubt	एकषष्ट्या गुणितैस्तैश्च	This is taken as another way to make 210,389. If it refers to all the numbers before it, some of the products do not divide.	
+G32.147	formula	अन्योन्यभक्तशेषेण	y	
+G32.173	formula	येन च्छिन्नौ भाज्यहारौ न तेन क्षेपः	y	
+G32.182	slip	हारकादधिक एव नोद्देश्यः	A remainder equal to the divisor is excluded too: {{G32.181}}, {{G32.237}}.	
+G32.194	formula	प्रतिदिनं ये ये शेषा आयुगान्तं परस्परं भिन्नाः	y	
+G32.202	formula	एवं मुहुर्मुहुरुभयं क्षेप्यम्	y	
+G32.204	term	प्रस्तारयुक्त्या	y	
+G32.230	doubt	असंख्यः	-	
+G32.234	number	वसुभसंख्यः	Said in words, the last digits first: *aṣṭa* 8; *bha*, the asterisms, 27.	278
+G32.242	formula	पदस्यौजत्वे उपरिगतः शेषो गन्तव्यशेष एव	y	
+G32.244	term	कुट्टाकार	-	
+G32.256	formula	भाज्योऽधिको यदि भवेत्	y	
+G32.259	term	याम	y	
+G32.263	term	स्थिरकुट्टाकार	y	
+G32.264	formula	रूपमात्रे शेषे	y	
+G32.266	number	दस्रखाङ्गाहिरन्ध्र	Said in words, the last digits first: *dasra*, the Aśvins, 2; *kha*, the sky, 0; *aṅga*, the limbs, 6; *abdhi*, the oceans, 4; *randhra*, the openings of the body, 9.	94,602
+G32.268	term	वल्ल्युपसंहार	y	
+G32.282	term	तक्षण	y	
+G32.306	formula	मतिहतपूर्वफलस्य मतिफलस्य च योगः	y	
+G32.307	slip	भागहारतुल्य एव स गुणकारः	The divisor is the smallest such multiplier; multiples of it leave no remainder either.	
+G32.318	formula	पूर्वद्वितीयफलयोर्घाते … प्रक्षेप्यः	y	
+G32.370	slip	गन्तव्यशेषः	What is proved at {{G32.365}} is an elapsed remainder.	
+G32.378	doubt	शब्दत आर्जस्य	y	
+G32.396	slip	तत्फलसंयोग एव तत्र जिज्ञास्यो गुणकारः	The number thought of itself is still missing in this sum. In the finished calculation it is added: {{G32.421}}.	
+G32.419	slip	नवार्कसङ्ख्यम्	-	
+G32.421	formula	फलद्वयघातस्य सरूपस्य मतिहतस्य, मतिफलहतस्य प्रथमफलस्य च योगः	y	
+G32.434	formula	गुणकारस्य भाजकतक्षणं फलस्य भाज्यतक्षणम्	y	
+G32.442	term	निरग्रकुट्टाकार	y	
+G32.446	doubt	शेषेणोर्ध्वांशतच्छेषौ तच्छिदो भाज्यता तदा । भाजकास्ते	y	
+G32.447	term	आर्या	-	
+G32.447	doubt	कालेन शङ्कराद्यनिर्मिते	The words are divided as *śaṅkarādi-anirmita*, “not made by Śaṅkara and the others.” What *kālena*, “in time,” adds is uncertain.	
+G32.447	term	ज्योतिषामयन	y	
+G32.447	term	सोमसुता	-	
+G32.447	term	गार्ग्यगोत्रेण	y	
+G32.447	term	आश्वलायनेन	y	
+G32.447	term	भाट्टेन	y	
+G32.447	term	श्रीश्वेतारण्यनाथपरमेश्वर	y	
+G32.447	term	वेदान्तशास्त्र	y	
+G32.447	term	सुब्रह्मण्य	y	
+K01.1	term	श्रीः	-	
+K01.10	term	मन्त्र	y	
+K01.10	term	इतिहास	y	
+K01.10	term	पुराण	-	
+K01.15	term	गुर्वक्षर	y	
+K02.2	formula	योगावृत्तिभिः तदन्तरालकालस्य ज्ञेयत्वात्	y	
+K02.11	term	विष्कम्भादियोग	y	
+K02.12	term	व्यतीपात	y	
+K02.19	term	सार्पमस्तक	y	
+K02.21	term	वैधृत	y	
+K02.21	term	मैत्र	y	
+K02.23	term	गण्डान्त	y	
+K03.14	formula	तयोरुभयोर्यदा युगपत्समाप्तिः	-	
+K03.24	formula	द्वादशघ्ना गुरोर्याता भगणा वर्तमानकैः । राशिभिः सहिताः शुद्धाः षष्ट्या	y	
+K04.20	doubt	भावाभावाय लोकानाम्	y	
+K04.22	formula	रविभूभगणान्तरतुल्या एव दिवसाः	y	
+K04.24	term	लक्षणया	y	
+K04.29	term	पौष्णान्तानाम्	y	
+K04.33	term	इन्द्राग्नी … अग्नीषोमौ … पितृसोमकौ	y	
+K04.38	term	बृहस्पतिचारः	y	
+K05.4	formula	त्रयोदशहतरविभगणेभ्यः … यावद्भिराधिक्यम्	y	
+K05.9	formula	प्राग्गतानां चन्द्रभुक्तभागानां द्वादशभिर्हरणेन तिथिसिद्धिः	y	
+K06.1	term	प्राजापत्य	y	
+K06.3	term	ब्राह्मो दिवसः	y	
+K06.17	term	देवाः	y	
+K06.29	formula	द्वयोरपि युगपद् भगणपरिपूर्तिः	y	
+K06.35	term	द्विषट्कगुणम्	y	
+K06.41	term	प्रलयकालः	y	
+K06.45	term	गुरुदिवसात् … भारतात्	y	
+K06.53	term	चतुर्युग	-	
+K06.54	term	द्वापरान्ते	y	
+K07.2	term	उत्सर्पिणी … अपसर्पिणी	y	
+K07.6	term	धर्मोत्कर्षः	y	
+K07.8	term	जम्बूद्वीप	y	
+K07.9	term	प्लक्षादिषु … त्रेतायुगसमः	y	
+K07.20	formula	भगणवियोगैस्तेषाम् अवान्तरयोगाश्च त्रैराशिकेनानेयाः	y	
+K07.28	term	अभिविधौ	y	
+K07.30	doubt	उत्सर्पिणी कस्य पुनरिन्दूच्चम् अपसर्पिणी कस्य पुनरिन्दूच्चम्	y	
+K07.32-33	doubt	सूर्ये ....... त्कर्षः । ........ उच्चप्राप्तेः	-	
+K07.37	term	आवह … प्रवह	y	
+K07.43	term	विश्वम्भरा	y	
+K07.65	doubt	भांशैः	y	
+K07.67	term	धनिष्ठा … श्रविष्ठा	y	
+K07.68	term	सार्पार्ध	y	
+K07.69	term	परमर्षि	-	
+K07.71	term	वसुदेवादि	y	
+K07.71	term	मुनयः	-	
+K07.79	term	तन्मूलैतिह्येन	y	
+K07.88-90	formula	परफलाख्यं … स्पष्टपरमफलघ्नी	y	
+K07.93	term	विभवा	-	
+K07.93	number	रूपपञ्च	*Vi-bhavāḥ* is “less 11”: *bhava*, the Rudras, 11. *Rūpa*, 1, divides the Sine and *pañca*, 5, the Cosine.	5
+K07.93	doubt	रूपपञ्चाप्तयोः	-	
+K08.1	term	औदयिक … आर्धरात्रिक	y	
+K08.8	term	कलेः	-	
+K08.10-11	formula	त्रिभिः संगुणय्य चतुर्भिर्हृत्वा … नवभिर्गुणयित्वा दशभिर्हृत्वा	y	
+K08.13	term	कृतादीनाम्	-	
+K08.27	term	प्रभवादीनाम्	y	
+K08.31	formula	भुजालिप्तास्त्रिघ्ना दशाप्ता अयनचलनकलाः	y	
+K08.45	term	अमितायुर्योगजातानाम्	y	
+K08.64	term	भट्टपादैः	y	
+K08.85	formula	दलितं तदेव … क्रान्तिम् अधिकाम्	y	
+K08.88	term	श्रीजैष्णव	y	
+K08.92	term	शीघ्रच्छेदः	-	
+K08.101	term	व्यासावतारः	y	
+K08.106	term	जातकम्	y	
+K08.108	term	देवे कृष्णे दिवं याते	y	
+K08.130-131	doubt	आस्तमयिक	y	
+K08.133	formula	प्रतिदिनं हीयमानमार्धरात्रिकं मध्यमम्	y	
+K09.12	term	भास्कराय	y	
+K10.5	term	मेधी	y	
+K10.21	term	अत्यन्तसंयोग	y	
+K10.22	term	अपवर्ग	y	
+K10.33	term	ब्रह्माण्डकटाह	y	
+K10.44	term	शनैश्चर	y	
+K10.46	term	हस्त	-	
+K10.57	number	खखवियद्रसवृन्द	*Kha*, *kha*, *viyat* are three words for the sky, 0, 0, 0; *rasa-vṛnda* is the cube of the tastes, of 6: 216.	216,000
+K10.57	formula	इन्दोर्गणाः … इष्टग्रहस्य भगणैः	y	
+K10.61	formula	अम्बरोरुपरिधिर्विभाजितो भूदिनैः … कक्ष्यया	y	
+K10.84	slip	षोडशयोजनैः	Exactly 16 2/3 of Āryabhaṭa’s yojanas. They are the 25 of the *Sūryasiddhānta*.	
+K10.85	doubt	नवांशेन कलामात्रम्	y	
+K10.86	term	भारते वर्षे	y	
+K10.91	term	सम्पर्कार्धम्	y	
+K10.93	term	मध्यतमस्क	y	
+K10.97	term	आर्धरात्रिक	-	
+K10.102	term	औदयिक	-	
+K10.125	number	ग्रहांशाः	In Āryabhaṭa’s syllables *bha* is 24.	24 degrees
+K10.125	number	खश्चाङ्गुलो घहस्तो	In Āryabhaṭa’s syllables *kha* 2 for Venus and for Mercury, *sca* 90 + 6, *gha* 4.	four cubits
+K10.144	number	छ ग-छ-घ-ढ-छ-झ	In Āryabhaṭa’s syllables *cha* 7, *ga* 3, *cha* 7, *gha* 4, *ḍha* 14, *cha* 7, *jha* 9, for the Moon, the Sun, Mercury, Venus, Mars, Jupiter, and Saturn.	
+K10.152	formula	ओजयुग्मान्तरगुणा भुजज्या त्रिज्ययोद्धृता	y	
+K10.181	term	विधिः	y	
+K10.181	term	अनलपौष्णमध्यगैः	y	
+K10.184	term	पुराणेषु	-	
+K10.187	term	अर्थापत्ति	y	
+K11.1	term	कालहोरा	y	
+K11.1	term	फलभाग	y	
+K11.11	formula	मासाब्ददिनसंख्याप्तौ द्वित्रिघ्नौ रूपसंयुतौ	y	
+K11.24	term	चतुर्युग	-	
+K11.24	term	भटाब्द	y	
+K11.29	formula	युगाधिमासैर्गुणयित्वा युगसौरमासैर्विभज्य	y	
+K11.38	formula	युगावमैर्हत्वा युगचान्द्रवासरैर्विभज्य	y	
+K11.50	term	भारताद्	y	
+K11.53	doubt	युगमाने हते भेन	y	
+K11.53	doubt	युगभूदिनखद्वयेषुशैलांकयुगाहस्य	y	
+K11.54	slip	पञ्चशैलायुतसङ्ख्यानाम्	A quarter of 7,500 periods is 1,875. Either number leaves the remainder of 6 that he gives.	
+K11.61	term	मधु	y	
+K11.84	term	मुहूर्त	y	
+K11.84	term	यवननृपतिः	y	
+K12.1	term	आर्या	-	
+K12.21	term	उच्चनीचरेखा	y	
+K12.85	formula	तस्याश्चापीकरणेन ... प्रतिमण्डलस्फुटोपपत्तिः	y	
+K12.88	term	स्फुटपरिधि	y	
+K12.90	formula	पूर्वमानीतमेव तद्व्यासार्धं हत्वा त्रिज्ययैव विभज्य ... यावदविशेषम्	y	
+K12.95	term	मकरादौ ... कर्क्यादौ	y	
+K12.135	formula	तत्तदवयवानां तावद्विप्रकृष्टत्वं परस्परमुच्चनीचदिगभिमुखत्वं च	y	
+K12.140	term	ज्या; जीवा	y	
+K12.145	doubt	ततस्तद्गतविप्रकर्षः	y	
+K12.174	doubt	तत्कर्णकोट्यवगमाय	-	
+K12.178	slip	उच्चनीचरेखायाम् ... भुजास्पृष्टग्र(ह)स्य	-	
+K12.179	formula	उच्चनीचवृत्तस्थभुजाफलमेव भुजा	y	
+K12.265	formula	उभयोस्त्रैराशिककर्मणोर्मिथो वैपरीत्यम्	y	
+K12.296	formula	त्र्यश्रस्य कक्ष्याप्रतिमण्डलगतयोर्महतोश्चाकारसाम्यात् त्रैराशिकयोग्यत्वम्	y	
+K12.333	formula	केन्द्रभुजाकोटिभ्यां कोटिभुजाफलानयनम्	y	
+K12.353	term	देवताप्रसादेन	-	
+K12.358	term	इतरेतराश्रयपरिहारार्थम्	y	
+K12.362	term	अविशेषकर्णः	*aviśeṣakarṇa*: The value that no longer changes when the calculation is repeated, also when it is found in one step.	final hypotenuse
+K12.365	formula	त्रिज्यावर्गात् तेन हृतोऽविशेषकर्णः	y	
+K12.373	formula	विस्तृतिदलदोःफलकृतियुतिपदं कोटिफलविहीनयुतम्	y	
+K12.376	term	अनुष्टुभा	y	
+K12.377	formula	स्वोच्चो(न)मध्यमार्कस्य भुजाज्याघ्ना त्रिजीवका	y	
+K12.379	term	दैवज्ञात्	-	
+K12.392	formula	अशीतिसङ्ख्यया मध्यमभुज(ज्य?ज्यया) त्रिज्यां हत्वा स्फुटभुजज्यया त्रिसप्तत्या हृत्वा	y	
+K12.396	term	पलभाप्तेन	y	
+K12.396	formula	पञ्चघ्नेष्टचरार्धेन पलभाप्तेन संस्कृतात्	y	
+K12.401	term	उपजातिभिः	y	
+K12.403	formula	तद्वर्गयुक्ताद् भुजवर्गतो यत् पदं विपर्यासकृतः स कर्णः	y	
+K12.410	formula	त्रिज्यादोःफलघाततः श्रुतिहृतं चापीकृतम्	y	
+K12.444	formula	शीघ्रस्फुटतदुच्चविवरभुजां स्वपरिधिहताम्	y	
+K12.478	term	दृष्टार्थापत्तिः; श्रुतार्थापत्तिः	y	
+K12.481	term	आर्यापञ्चकस्य	-	
+K12.494	term	अपसव्यम्	y	
+K12.512	term	एवकारेण	y	
+K12.526	formula	कोटिफलं मन्दकर्णे मृगकर्क्यादिवशात् संस्कृत्य	y	
+K13.15	formula	व्यासार्धसङ्गुणा भुक्तिर्मध्या कर्णेन लभ्यते	y	
+K13.16	term	कर्णभुक्ति	y	
+K13.17	formula	योगार्धपदपरिपूर्त्तौ कक्ष्याप्रतिमण्डलसम्पातस्थे ग्रहे कर्णस्य त्रिज्यातुल्यत्वम्	y	
+K13.23	term	जीवाभुक्ति	y	
+K13.25	formula	अन्त्यमौर्वीहतां भुक्तिं मध्यमां धनुषा हरेत्	y	
+K13.39	term	परहित	y	
+K13.43	formula	दोर्ज्यातुल्येन तात्कालिककर्णेन हृतस्यान्त्यफलतुल्यत्वम्	y	
+K13.45	formula	स्फुटमध्यमे पुनःपुनः संस्क्रियते	y	
+K13.60	formula	यदि कक्ष्यामण्डल इयान् विप्रकर्षः तदा कर्णवृत्तेऽपि	y	
+K13.70	formula	तेन हृता त्रिज्याकृतिः	y	
+K13.109	formula	वर्तमानहतं शेषं मख्या चैव विभाजयेत्	y	
+K13.161	slip	तदर्धकर्मक्रमः	-	
+K13.167	formula	त्रिज्यातुल्यप्रदेशस्य कोटिः केन्द्रकोटिज्यातुल्या	y	
+K13.177	formula	कल्प्यमाना दिनगतिरेव तात्कालिकी गतिः	y	
+K13.178	term	वेलाभुक्ति	y	
+K13.184	term	चन्द्रस्फुटवाक्येषु	y	
+K13.185	doubt	योग एव तदहोरात्रस्फुटगतिसमास्तमयिकी स्फुटगतिः	y	
+K13.198	formula	कोटिफललिप्तिकाहतां केन्द्रभुक्तिम्	y	
+K13.216	doubt	मध्यमकेन्द्रयोगयोर्भेदात्	y	
+K13.218	formula	कोट्यां तदूनयुग् व्यासदलं गतिविधौ श्रुतिः	y	
+K13.220	term	कौषीतकी	-	
+K13.221	doubt	अभिगम्यापदं गुरून्	*Āpadam* is taken as the extent of what he wanted to be taught. How these lines hang together is uncertain.	
+K13.221	term	द्विजम्	-	
+K13.233	doubt	भूतवर्गांशवेधस्य	y	
+K13.233	formula	तुरीयविलिप्ताभिः युतहीने तनू स्फुटे	In today’s notation: \(d_\odot=\tfrac59\,v_\odot{\left(1+\tfrac1{240}\right)}\), \(d_{\mathrm{Moon}}=\tfrac1{25}\,v_{\mathrm{Moon}}{\left(1-\tfrac1{240}\right)}\). A shortcut for the size of the disks in minutes, from the daily motions found with the hypotenuse; the correction of a quarter is counted in seconds.	
+L01.1	term	श्रीः	-	
+L01.4	term	सोमसुत्वन्	-	
+L01.9	term	भटाय	y	
+L01.15	term	कपालयन्त्र	y	
+L01.24	term	विदिशोः	-	
+L01.41	term	लोक्येते ... लोकः	y	
+L02.2-3	formula	चतुर्विंशतिभागार्धज्या ... चतुर्विंशतिभागसमस्तज्या	y	
+L03.11	term	स्वर्भानु	y	
+L03.11	term	केतु	y	
+L03.21	term	मन्दस्फुट	y	
+L03.24	term	मन्दकर्ण	y	
+L03.43	term	घनमध्यम्	-	
+L03.51	term	शीघ्रकर्ण	y	
+L03.54	term	विक्षेपकोटिः	y	
+L03.54	formula	मन्दकर्णवर्गात् तद्ग्रहमध्यकक्ष्याप्रमितविक्षेपवर्गं त्यक्त्वा मूलीकृत्य	y	
+L03.83	term	अविशिष्टमन्दकर्ण	*aviśiṣṭamandakarṇa*: The value that no longer changes when the calculation is repeated.	final slow hypotenuse
+L03.88	formula	ज्योतिश्चक्रकलाप्रमितस्फुटविक्षेपः	y	
+L03.119	formula	भुजाफलं चापीकृत्य तस्मिन्नेव मध्यमे संस्कुर्यात्	y	
+L03.122	term	अंशीकृते	-	
+L03.128	doubt	अर्धोनचत्वारिंशदधिकशतादेकत्रिंशज्ज्यार्धाद्	-	
+L03.128	formula	ताभ्यां तद्व्यासार्धेन च शीघ्रकर्णं सकृदानीय	y	
+L03.130	formula	तन्मध्यकक्ष्यायोजनैर्हत्वा व्यासार्धेन हरेत्	y	
+L03.138	term	उच्चनीचसूत्रम्	y	
+L03.164	formula	पातोनभुजाज्यां परमविक्षेपेण हत्वा त्रिज्ययैवाप्तं फलं विक्षेपः	y	
+L03.173	formula	पातोनभुजायाः परमविक्षेपो गुणकारः मन्दकर्णो भागहारः	y	
+L03.203	formula	स एव च विक्षेपानयने ग्राह्यः	y	
+L03.216	term	ग्रहयुद्ध	y	
+L03.219	term	पैतामह	y	
+L04.10	term	नष्टचन्द्रः	y	
+L05.13	term	मन्त्रार्थ	y	
+L05.24	term	अन्यथानुपपत्ति	y	
+L05.26	doubt	इतरपार्श्वगते तत्तलं	-	
+L05.64	term	पार्श्ववलय	y	
+L05.77	term	शीघ्रस्फुटन्याय	y	
+L05.106	formula	कोटिफलं मृगकर्क्यादिवशाद् व्यासार्धे संस्कृत्य	y	
+L05.106	doubt	तत्केन्द्रे मेषादिगे रविस्फुटे धनम्	y	
+L05.108	formula	तत्र लब्धं सितमानम्	y	
+L05.111	doubt	तां त्रिज्यया योजयित्वा	y	
+L05.123	term	इन्दूच्चात्	y	
+L05.127	formula	तात्कालिकमुच्चनीचवृत्तव्यासार्धम्	y	
+L05.134	term	सुषमा, दुष्षमा	y	
+L06.11	term	आकाश	y	
+L07.9	term	ब्रह्माण्डकटाह	y	
+L07.12	term	अनुवाद	y	
+L07.13	term	भूतार्थवाद	y	
+L07.15	term	गुणवाद	y	
+L07.16	term	विधि	y	
+L08.4	term	चतुर्युग	-	
+L08.6	term	अत्यन्तसंयोगे द्वितीया	y	
+L10.5	term	कर्मशक्ति	y	
+L10.9	term	परमेश्वर	y	
+L11.2	term	हिमवत्	y	
+L11.2	term	नन्दनवन	y	
+L11.4	term	भारतवर्ष	y	
+L11.8	term	कुलपर्वत	y	
+L11.14	term	विश्वंभरा	y	
+L11.23	term	अनन्तदिग्गजादिः	y	
+L11.25	term	प्रत्यक्षप्रतियोग्यभाव	y	
+L11.26	term	योग्यानुपलब्धि	y	
+L11.32	term	स्वर्ग	y	
+L11.38	term	विधिनैकवाक्यत्व	y	
+L11.41	term	उपासना	-	
+L12.2	term	स्वर्, नरक	y	
+L12.2	term	बडवामुख	y	
+L12.2	term	अमरमरा	y	
+L13.10	term	औदयिकः सिद्धान्तः, आस्तमयिकः सिद्धान्तः	y	
+L14.13	term	समरेखा	y	
+L14.13	formula	तदन्तरालकालेन त्रैराशिकानीतं फलम्	y	
+L14.40	term	वार्तिक	y	
+L14.44	term	चन्द्रनिमीलनोन्मीलन	y	
+L15.12	formula	भूव्यासार्धात् त्रिज्याघ्नात् स्फुटयोजनव्यासार्धाप्तः	y	
+L16.1	term	आर्या	-	
+L16.2	term	प्रेत	y	
+L17.2	term	पितृ	y	
+L18.1	term	पञ्चभिरार्याभिः	-	
+L18.7	doubt	नतोन्नतविभागः	y	
+L18.29	formula	तच्छरद्वययोगतुल्यं हि दृग्गोलात् भूपरिधिस्पृष्टस्याधोगमनम्	y	
+L18.31	doubt	प्रायशो भूव्यासार्धतुल्यं	y	
+L19.1	term	क्षितिजात्	y	
+L19.12	term	अपमण्डल	y	
+L21.2	term	दृक्क्षेपमण्डलमपि	y	
+L22.2	term	बीजयोग	y	
+L22.8	term	अलाबु	y	
+L23.8	term	शीघ्रस्फुटन्यायेन	y	
+L23.10	term	महाशङ्कु	y	
+L23.36	term	स्वस्वदेशभूवृत्तं	y	
+L23.38	term	मेरुबडवामुखप्रापि	y	
+L23.47	term	समरेखा	-	
+L23.48-50	formula	स्वदेशभूवृत्तयोजनैः दिनगतिः लभ्यते … देशान्तरनाड्यः षष्टिः	y	
+L24.9	formula	तदग्रविप्रकर्षः कियानितीष्टापक्रमो लभ्यते	y	
+L24.15	term	अयनस्पृग्विषुवन्मण्डले	y	
+L24.27	formula	इष्टज्याग्रस्य … स्वविप्रकर्षः	y	
+L25.1	term	त्रीणि विषुवन्मण्डलानि	y	
+L26.13	term	स्वस्तिक	y	
+L26.56	formula	क्षितिज्यातुल्याभिर्गोलकलाभिः कियत्यः स्वाहोरात्रवृत्तकला	y	
+L26.62	term	चर	y	
+L26.64	term	मुहूर्त	y	
+L27.2	term	हि	y	
+L27.22	term	भूदिन	y	
+L27.35	formula	मकरादिके तत् प्राणपिण्डाद् विशोधयेत् ; कर्क्यादिके भुजाचापप्राणपिण्डे क्षिपेच्च	y	
+L27.45	formula	पुनस्तन्मध्यमस्यापि स्फुटीकरणादिक्रमेण अविशेषयेत्	y	
+L27.51	formula	एकस्य सावनदिनस्यार्क्षदिनं सावयवं स्यात्	y	
+L27.56	term	कलि	-	
+L27.61	term	देशान्तरसंस्कृत	y	
+L27.98	formula	शेषासून् मख्या हत्वा, तदुदयप्राणैर्हृत्वा	y	
+L27.100	doubt	यत उद्यत उदयकालतुल्योऽस्तं गच्छतोऽस्तकालेऽपि	-	
+L27.106	term	नतासु	y	
+L27.107	term	पाताललग्न	y	
+L28.5	term	उपनयन	y	
+L28.29	doubt	दृङ्मण्डलप्रतिमण्डलगतः	y	
+L28.36	formula	क्षितिजोन्मण्डलान्तरालगता तच्चरज्यापि योज्या	y	
+L29.17	term	महाशङ्कु	-	
+L30.25	formula	स्फुटापक्रमज्ययैव स्वाग्रज्यानयनम्	y	
+L30.49	term	व्यस्तदिक्कम्	y	
+L30.57	formula	द्युज्याहता त्रिज्याहृतैव कोटिः	y	
+L30.60	term	विषुवच्छाया	y	
+L30.85	formula	विषुवद्भाङ्गुलविप्रकृष्टायां रेखायामेव	y	
+L30.111	term	औपाधिकत्वात्	y	
+L30.114	formula	भेदात् पूर्वापरक्रान्त्योः छायाकर्णाङ्गुलाहतात् । लम्बकाप्तम्	y	
+L30.120	term	समशङ्कुन्याय	y	
+L31.29	formula	पलज्योनामुदक्क्रान्तिं विष्कम्भार्धहतां हरेत् … पलज्यया	y	
+L31.35	term	छायाकर्ण	y	
+L31.37	formula	द्वादशहताया वा अक्षज्यायाः क्रान्तिज्याप्तः	y	
+L31.39	term	व्यस्तत्रैराशिक	-	
+L31.58	term	अग्राङ्गुलम्	y	
+L31.59	formula	मध्याह्नाग्रया … विषुवच्छायातुल्यया	y	
+L31.66-67	formula	शङ्कुः क्षुण्णः पलज्यया … मण्डलार्धाच्च	y	
+L31.73	term	इष्टभुजज्या	y	
+L31.76	slip	व्यासार्धाप्तो भानुभुजाज्यापि	The divisor for the base Sine is the Sine of the greatest declination, as at {{L31.66}}. Division by the radius gives the Sine of the declination.	
+L31.80	slip	क्षितिज्यया	The divisor has to be the Sine of the latitude, as at {{L31.87}}.	
+L31.82	term	महाछाया	y	
+L31.93	term	कालज्या	y	
+L31.95	term	नतासवः	y	
+L31.97	formula	भानोर्भुजाम् … मूलस्य काष्ठम्	y	
+L32.4	term	स्वस्तिक	-	
+L32.8-9	formula	अक्षापक्रमघातं द्युज्यालम्बकघातं च	y	
+L32.14	term	अन्त्या	y	
+L32.17	formula	अन्त्या … नतोत्क्रमज्योना	y	
+L32.22	formula	अन्त्या गुणकारः । इष्टकालज्या भागहारः	y	
+L32.26	formula	व्यस्तत्रैराशिकफलमिच्छाभक्तः प्रमाणफलघातः	y	
+L32.30-31	formula	त्रिज्याविषुवत्कर्णघातात् … तस्मिन्नेव भूवृत्ते	y	
+L32.38	formula	अक्षापक्रमज्ययोर्द्युज्यालम्बकहतयोः	y	
+L32.39	term	विदिक्छाया	y	
+L32.52-53	formula	द्विघ्नो यः पलभावर्गः … द्वादशघ्नात्	y	
+L32.54	doubt	लब्धस्य विषुवत्कोणशङ्कोर्योगान्तरात्	y	
+L32.65-68	formula	इष्टापक्रमस्य … तच्चापम्	y	
+L32.79-80	formula	पलभा … कोटिर्भुजा … छायाकर्णः	y	
+L32.92	term	तत्कालमध्यपरिनिष्ठितलम्बक	y	
+L32.92-95	formula	आदित्यलग्नविवरांशगुणेन … मध्यज्यात्रिज्याकृत्योर्विशेषपदम्	y	
+L32.98	term	मध्यलग्न	y	
+L32.99	term	हरिज	y	
+L32.108	formula	लब्धचापं रवौ क्षिपेत् … तद्विवर्जितम्	y	
+L33.6	term	दृक्क्षेपसममण्डल	y	
+L33.7	term	क्षितिजमध्यलग्नान्तरगुण	y	
+L33.21	doubt	दृक्क्षेपलग्नात् सर्वेभ्यः स्वावयवेभ्यः उन्नता	y	
+L33.25	term	कोटिमण्डल	y	
+L33.37	term	मध्यज्यामण्डल	y	
+L33.54	term	दृग्गतिमण्डल	y	
+L33.64	term	दृक्क्षेपलग्नद्वय	y	
+L33.69-70	formula	त्रिज्याकृतेश्च तन्मूले क्रमशो गुणहारकौ	y	
+L33.112	slip	सर्वदापि … अधिकत्वमेव	They are equal when the highest point of the ecliptic is on the meridian, and when the greatest dṛkkṣepa is zero.	
+L33.153	term	प्रकृतिः … विकृतिः	y	
+L33.182	formula	इष्टापक्रमवर्गम् … त्रिज्यागुणनं स्वाहोरात्रहरणम्	y	
+L33.183	term	गुणोपसंहारन्याय	*guṇopasaṃhāra-nyāya*: A principle from the interpretation of the Veda: details taught in one place are to be supplied in the other places that treat the same thing. Here *guṇa* is a detail, not a multiplier.	details taught in different places are brought together
+L34.2	term	दृक्छाया	y	
+L34.6	term	व्यासस्य	y	
+L34.6	formula	दृक्क्षेपस्य कृतिं विशोध्य ... त्रिषड्दन्तिभिः	In today’s notation, in nāḍikās: \(\ell=S_\Delta\sqrt{R^2-S_d^2}/(863R)\). Parameśvara’s rule, with \(S_d\) the dṛkkṣepa Sine and \(S_\Delta\) the Sine of the Sun’s distance in longitude from the highest point of the ecliptic.	
+L34.58	doubt	न तुल्यसङ्ख्या कर्णसूत्रस्य	-	
+L34.74	formula	इष्टछायाया भूव्यासार्धं गुणकारः । स्फुटयोजनकर्णो भागहारः । फलं लम्बनलिप्ताः ।	y	
+L34.76	term	दृक्कर्णः	y	
+L34.77	term	महाछायाम्	-	
+L34.78	formula	त्रिज्यायाः कोटिफलं त्यक्त्वा ... लम्बिता छाया लभ्यते	y	
+L34.85	formula	बिम्बलिप्ताव्यासार्धं च क्षिपेत् ... शङ्कुचापे लिप्ताव्यासार्धं क्षिपेत्	y	
+L34.96	term	लग्नसममण्डलात्	y	
+L34.98	term	स्फुटनतिः	y	
+L35.8	formula	ज्याखण्डश्च तच्चापमध्यकोट्या तत्समस्तज्यां निहत्य व्यासार्धेन हृत्वाप्तं फलम्	y	
+L35.27	slip	केवलक्षितिज्यां स्वाहोरात्रान्तरेण हत्वा स्फुटस्वाहोरात्रेण हृत्वा	What has to be multiplied is the Sine of the uncorrected ascensional difference, not the uncorrected Earth Sine. Then the two parts add up exactly.	
+L35.27	formula	सकलायाः क्षितिज्याया हारभेदश्च	y	
+L35.37	formula	ज्ययोरासन्नयोर्भेदभक्तस्तत्कोटियोगतः ... तद्धनुरन्तरम्	y	
+L35.45	term	पथ्यावक्राह्वयार्धम्	y	
+L35.57	doubt	फलं सप्तदशसङ्ख्यम् । तस्मात् तत्र तावदन्तरं स्यात् ।	y	
+L35.59	slip	तन्मूलं तावदन्तरं स्यात्	This estimate is far too large. If the larger Sine \(S\) is rounded down by 1/2, the error in the smaller Sine \(s\) is \(\sqrt{s^2+S-1/4}-s\), about 54 for \(s=5\).	
+L35.69	formula	चरान्तरविनाड्यस्त्रिंशद्धतास्तद्राश्युदयविनाडीभिः ह्रियन्ते	y	
+L36.2	term	उत्क्रमणं; अपक्रम	y	
+L36.10	doubt	अयनस्थं ... कियांश्चिदपि स्यात्	y	
+L36.34	term	स्वस्तिक	-	
+L36.36	term	प्रवहवायु	y	
+L36.72	term	विक्षेपकोटिमण्डल	y	
+L36.87	formula	विक्षेपदृक्क्षेपवधे त्रिमौर्व्या निहत्य तत्कोटिवधेन भक्ते	y	
+L36.109	term	अस्तार्कः	y	
+L36.119	formula	तदेकोऽस्तार्कः ... स इतरोऽस्तार्कः	y	
+L36.128	term	रदमण्डलम्	y	
+L36.132	formula	विक्षेपस्य वलनगुणनं वलनषोडशकवर्गान्तरमूलेन हरणम्	y	
+L37.12	term	सितस्य	y	
+L37.14	term	पञ्चीकरण	y	
+L38.7	term	यामयोः	y	
+L39.23	formula	भूव्यासार्धं रविभूविशेषार्धेन हत्वा ... वर्गयोगपदेन हृत्वा	y	
+L39.23	slip	रविस्फुटयोजनकर्णतद्बिम्बविशेषार्धवर्गयोगपदेन	For a line that touches both globes the divisor is exactly the distance between the centers. His divisor is the slanting line through the ends of the two diameters.	
+L40.7	formula	यदि दिनगत्यन्तरेण षष्टिर्नाड्यो लभ्यन्ते	y	
+L41.1	term	निमीलनोन्मीलन	y	
+L41.15	slip	तदैव परमो ग्रासः	The comparison shows that the bite is greater then than at the end of the half month. It does not give the exact moment of the greatest bite.	
+L43.5	term	लक्षणया	y	
+L43.14	term	विक्षेपकोटिमण्डल	y	
+L43.16	term	पातोनार्कभुजागुणः	y	
+L43.18	formula	परमक्षेपकोटिघ्नः … शोधयेद् विषमे पदे	In today’s notation: \(\Delta t=\pm\frac{60}{\Delta v}\,|w-u|,\quad \sin^2w=(\sin u\cos i/\cos\beta)^2+\sin^2\beta\). Here \(u\) is the base arc of the Sun less the node, \(i\) the greatest latitude, \(\beta\) the latitude, \(\Delta v\) the difference of the daily motions; the time is in nāḍikās.	
+L44.25	term	स्वस्तिक	-	
+L44.25	term	नतकाल	y	
+L44.34	term	उत्क्रम	y	
+L44.41	formula	नतज्याक्षज्ययोर्घातः त्रिज्याप्तस्तस्य कार्मुकम्	y	
+L44.63	term	इडाभाग; पिङ्गलाभाग	y	
+L44.64	doubt	आक्षं तत्	y	
+L44.67	term	सप्तत्यंशवृत्त	y	
+L44.79	term	उल्लेख; अपसव्य; अंशुविमर्द	y	
+L44.80	term	मध्यतमस्कार्ध	y	
+L44.81	term	हनुभेदपार्श्वभेदपायुभेद	y	
+L44.82	term	संहिता	y	
+L45.17	formula	मध्येष्टविक्षेपान्तरवर्गं … तद्विक्षेपयोगवर्गम्	y	
+L45.43	term	प्राणकलान्तर	y	
+L45.54-55	formula	परमापक्रमकोट्या … स्पष्टापक्रमकोटिर्द्युज्या	y	
+L45.72	term	स्वस्वकलामार्ग	y	
+L45.102	term	वसन्ततिलकेन	-	
+L45.127	term	कोट्यपक्रम	y	
+L45.160	formula	परमापक्रमकोटितुल्यम्	In today’s notation: \(K\operatorname{Cos}d/R=\operatorname{Cos}\epsilon\). The two projection factors reduce to the Cosine of the obliquity, with \(K\) the complementary day radius and \(d\) the dṛkkṣepa.	
+L45.167	term	कोटिस्वाहोरात्रार्धम्	*koṭisvāhorātrārdha*: The radius of the day circle that belongs to the point of the ecliptic a quarter circle away, not the complement of the day radius.	complementary day radius
+L45.174	term	भुजापक्रम	y	
+L45.189	formula	तयोरितरस्य कोट्या द्वौ भुजौ गुणयित्वा	y	
+L45.191	formula	विक्षेपस्य ऋजूकरणायापक्रमयोगवियोगयोग्यत्वाय	-	
+L45.205	term	द्वितीयस्फुटचन्द्रः	y	
+L45.209	term	व्यतीपात	y	
+L45.216	term	सायनपातात्	y	
+L45.229	term	विक्षेपमण्डलपार्श्वद्वयम्	y	
+L45.242	formula	तद्बाहुफलवर्गैक्यमूलं क्रान्तिः परा विधोः	y	
+L45.275	term	स्वस्तिक	-	
+L45.289	doubt	अयनचलनाभावे तु	y	
+L45.293	term	काललग्न	y	
+L45.299-303	formula	परमापक्रमस्वदेशलम्बककाललग्नकोटिघातात्	In today’s notation: \(d=R\,|\sin\phi\cos\varepsilon+\cos\phi\sin\varepsilon\cos\tau|\). The dṛkkṣepa \(d\) from the geographical latitude \(\phi\), the obliquity \(\varepsilon\), and the time ascendant \(\tau\). Before the bars are set, the sum is positive toward the south.	
+L45.342	formula	त्रयाणां वर्गयोगस्य मूलं बिम्बान्तरं स्फुटम्	In today’s notation: \((C/R)^2=(\cos\beta_M\sin\Delta)^2\) \(+\,(\cos\beta_S-\cos\beta_M\cos\Delta)^2\) \(+\,(\sin\beta_M-\sin\beta_S)^2\). \(C\) is the chord between the two centers, \(\Delta\) the corrected difference in longitude, \(\beta_M\) and \(\beta_S\) are the latitudes with their signs; the chord is taken apart in the direction of the Sun’s longitude.	
+L45.346	formula	त्रयाणामपि वर्गैक्यमूलं बिम्बान्तरम्	In today’s notation: \((C/R)^2=((\cos\beta_S+\cos\beta_M)\sin(\Delta/2))^2\) \(+\,((\cos\beta_S-\cos\beta_M)\cos(\Delta/2))^2\) \(+\,(\sin\beta_M-\sin\beta_S)^2\). The same chord, taken apart in the direction halfway between the two longitudes.	
+L45.347	term	दृक्कर्ण	*dṛkkarṇa*: The distance from the observer to the center of the body, in contrast to its distance from the center of the Earth.	observer’s hypotenuse
+L45.349	formula	चापितं धनमेवात्र बिम्बान्तरधनुषि	y	
+L45.351	formula	कृत्स्नविष्कम्भभक्तमेव सितम्	y	
+L45.358	formula	उन्नतिश्चन्द्रशृङ्गस्य नतिर्वा	y	
+L45.367	term	अनुष्टुभ्	-	
+L45.378	term	बिम्बान्तरालार्धज्या	y	
+L45.439	doubt	दृङ्मण्डलद्वयान्तरालद्वयम्	y	
+L45.452	term	योगभाग	y	
+L45.457	term	उदयास्तमयभाग	y	
+L46.1	term	ग्रहयुद्ध	y	
+L46.11	term	श्रौतकर्मणि	y	
+L46.11	term	प्रायश्चित्त	y	
+L46.11	term	मन्त्रलिङ्ग	y	
+L47.9	term	एकसूत्रमध्यगतत्वम्	y	
+L47.13	term	कल्यब्द	-	
+L47.17	term	कल्प	y	
+L47.19	term	ऐतिह्यम्	y	
+L47.27	term	सावित्री	y	
+L47.29	term	अभ्युदितेष्टि	*abhyuditeṣṭi*: An offering made when the Moon is seen to rise after the new-moon offering has been begun too early.	abhyuditeṣṭi
+L47.35	term	विचृतौ	y	
+L47.38	term	लोक्येते … लोकः	y	
+L47.42	term	अगस्त्य; सप्तर्षि	y	
+L47.46	term	योगकला	y	
+L47.54	term	कुहू	y	
+L47.67	doubt	खवेदघ्नाब्दसंयुक्ताः	Mañjula’s day count leaves out 357 days, 51 weeks, for every year that has passed. The 40 degrees a year put their motion back.	
+L47.71	term	जलेशदिशि	y	
+L47.73–74	formula	नतिज्यारहितार्काग्रा शङ्क्वग्रम्	-	
+L47.76	formula	षड्गुणाश्च घटिका लवाः	In today’s notation: \(|\Delta\lambda|=6^\circ\,\Delta t\), with \(\Delta t\) in ghaṭikās. The sign depends on the direction.	
+L47.85	term	चित्रा	y	
+L47.86	term	तिष्य	y	
+L47.98	doubt	स्फुटकेन्द्रायनान्तः	y	
+L47.99	formula	शिष्टसावनमध्यार्ककलार्धं परमं फलम्	y	
+L47.108	term	नवांश	y	
+L47.110	formula	तदन्तरदलं … तद्योगदलम्	y	
+L47.111	term	मैत्र	y	
+L47.115–116	doubt	किन्नरा भस्य नाडिकाः … लोकाधिका	-	
+L47.116	number	लोक; स्तुहि	In letters, the last digits first: *lo* 3, *kā* 1; *stu* 6, *hi* 8. A nāḍikā is here a sixtieth of an asterism, 13′ 20″. So 201 and 214 of them are 2,680′ and 2,853′; half the difference is 86′ and half the sum 2,767′, the two results that he gives.	13 more
+L47.119	doubt	मान्दे भार्धं भिदास्तु वा	-	
+L47.126–127	formula	तन्मध्यकालजं शुक्रस्फुटमध्यं तु षड्भयुक् शीघ्रोच्चम्	y	
+L47.128	term	वृद्धे बाले	y	
+L47.133	number	शबरैः; सेवकाः; शरादानैः; देवकी	In letters, the last digits first: *śa* 5, *ba* 3, *rai* 2; *se* 7, *va* 4, *kā* 1; *dā* 8, *nai* 0; *de* 8, *va* 4, *kī* 1. *Śarāḥ*, arrows, are 5. Five times 583.92 days are 8 years less 148 ghaṭikās.	there are 5
+L47.133	doubt	शरादानैर्देवकीघटिकोनितैः	-	
+L47.135	term	यमे भानौ	-	
+L47.137	doubt	तत्पञ्चांशे निरन्तरे	A fifth of the circle, 72 degrees: that is how far the five places lie from one another.	
+L47.140	doubt	युक्तदक्षशिष्यगुणान्वितः	y	
+L47.149	number	तत्त्वाब्दात्; त्रिकोण	In letters, the last digits first: *ta* 6, *ttva* 4. In 46 years Mercury makes 145 revolutions of its anomaly.	46 years
+L47.149–150	doubt	सौराच्चान्द्रादधः … ज्ञकेन्द्रभगणाः क्रमात्	-	
+L47.150	number	शिवाय; कृष्णोत्सव	In letters, the last digits first: *ka* 1, *viḥ* 4; *śi* 5, *vā* 4, *ya* 1; *dhā* 9, *trī* 2, *jaḥ* 8; *kṛ* 1, *ṣṇo* 5, *tsa* 7, *va* 4. The revolutions belong to 13, 46, and 263 years.	829
+L47.151	number	मनीषा; गजैः; यतीन्द्रे; विह्वले	In letters, the last digits first: *ma* 5, *nī* 0, *ṣā* 6; *ga* 3, *jai* 8; *ya* 1, *tī* 6, *ndre* 2; *vi* 4, *hva* 4, *le* 3. In 605, 83, 261, and 344 years Jupiter goes round 51, 7, 22, and 29 times.	in 83
+L47.151	doubt	भगणाः प्रायशो गजैः	-	
+L47.159	formula	कालद्वयान्तरे भुक्तिर्मध्यमा … चतुरंशफलम्	y	
+L47.164	formula	अन्तरं त्रिज्यया हत्वा कोटिबाणहृतम्	y	
+L47.169	term	परमाचार्य	y	
+L47.174	formula	कल्यब्दाद् भगणघ्नात् … लक्षद्वयहृतात् कलाः	y	
+L47.174	doubt	नानानिभहृतम्	A kalpa of 1,000 yugas has 4,000 quarters of a yuga. So the elapsed time is counted here in quarter yugas.	
+L47.180	number	धीस्थैः; असङ्ख्या; गोतलैः	In letters, the last digits first: *dhī* 9, *sthai* 7; *sthū* 7, *lā* 3; *a* 0, *sa* 7, *ṅkhyā* 1; *go* 3, *ta* 6, *lai* 3.	37 revolutions
+L47.181	number	गोवधैः; सुम्भ	In letters, the last digits first: *go* 3, *va* 4, *dhai* 9; *pha* 2, *la* 3; *su* 7, *mbha* 4.	32 revolutions
+L47.181	doubt	अंशपादाधिकश्चार्कैर्गोवधैः फलपर्ययाः	-	
+L47.195	term	ब्रह्मदैवते	y	
+L47.193–194	formula	बिम्बयोगो … ग्रहणस्थितिकालोत्थगत्यन्तरसमम्	y	
+L47.198–199	number	गिरीन्द्रे; गिरीन्द्रैः	In letters, the last digits first: *gi* 3, *rī* 2, *ndre* 2. The 223 months, 18 years and 11 days, are called the saros today.	223 months
+L47.216	number	हंसाढ्ये	In letters, the last digits first: *haṃ* 8, *sā* 7, *ḍhye* 1.	day 178
+L47.217	term	निमीलन; उन्मीलन	y	
+L47.222	number	बालप्रियम्; सुखसर्पणम्	In letters, the last digits first: *bā* 3, *la* 3, *pri* 2, *yaṃ* 1; *su* 7, *kha* 2, *sa* 7, *rpa* 1, *ṇaṃ* 5; *vai* 4, *ṣṇa* 5, *vaṃ* 4, *nu* 0, *maḥ* 5. The third angle is the difference of the first two.	5 signs 4° 54′
+L47.222	doubt	षण्मासे वैष्णवं नुमः	-	
+L47.227	number	सर्वव्यासे; लताव्यासे	In letters, the last digits first: *sa* 7, *rva* 4; *la* 3, *tā* 6. Half a unit at a distance of 47 is seen under 37 minutes of arc, at a distance of 63 under 27: again nearly as 4 to 3.	of 63
+L47.229–231	formula	विमर्दस्थितिकालौ … बिम्बवियोगश्च योगश्च	y	
+L47.232	doubt	भलिप्ताघ्नान् निरक्षासुभिः	y	
+L47.236–237	formula	वर्गाभ्यां योगभेदयोः मूलार्धं मध्यविक्षेपः	y	
+L47.237	number	लोकाप्ताः	In letters, the last digits first: *lo* 3, *kā* 1.	13:
+L47.242–245	formula	नतांशयोर्युतेरर्धम् … भेदार्धम्	y	
+L47.245–246	doubt	अयनान्तार्कयुक्कोटिः … कोटिचापम्	y	
+L47.247	formula	अन्तरार्धं तयोः क्षेपः परमः	y	
+L47.248–251	formula	तारानतान्तराद्भूमेः परिधिः	y	
+L47.251	term	वंश	y	
+L47.253–254	formula	त्रिज्याघ्ना दृग्गतिज्याप्ताः … तद्धृतं वृत्तं भुवः	In today’s notation: \(\tau=R\,\Delta t/J,\quad p_i=\bar\omega_i\tau/60,\quad C_i=RC_\oplus/p_i\). \(\tau\) is the greatest parallax in longitude as a time, \(J\) the dṛggati Sine, \(\bar\omega_i\) the mean daily motion, \(C_i\) the circumference of the orbit.	
+L47.256–257	formula	इन्दोः स्वभगणाभ्यस्ता कक्ष्यार्कभगणैर्हृता अर्ककक्ष्या	In today’s notation: \(C_\odot=C_{\mathrm{Moon}}N_{\mathrm{Moon}}/N_\odot\). The Sun’s orbit from the Moon’s and the numbers of revolutions, if both move equally fast in yojanas.	
+L47.264	number	मुक्ते	-	
+L47.265	slip	ह्योभसंयुतिः	-	
+L47.267	doubt	प्रत्यग्दृश्याददृश्येऽन्यत् पर्व पर्याययोर्द्वयोः	y	
+L47.275	formula	दृष्टानीतनिमीलनोत्थगतिभेदाभ्यस्तमन्त्यं गुणम्	y	
+L47.276	number	मनूनां द्वयम्; नभोऽश्वि; तिथिघटी; नखकलाभिः	The Manus are 14, the sky 0, the Aśvins 2, the lunar days 15, the nails 20. “A pair” means the two circumferences.	both 14° less 20′
+L47.277	number	रदद्वयम्; सिद्धकला; द्व्यक्षकला	The teeth are 32, the siddhas 24, the senses 5. So the values are 31° 36′, and 30° 44′ and 32° 28′.	32° less 24′
+L47.278	formula	तद्दिनार्धपरिधिद्वयान्तरेणाहता स्वनतशिञ्जिनी हृता त्रिज्यया	y	
+L47.284	term	कल्यब्द	y	
+L47.287	term	बीज	y	
+L47.288	term	राहु	y	
+L47.289	formula	भवभानूनिते शाके बीजघ्ने शबरोद्धृते	y	
+L47.292	doubt	धनशतलयहान्मन्दवैलक्ष्यरागैः	y	
+L47.295	doubt	अभ्रशराक्षिभक्ते	y	
+L47.296	term	चलतुङ्ग	y	
+L47.308	number	वस्वेकेषु	Said in words: *vasu* 8, *eka* 1, *iṣu* 5, *yuga* 4.	8, 1, 5, and 4
+L47.308	number	मनुयुगम्	-	
+L47.308	doubt	वस्वेकेषु युगघ्नं मनुयुगम्	He quotes only the beginning. Śaṅkaranārāyaṇa gives both verses in his commentary on the *Laghubhāskarīya* (2.22) and explains them: *manuyuga* is 27 3/4, the yugas gone since the present Manu began; times 8, 1, 5, and 4 it corrects the Sun, the Moon, its apogee, and its node. As the print divides the words, *vasvekeṣu yugaghnam*, the four numbers can’t be seen.	
+L47.317	doubt	वसुद्वियमाः	y	
+L47.319	doubt	सङ्क्रान्तितिथिध्रुवकाः	y	
+L47.320	formula	प्रत्यब्दं तत्सहितो रविरुत्तरविषुवदादिः स्यात्	y	
+L47.326	formula	त्रैराशिकेनानीतां ग्रहगतिं त्रीषुविश्वमितशाकानीताद् विशोध्य	y	
+L47.332	term	दिव्याब्द	y	
+L47.332	term	औदयिक	y	
+L47.345	slip	ज्ञगुर्वोर्भगणेभ्यः	-	
+L47.372	slip	वर्षकालषड्त(?)न्तर	The end of the quotation is damaged in the print. At {{L47.429}} the whole verse stands.	
+L47.383	doubt	रुद्रपरमेश्वरात्मजनारायणमाधवादिभ्यः	y	
+L47.385	term	परहित	y	
+L47.387	term	द्विज	-	
+L47.394-397	formula	एभिस्त्रैराशिकानीतं फलं पुनरपि तत्रैव संस्कार्यम्	y	
+L47.403	term	भार्गव	y	
+L47.407	number	शशिशून्याक्षिबाणाङ्गशशि	-	
+L47.408	term	पदभा	y	
+L47.425	term	स्वर्गतेषु	-	
+L47.427	term	पलाङ्गुल	y	
+L47.434	number	गजोऽसौ सोमतुल्ये	In letters, the last digits first: *ga* 3, *jo* 8, *sau* 7, *rā* 2, *ma* 5, *tu* 6, *lye* 1.	1,652,783
+L47.434	doubt	गजोऽसौ सोमतुल्येऽह्नि निशान्ते बुधवारगे	-	
+L48.2	term	देवता	y	
+L48.4	term	तिमिङ्गिल	y	
+L48.5	term	स्वयंभू	-	
+L48.7	term	दैवज्ञ	y	
+L48.10	term	ब्राह्मण	-	
+L48.18	term	श्रौतस्मार्तकर्माणि	y	
+L48.21	term	मुहूर्त	-	
+L48.21	term	सांवत्सर	y	
+L48.23	term	नक्षत्रसूचक	y	
+L48.23	term	अन्धतामिस्र	y	
+L48.27	term	पङ्क्तिदूषक	y	
+L49.1	term	मङ्गल	y	
+L49.1	term	प्रतिकञ्चुक	-	
+L49.1	term	अदृष्ट	y	
+L49.9	term	आरोप	y	
+L49.11	term	शिक्षा	y	
+L49.13	term	मीमांसा	y	
+L49.19	term	विद्यास्थान	y	
+L49.21	term	वेदाङ्ग	-	
+L49.22	term	वेदपुरुष	y	
+L49.23	term	रहस्य	y	
+L49.25	term	स्वाध्यायविधि	y	
+L49.25	term	प्रत्यवाय	y	
+L49.29	term	ज्योतिर्ज्ञान	y	
+L49.31	term	देवाः	y	
+L49.32	term	धर्मसूत्र	y	
+L49.37	term	धिग्दण्ड, वाग्दण्ड, आदानदण्ड, वधदण्ड	y	
+L49.43	term	क्षत्रिय	y	
+L49.50	term	तपोभिः	y	
+L50.5	term	सुत्वन्	-	
+L50.6	doubt	ज्योतिश्चक्रकुमध्यमर्कशशिनोरूर्ध्वं परेषां ततः	It is not said what lies higher. We take it to be the center from which the motion is reckoned: for the other planets that is not the center of the Earth.	

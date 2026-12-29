@@ -1,0 +1,91 @@
+place	right	changed to	found
+G04.10-16	subtracted	added	yes
+G05.118-125	smaller	greater	yes
+G06.15-19	upright	base	yes
+G06.255-257	rising	setting	yes
+G04.243-248	multiplied	divided	yes
+G06.64-68	backwards	forwards	yes
+G05.14-19	first	second	yes
+G06.20-27	base	upright	yes
+G06.92-97	inside	outside	yes
+G12.102-110	first	second	yes
+G12.374-381	east	west	yes
+G12.915-919	arc	Sine	no
+G12.79-87	more	less	yes
+G12.1077-1083	difference	sum	yes
+G12.606-610	hypotenuse	upright	yes
+G12.813-817	24	22	yes
+G12.1181-1189	square of	cube of	yes
+G12.393-398	divided	multiplied	yes
+G16.1	all	some	yes
+G17.554-559	difference	sum	yes
+G17.283-292	divide	multiply	yes
+G16.155-159	square of	cube of	yes
+G16.45	upright	base	yes
+G17.161-168	not		yes
+G17.457-465	20	28	yes
+G17.510-515	second	third	yes
+G17.525-531	base	upright	yes
+G22.102-107	east	west	yes
+G19.52-59	shorter	longer	yes
+G18.83-89	difference	sum	yes
+G18.118-124	not		yes
+G20.44-49	sum	difference	yes
+G22.83-89	sets	rises	yes
+G19.26-31	second	third	yes
+G20.3-5	multiply	divide	yes
+G19.21-25	above	below	yes
+G32.435-440	divide	multiply	yes
+G26.16-19	difference	sum	yes
+G32.174-180	only		no
+G32.244-249	more	less	yes
+G32.281-283	not		yes
+G32.93-97	subtracted	added	no
+G27.34-44	smaller	greater	no
+G32.50-53	19	59	yes
+K02.5-10	apogee	perigee	yes
+K12.243-248	hypotenuse	upright	yes
+K08.21-27	60	80	yes
+K12.217-227	perigee	apogee	yes
+K12.176-181	circumference	diameter	yes
+K08.119-123	ecliptic	horizon	yes
+K12.411-414	base	upright	yes
+K12.450-455	true	mean	yes
+K11.23-25	solar	lunar	yes
+K12.228-233	apogee	perigee	yes
+L03.90-91	fast	slow	yes
+L03.75-80	hypotenuse	upright	yes
+L05.119-123	not		yes
+L12.3-5	half	a quarter of	yes
+K13.142-147	odd	even	yes
+K13.205-212	base	upright	yes
+L02.1-4	equator	ecliptic	yes
+L03.130-136	only		no
+L03.21-26	true	mean	yes
+L33.64-68	half	a quarter of	yes
+L32.27-31	hypotenuse	upright	yes
+L30.80-84	base	upright	yes
+L32.32-38	zenith	horizon	yes
+L33.150-151	not		yes
+L25.29-37	arc	Sine	yes
+L31.14-17	upright	base	yes
+L33.48-52	diameter	circumference	yes
+L23.29-35	colatitude	latitude	yes
+L36.110-113	setting	rising	yes
+L36.101-107	arc	Sine	yes
+L34.70-75	true	mean	yes
+L36.142-145	rising	setting	yes
+L34.49-57	difference	sum	yes
+L36.115-119	multiply	divide	yes
+L45.178-185	declination	latitude	yes
+L35.66-69	30	40	yes
+L45.161-165	upright	base	yes
+L47.44-49	arc	Sine	yes
+L47.346-352	20	21	yes
+L47.61-66	solar	lunar	yes
+L48.3-6	true	mean	yes
+L47.330-336	even	odd	yes
+L47.370-374	55	65	yes
+L48.28-30	all	some	yes
+L47.309-313	mean	true	yes
+L46.8-12	only		no

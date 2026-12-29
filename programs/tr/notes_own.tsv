@@ -1,0 +1,45 @@
+# place	English words it hangs on, or nothing	text
+G17.348	a distinguished Kauṣītakin named Nārāyaṇa	Āḍhya, the rich one, is a title of eight great houses of Nambudiri Brahmins, and the Kauṣītakis are a school of the *Ṛgveda*. He calls him also Netranārāyaṇa, the lord ({{K13.220}}). From here to {{G26.68}} it is Nārāyaṇa’s commentary.
+G17.456		Here something is lost in the two manuscripts: the end of what is said on verse 16, and the beginning of the proof that follows. The text goes on in the middle of a drawing, squares of 5, 20, and 100 inside one square of 125.
+G18.238		After this something is lost in the manuscripts: the end of the commentary on verse 18, verse 19, and the beginning of its commentary. The editor put in the verse.
+G17.552		Some words are lost here.
+K07.32	there is a rise	Some words are lost in this sentence and in the next.
+G26.68		Here Nārāyaṇa’s commentary ends.
+# places where the text contradicts itself or the calculation (29 December 2026)
+G04.214	by that multiplier	By the square root of the multiplier, as the verse says and he himself two sentences later.
+G06.2	Half the product of this and the upright that rises from it	The volume of a pyramid is a third of base times height, not half.
+G07.2	Multiplied by its own root, this is the volume of the solid sphere	For the radius 1 this gives about 5.57. The volume is \(\frac43\pi r^3\), about 4.19.
+G11.69	between the uprights of the second and third Sines	224 is the difference between the first upright and the second. Between the second and the third it is 222.
+G12.179	growth of the Sine differences	What grows is the difference between one Sine difference and the next. The Sine differences themselves get smaller.
+G12.405	the diameter less the arrow	The proof takes the radius less the arrow, as he says in {{G12.384}} and {{G12.389}}.
+G12.674	Sines of a circle whose diameter is the square of the previous one	The radius is squared each time, not the diameter.
+G12.847	Twice that plus 1 is the sum of the squares	Twice the product is meant, 1,441,200, not twice the square just named.
+G16.45	equal to the sum of the squares of the shorter shadow and the gnomon	The square root of this sum is meant.
+G16.182	it has five sides	Counted along its edge it has six.
+G17.292	by the square of the Sine and the arc	By their sum, as the sentence before says.
+G17.317	that is a little larger than the cube	What is a little larger than the cube is the numerator of the rule that follows, \(n(n+1)(n+2)\). The sum is a sixth of it.
+G24.31	plus the difference	The square of the difference is meant, as in {{G24.20}}.
+G32.417	129 is left	149 is left: twice 129 less 109. The same slip comes again two sentences later.
+K05.4	the Moon’s revolutions in a kalpa	In a yuga: the count of the Sun that goes with it is for a yuga.
+L28.44	of half the day circle	Of the whole day circle, as the next sentence says.
+L31.52	equinoctial Sine times the Sine of the colatitude	The equinoctial shadow is meant, the base of the small triangle.
+L39.8	the remaining 3,300	4,410 less 1,050 is 3,360. The word for sixty is missing.
+L39.24	from the Earth’s radius	From the diameter: twice the arrow is as much as the distance falls short of it.
+L47.200	36,358 days	The letters give 36,358, but 3,263 lunar months are 96,358 days and 19 nāḍikās.
+L47.349	Subtract 4 from Venus’s revolutions	Jupiter is meant, as the verse says. The midnight system counts 364,220 revolutions of Jupiter in a yuga, the sunrise system 364,224.
+G32.227	427	In words, the last digits first: *bha*, the asterisms, 27; *veda*, the Vedas, 4. And 576 less 149 is 427.
+L47.132	year 237	In letters, the last digits first: *sa* 7, *dgu* 3, *rau* 2. In 237 years Jupiter goes round 20 times.
+L47.148	948 years	In letters, the last digits first: *dai* 8, *vā* 4, *dhī* 9, *naḥ* 0. In this time Venus’s fast apogee meets the Sun 593 times.
+L47.165	the turning points	The turning points of the anomaly, at 90 and 270 degrees, are the ends of the odd quadrants. The junctions of its two halves, at 0 and 180 degrees, are the ends of the even ones.
+L47.171	7 1/3°	They follow the days of the week: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn. For the Moon it is the place of its apogee at Mañjula’s epoch, 10 March 932. By today’s elements it stood at 7.4° then, on his own scale.
+L47.172	240°	When he quotes the verse again at {{L47.318}}, Saturn has 247: *adri*, mountain, 7, in place of *abhra*, cloud, 0.
+L47.196	the 358th full moon	In letters, the last digits first: *hi* 8, *ma* 5, *gau* 3. Today these 358 months, nearly 29 years, are called the inex.
+L47.197	10,572	In letters, the last digits first: *pra* 2, *tha* 7, *maṃ* 5, *jñe* 0, *yo* 1. By today’s values the 358 months have 10,571.95 days: just 3 nāḍikās less.
+L47.205	one of them once	In a cycle of 3,263 months the full moon moves 2 1/8° away from the node, and each of the seven kinds is about 4° wide. So six come twice and one once, 13 in all.
+L47.206	about 100 times	In 358 months the full moon moves 0.04° away from the node, and each of the seven kinds is about 4° wide.
+L47.404	on the bank of the Nilā	All the days from here to the end of this verse are calculated again in @sky{the list of what they saw}.
+L47.407	On day 1,652,000	The print has शशि, 1, where Parameśvara’s own book has खख, 0 and 0 (*Siddhāntadīpikā*, Madras 1957, p. 330); with it the number has only six digits. On that morning, 23 January 1422, the Sun was partly eclipsed. At the greatest bite it stood 11 degrees high, and a shadow was as long as he says in the next verse.
+L47.428	the northern part	By today’s calculation the Moon covered the Sun entirely between the Nilā and Gokarṇa. South of that line a thin southern rim stayed in sight, north of it a northern one.
+L47.432	Saturn	By today’s calculation it was Mars that stood beside the Moon that morning, 1.8 degrees away. Saturn was 33 degrees off.
+L47.434	On day 1,652,783	The print has सोम, 57, the word of {{L47.431}}, where we read राम, 52. So it is a Thursday morning, 16 March 1424, as he says, and the Moon and Jupiter went down at the same height to a tenth of a degree.
+L47.443	Saturn and Venus met	On this day they stood on opposite sides of the sky. If one reads हर for मन्द, Hara’s laughter for a gentle smile, it is day 1,678,281: on the evening of 5 January 1494 the two were 0.2 degrees apart.

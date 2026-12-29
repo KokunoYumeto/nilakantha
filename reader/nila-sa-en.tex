@@ -1,0 +1,13 @@
+% Nilakantha's commentary on the Aryabhatiya. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[10pt]{article}
+\usepackage[a4paper,left=20mm,right=20mm,top=22mm,bottom=20mm,headheight=16pt,headsep=11pt,footskip=24pt]{geometry}
+\input{preamble}
+
+\begin{document}
+\pagestyle{nila}
+\InputIfFileExists{front}{}{}
+\input{body}
+\ifBoth\end{paracol}\fi
+\InputIfFileExists{backmatter}{}{}
+\end{document}

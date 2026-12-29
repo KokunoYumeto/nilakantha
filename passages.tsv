@@ -1,0 +1,96 @@
+passage	chapter	verses	title	शीर्षकम्	pages of the print
+G01	Mathematics	1	Homage, and what the chapter is about	मङ्गलम्	I 1–3
+G02	Mathematics	2	The places of the numbers	संख्यास्थानानि	I 3–4
+G03	Mathematics	3	Square and cube	वर्गघनौ	I 4–5
+G04	Mathematics	4	The square root	वर्गमूलम्	I 5–19
+G05	Mathematics	5	The cube root	घनमूलम्	I 19–27
+G06	Mathematics	6	The area of a triangle and the volume of a pyramid	त्र्यश्रफलं षडश्रिघनफलं च	I 27–37
+G07	Mathematics	7	The area of a circle and the volume of a sphere	वृत्तफलं गोलघनफलं च	I 37–39
+G08	Mathematics	8	The figure with two parallel sides	विषमचतुरश्रफलम्	I 39–40
+G09	Mathematics	9	The area of any figure, and the chord of a sixth	सर्वक्षेत्रफलं षड्भागज्या च	I 40–41
+G10	Mathematics	10	The circumference of a circle	वृत्तपरिणाहः	I 41–42
+G11	Mathematics	11	The Sines from triangles and quadrilaterals	ज्यार्धानि	I 42–45
+G12	Mathematics	12	The Sines from their differences	खण्डज्याः	I 45–88
+G13	Mathematics	13	Circle, triangle, quadrilateral, level, and plumb line	वृत्तत्रिभुजचतुर्भुजसाधनम्	I 88–91
+G14	Mathematics	14	The circle of the shadow	स्ववृत्तविष्कम्भार्धम्	I 91–91
+G15	Mathematics	15	The shadow in lamplight	प्रदीपच्छाया	I 91–92
+G16	Mathematics	16	Two shadows, and the square of the hypotenuse	छायाद्वयं कर्णवर्गश्च	I 92–100
+G17	Mathematics	17	The arrows of a circle	वृत्तशरसंवर्गः	I 101–124
+G18	Mathematics	18	Two circles that overlap	ग्राससम्पातशरौ	I 124–132
+G19	Mathematics	19	The sum of a series	श्रेढीगणितम्	I 132–135
+G20	Mathematics	20	The number of terms	गच्छानयनम्	I 135–138
+G21	Mathematics	21	The pile	चितिघनः	I 138–142
+G22	Mathematics	22	The piles of squares and of cubes	वर्गचितिघनो घनचितिघनश्च	I 142–147
+G23	Mathematics	23	A product from squares	संवर्गानयनम्	I 147–149
+G24	Mathematics	24	Two factors from their product and their difference	गुणकारद्वयानयनम्	I 149–150
+G25	Mathematics	25	Interest on interest	मूलफलानयनम्	I 150–153
+G26	Mathematics	26	The rule of three	त्रैराशिकम्	I 153–156
+G27	Mathematics	27	Fractions	सवर्णनम्	I 156–158
+G28	Mathematics	28	Working backwards	विपरीतकर्म	I 158–159
+G29	Mathematics	29	Sums with one part missing	गच्छधनानयनम्	I 159–159
+G30	Mathematics	30	Beads and coins	गुलिकामूल्यम्	I 160–160
+G31	Mathematics	31	When two bodies meet	ग्रहयोगकालः	I 160–161
+G32	Mathematics	32, 33	The grinding	कुट्टाकारः	I 161–180
+K01	The Reckoning of Time	1, 2	The parts of time and of the circle	कालक्षेत्रविभागः	II 1–2
+K02	The Reckoning of Time	3	Meetings and vyatīpātas	योगा व्यतीपाताश्च	II 2–3
+K03	The Reckoning of Time	4	High and low, and the years of Jupiter	उच्चनीचपरिवर्ता गुर्वब्दाश्च	II 3–4
+K04	The Reckoning of Time	5	Years, months, and days	सौरचान्द्रसावननाक्षत्राणि	II 4–5
+K05	The Reckoning of Time	6	Intercalary months and omitted days	अधिमासा अवमदिनानि च	II 5–6
+K06	The Reckoning of Time	7, 8	The years of people, ancestors, and the shining ones	मनुष्यपितृदिव्यवर्षाणि	II 6–8
+K07	The Reckoning of Time	9	The rise and the decline of a yuga	उत्सर्पिण्यवसर्पिणी च	II 8–12
+K08	The Reckoning of Time	10	When Āryabhaṭa was twenty-three	आर्यभटस्य जन्मकालः	II 12–18
+K09	The Reckoning of Time	11	The beginning of time	कालप्रवृत्तिः	II 18–19
+K10	The Reckoning of Time	12, 13, 14, 15	The orbits and their order	ग्रहकक्ष्याः	II 19–27
+K11	The Reckoning of Time	16	The lords of the hours and of the days	होरेशा दिनपाश्च	II 27–31
+K12	The Reckoning of Time	17, 18, 19, 20, 21	Eccentric circles and circles of high and low	प्रतिमण्डलोच्चनीचवृत्तानि	II 31–54
+K13	The Reckoning of Time	22, 23, 25	From the mean planet to the true one	स्फुटीकरणम्	II 54–64
+L01	The Sphere	1	The ecliptic	अपमण्डलम्	III 1–3
+L02	The Sphere	2	What moves on the ecliptic	अपमण्डलचारिणः	III 3–4
+L03	The Sphere	3	The latitudes of the Moon and the planets	विक्षेपः	III 4–15
+L04	The Sphere	4	When a planet can be seen	दृश्यांशाः	III 15–15
+L05	The Sphere	5	Light and shadow on the globes	स्वच्छाया	III 15–21
+L06	The Sphere	6	The globe of the Earth	भूगोलः	III 21–22
+L07	The Sphere	7	Living things all around	भूगोलप्राणिनः	III 22–22
+L08	The Sphere	8	How the Earth grows and shrinks	भूमेर्वृद्धिरपचयश्च	III 22–23
+L09	The Sphere	9	The boat	नौदृष्टान्तः	III 23–24
+L10	The Sphere	10	The wind that turns the stars	प्रवहवायुः	III 24–25
+L11	The Sphere	11	Meru	मेरुः	III 25–27
+L12	The Sphere	12	The two poles	मेरुवडवामुखे	III 27–27
+L13	The Sphere	13	Sunrise in four cities	उदयास्तमयमध्याह्नार्धरात्राणि	III 28–28
+L14	The Sphere	14	Laṅkā and Ujjayinī	लङ्कोज्जयिन्यौ	III 28–30
+L15	The Sphere	15	How much of the sky is seen	भगोलदृश्यार्धम्	III 30–31
+L16	The Sphere	16	The sky at the poles	मेरुवडवामुखयोर्भगोलभ्रमणम्	III 31–31
+L17	The Sphere	17	Day and night at the poles and on the Moon	देवासुरपितृनराणां दिनानि	III 31–32
+L18	The Sphere	18	The circles of the observer	पूर्वापरदक्षिणोत्तरक्षितिजानि	III 32–33
+L19	The Sphere	19	The six o'clock circle	उन्मण्डलम्	III 34–35
+L20	The Sphere	20	Where the observer stands	द्रष्टृमध्यम्	III 35–36
+L21	The Sphere	21	The circles through the zenith	दृङ्मण्डलं दृक्क्षेपमण्डलं च	III 36–37
+L22	The Sphere	22	A sphere that turns by itself	गोलयन्त्रम्	III 37–39
+L23	The Sphere	23	The half shell of the sphere	अक्षावलम्बकौ	III 39–42
+L24	The Sphere	24	The day circle	स्वाहोरात्रार्धम्	III 42–45
+L25	The Sphere	25	The rising of the signs at Laṅkā	लङ्कोदयप्राग्ज्याः	III 45–47
+L26	The Sphere	26	The Earth Sine	क्षितिज्या	III 47–50
+L27	The Sphere	27	The rising of the signs elsewhere	स्वदेशराश्युदयाः	III 50–55
+L28	The Sphere	28	The height of the Sun from the time of day	इष्टशङ्कुः	III 55–57
+L29	The Sphere	29	The base of the gnomon	शङ्क्वग्रम्	III 58–58
+L30	The Sphere	30	Where the Sun rises and sets	अर्काग्रा	III 58–63
+L31	The Sphere	31	The Sun due east or due west	समशङ्कुः	III 63–67
+L32	The Sphere	32	The Sun at noon	मध्याह्नशङ्कुच्छाये	III 67–72
+L33	The Sphere	33	The dṛkkṣepa	दृक्क्षेपः	III 72–81
+L34	The Sphere	34	The dṛggati, and the shift of sight	दृग्गतिर्लम्बनं च	III 81–86
+L35	The Sphere	35	The correction for the latitude of the place	आक्षदृक्कर्म	III 86–89
+L36	The Sphere	36	The correction for the solstices	आयनदृक्कर्म	III 89–95
+L37	The Sphere	37	What covers what	ग्राह्यग्राहकौ	III 95–96
+L38	The Sphere	38	The middle of an eclipse	ग्रहणमध्यम्	III 96–97
+L39	The Sphere	39, 40	The shadow of the Earth	भूच्छाया	III 97–99
+L40	The Sphere	41	Half the duration	स्थित्यर्धम्	III 99–99
+L41	The Sphere	42	Half the totality	विमर्दार्धम्	III 99–100
+L42	The Sphere	43	What stays bright	ग्रासशेषः	III 100–101
+L43	The Sphere	44	The bite at a given moment	इष्टग्रासः	III 101–102
+L44	The Sphere	45	The deflection	वलनम्	III 102–106
+L45	The Sphere	46	The colors of the eclipsed Moon	ग्रहणवर्णाः	III 106–126
+L46	The Sphere	47	The eclipse that is not announced	अनादेश्यग्रहणम्	III 126–128
+L47	The Sphere	48	How the planets were established	ग्रहाणां साधनम्	III 128–158
+L48	The Sphere	49	The jewel of true knowledge	सज्ज्ञानोत्तमरत्नम्	III 158–160
+L49	The Sphere	50	The name of the book	आर्यभटीयं नाम	III 161–164
+L50	The Sphere		The end of the commentary	भाष्यसमाप्तिः	III 164–164

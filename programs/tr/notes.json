@@ -1,0 +1,6208 @@
+{
+"G01.1": [
+[
+"Good fortune!",
+"*śrīḥ*: An auspicious invocation; Śrī is also good fortune personified."
+]
+],
+"G01.4": [
+[
+"who pressed the soma",
+"*somasutvan*: The title marks someone who has performed the Vedic pressing of soma."
+]
+],
+"G01.7": [
+[
+"Brahman",
+"*brahma*: Nīlakaṇṭha takes this to name both the highest Brahman and the creator Brahmā."
+]
+],
+"G01.8": [
+[
+"Speech",
+"*vāk*: Speech personified, identified with Sarasvatī."
+],
+[
+"the Unborn",
+"*aja*: Here an epithet of the creator Brahmā."
+],
+[
+"the maker of night",
+"*kṣapākṛt*: An epithet of the Moon."
+]
+],
+"G01.9": [
+[
+"kalpa",
+"*kalpa*: A day in Brahmā’s life."
+],
+[
+"in the seventh age of a Manu, called Vaivasvata",
+"*vaivasvatākhyasaptamamanvantare*: Vaivasvata is the Manu whose age is meant."
+],
+[
+"since the beginning of Kali",
+"*caturyuge kalyāditaḥ*: Kali is the fourth age in the cycle."
+]
+],
+"G01.10": [
+[
+"āryā verse",
+"*āryā*: A verse of a metrical family defined by syllable weight."
+]
+],
+"G01.20": [
+[
+"Ka",
+"*kam*: A name of Brahmā, as the commentary explains at {{G01.27}}."
+],
+[
+"the highest Brahman",
+"*paraṃ brahma*: The ultimate reality, distinguished here from Brahmā as creator."
+]
+],
+"G01.27": [
+[
+"the four-faced one",
+"*caturmukhaḥ*: An epithet of Brahmā."
+]
+],
+"G01.31": [
+[
+"the Purāṇa",
+"*purāṇam*: The body of ancient lore conceived of here as a single teaching."
+]
+],
+"G01.35": [
+[
+"",
+"*svayambhū*: A name of Brahmā."
+],
+[
+"of the twice-born",
+"*dvijanmanām*: The second birth is Vedic initiation."
+],
+[
+"a limb of the Veda",
+"*vedāṅgam*: A discipline that supports the study and practice of the Veda."
+],
+[
+"sacred knowledge",
+"*brahma*: Neuter brahman, here in a verse about the Vedic standing of astronomy."
+]
+],
+"G01.47": [
+[
+"a counterfeit",
+"*pratikañcukam*: Someśvara glosses this as a reflected image or likeness."
+]
+],
+"G01.64": [
+[
+"",
+"*bhāve vā lyuṭ*: The same form, jñāna, can name the means of knowing or the act itself."
+]
+],
+"G03.1": [
+[
+"the four operations",
+"*parikarmacatuṣṭayam*: Addition, subtraction, multiplication, and division."
+]
+],
+"G04.3": [
+[
+"leading digit",
+"*antyāṅkaḥ*: The highest-place digit is the last when places are counted from the units."
+]
+],
+"G04.22": [
+[
+"",
+"In today’s notation: \\(d=\\max\\{j\\in\\{0,\\ldots,9\\}:j(20p+j)\\le 100r+b\\}\\). Next root digit given the root already obtained \\(p\\), the remainder \\(r\\), and the next pair of digits \\(b\\)."
+]
+],
+"G04.35": [
+[
+"ungrouped letters",
+"*vargākṣarāṇi; avargākṣarāṇi*: The grouped consonants are the five sets of five stops and nasals, from ka to ma; the ungrouped consonants here run from ya to ha."
+],
+[
+"30 is 5 plus 25",
+"In Āryabhaṭa’s syllables: *ṅa* has value 5, *ma* has value 25, and *ya* has their combined value, 30."
+]
+],
+"G04.40": [
+[
+"",
+"*kaṭapayāditvam*: A different alphabetic numeral system, named after ka, ṭa, pa, and ya, which all stand for 1 in that system."
+]
+],
+"G04.44": [
+[
+"4,320,000",
+"In Āryabhaṭa’s syllables: In *khyu*, *kh* is 2 and *y* is 30 in units of 10,000; in *ghṛ*, *gh* is 4 in units of 1,000,000. The two syllables give 320,000 and 4,000,000."
+],
+[
+"",
+"The example illustrates counting all the consonants in a conjunct, but it contains ungrouped y. Its value of 30 could also be supplied by grouped ṅ and m."
+]
+],
+"G04.50": [
+[
+"extra-long vowels",
+"*plutāḥ*: Vowels pronounced with three units of duration."
+]
+],
+"G04.54": [
+[
+"in terms of the non-square place it stands for 10",
+"In Āryabhaṭa’s syllables: *ha* is 10 in non-square-place units, or 100 in the units of the paired square place."
+]
+],
+"G04.60": [
+[
+"parārdha",
+"*parārdhaḥ*: The name of the 18th decimal place, \\(10^{17}\\), in the conventional list relevant here."
+]
+],
+"G04.86": [
+[
+"",
+"In today’s notation: \\((a\\,10^{i-1})(b\\,10^{j-1})=ab\\,10^{i+j-2}\\). The partial product starts at place \\(i+j-1\\), counting the units as place 1."
+]
+],
+"G04.87": [
+[
+"the principle of the meeting of two door leaves",
+"*kavāṭadvayasandhinyāyaḥ*: A name for a written multiplication procedure; the preceding sentence gives the alignment rule for its partial products."
+]
+],
+"G04.106": [
+[
+"splitting the multiplier by value",
+"*rūpavibhāgaḥ*: Splitting it into addends or factors, as distinct from taking its digits place by place."
+]
+],
+"G04.126": [
+[
+"",
+"In today’s notation: \\((a+b)^2=a^2+2ab+b^2\\). Squaring a number split into two parts."
+]
+],
+"G04.199": [
+[
+"",
+"In today’s notation: \\((n+1)^2-n^2=2n+1,\\qquad n=0,1,2,\\ldots\\). Successive differences of squares form the series of odd numbers."
+]
+],
+"G04.211": [
+[
+"",
+"In today’s notation: \\(\\sqrt{a/b}\\approx\\frac{\\lfloor\\sqrt{m^2ab}\\rfloor}{mb}\\). Approximation for numerator \\(a\\) and denominator \\(b\\), using the whole-number root after scaling by the chosen square \\(m^2\\)."
+]
+],
+"G04.240": [
+[
+"multiplication by factors",
+"*khaṇḍaguṇana*: Here the multiplier is split into factors, not into parts to be added."
+]
+],
+"G04.281": [
+[
+"",
+"In today’s notation: \\(\\frac{m_2}{d_2}\\left(\\frac{m_1}{d_1}x\\right)=\\frac{m_1m_2}{d_1d_2}x\\). Combining two applications of the rule of three."
+]
+],
+"G04.283": [
+[
+"the surd is given as a fraction",
+"*aṃśībhūtā karaṇī*: The fraction is the square from which the root is sought."
+]
+],
+"G04.288": [
+[
+"adding and taking away fractional parts",
+"*bhāgānubandhabhāgāpavāhayoḥ*: Here the fraction attached or removed is a fraction of the unit."
+]
+],
+"G04.305": [
+[
+"",
+"In today’s notation: \\(d_{\\mathrm{approx}}=s\\left(1+\\frac13+\\frac1{3\\cdot4}-\\frac1{3\\cdot4\\cdot34}\\right)=\\frac{577}{408}s\\). Baudhāyana’s approximate diagonal for a square of side \\(s\\)."
+]
+],
+"G04.309": [
+[
+"for work like laying out a hall at a sacrifice",
+"*kratau śālādikarmaṇi*: A kratu is a Vedic sacrifice; the śālā here is its ritual hall."
+]
+],
+"G04.323": [
+[
+"",
+"In today’s notation: \\(q=\\frac{u^2-N}{2u},\\qquad (u-q)^2=N+q^2\\). Refining an overestimate \\(u\\) of the root; the square of the correction is the new excess."
+]
+],
+"G04.327": [
+[
+"",
+"In today’s notation: \\(a_n=a_1+(n-1)d\\). Last term of an arithmetic series with common difference \\(d\\)."
+]
+],
+"G04.335": [
+[
+"rate of change of the square",
+"*vargagatiḥ*: Motion here means the change in the square per unit change in its root."
+],
+[
+"",
+"In today’s notation: \\(\\frac{b^2-a^2}{b-a}=a+b=2\\left(\\frac{a+b}{2}\\right)\\quad(a\\ne b)\\). The rate over an interval is twice the root at its midpoint."
+]
+],
+"G04.344": [
+[
+"from the tens place",
+"*daśamasthānāt*: The tens digit within a sexagesimal place, not the tenth sexagesimal place."
+]
+],
+"G04.350": [
+[
+"cubit",
+"*hasta*: The measure divided here into 24 fingerbreadths."
+]
+],
+"G04.371": [
+[
+"bring them down to the place below",
+"*avaropaṇam*: Exchange the parts for smaller parts in the next place."
+]
+],
+"G04.372": [
+[
+"",
+"In today’s notation: \\(p'=60p+q,\\qquad r'=60^2r-2(60p)q-q^2\\). One step in sexagesimal root extraction, with current root \\(p\\), remainder \\(r\\), and next digit \\(q\\)."
+]
+],
+"G04.382": [
+[
+"",
+"In today’s notation: \\(\\sqrt{a^2+b^2}=a+q,\\qquad b^2=q(2a+q)\\). Start with the known larger root \\(a\\) instead of squaring both quantities."
+]
+],
+"G04.386": [
+[
+"",
+"Taken as literal dividend and divisor, these quantities do not give the other side; the inverse procedure may be stated elliptically."
+]
+],
+"G04.390": [
+[
+"",
+"*śreḍhīkṣetra*: Each row represents one term of the series."
+],
+[
+"",
+"In today’s notation: \\(\\sum_{k=1}^{n}(2k-1)=n^2\\). The first \\(n\\) odd numbers make a square of side \\(n\\)."
+]
+],
+"G04.428": [
+[
+"cover every case",
+"*viśvatomukhatvam*: Literally, facing in every direction; here a quality of a sūtra."
+]
+],
+"G05.2": [
+[
+"non-cube place",
+"*aghanāt; ghanāt*: Counting from the units place, every third place starting there is a cube place."
+]
+],
+"G05.31": [
+[
+"a zero sign",
+"*śūnyacihnam*: The sign marking a skipped place in the root."
+]
+],
+"G05.54": [
+[
+"",
+"In today’s notation: \\((a+b)^3=a^3+3a^2b+3ab^2+b^3\\). The four terms of the cube of a number split in two."
+]
+],
+"G05.67": [
+[
+"with one place between",
+"*ekāntarite; ekāntaritatvam*: The first counts the intervening place; the second measures the shift between successive terms."
+]
+],
+"G05.72": [
+[
+"",
+"In today’s notation: \\(p_{\\mathrm{cube}}=3p-2\\). With units numbered 1, this gives the starting place for cubing a digit in place \\(p\\); it does not count digits carried into higher places."
+]
+],
+"G05.173": [
+[
+"from the north",
+"*saumyāt; yāmyācca*: The north is Soma’s quarter and the south is Yama’s."
+]
+],
+"G05.175": [
+[
+"in the northwest",
+"*vāyau*: The northwest is Vāyu’s quarter."
+]
+],
+"G05.177": [
+[
+"at the upper southeast corner",
+"*agnikoṇe*: The southeast is Agni’s corner; its height is given by ऊर्ध्वभागे."
+]
+],
+"G05.189": [
+[
+"",
+"In today’s notation: \\((a+b)^3=a^3+b^3+3ab(a+b)\\). The six pieces outside the two cubes are joined into three equal pairs."
+]
+],
+"G05.193": [
+[
+"",
+"In today’s notation: \\(n^3=n(n-h)(n+h)+nh^2\\). The two volumes after cutting off and repositioning a slice of width \\(h\\)."
+]
+],
+"G06.2": [
+[
+"the upright that its two halves share",
+"*samadalakoṭī*: The altitude common to the two right triangles into which the equilateral triangle is cut."
+],
+[
+"the upright that rises from it",
+"*ūrdhvabhujā*: The perpendicular height of the solid, not the upright in its base triangle."
+],
+[
+"Half the product of this and the upright that rises from it",
+"The volume of a pyramid is a third of base times height, not half."
+]
+],
+"G06.38": [
+[
+"ground segments",
+"*ābādhātmakayoḥ*: The two lengths cut off on the ground by the perpendicular."
+]
+],
+"G06.48": [
+[
+"",
+"In today’s notation: \\(x^2-y^2=(x+y)(x-y)\\). Difference of two squares."
+]
+],
+"G06.50": [
+[
+"",
+"In today’s notation: \\(x^2+y^2=2xy+(x-y)^2\\). Sum of two squares in terms of the product and difference."
+]
+],
+"G06.71": [
+[
+"",
+"In today’s notation: \\((p,q)=\\left(\\frac{g^2+a^2-b^2}{2g},\\frac{g^2-a^2+b^2}{2g}\\right)\\). The two ground segments in {{G06.71}}, for ground \\(g\\) and sides \\(a\\ge b\\), when the foot lies on the ground."
+]
+],
+"G06.77": [
+[
+"",
+"In today’s notation: \\(h=\\sqrt{s^2-(s/2)^2}=\\frac{\\sqrt{3}}{2}s\\). Altitude of an equilateral triangle of side \\(s\\)."
+]
+],
+"G06.85": [
+[
+"",
+"*pātarekhā*: Here each of the two segments of the perpendicular from the crossing to the midpoint of a parallel side."
+]
+],
+"G06.92": [
+[
+"irregular quadrilateral",
+"*viṣamacaturaśra*: The third class of quadrilateral in {{G08.4}}, distinguished from the square and the rectangle. The one constructed here is a trapezoid."
+]
+],
+"G06.110": [
+[
+"serve as spokes",
+"*arasthānīyāni*: A spoke is a line from the center to the circumference, as on a wheel."
+]
+],
+"G06.204": [
+[
+"",
+"The orientation of the interval is not clear. Equal steps along a straight hypotenuse give equal changes in height, but the horizontal spacing of the hanging strings measures the other leg."
+]
+],
+"G06.237": [
+[
+"",
+"In today’s notation: \\(VO:OM=2:1\\). The crossing \\(O\\) divides the median from the corner \\(V\\) to the midpoint \\(M\\) in the ratio \\(2:1\\)."
+]
+],
+"G06.278": [
+[
+"",
+"In today’s notation: \\(H^2=\\frac{2}{3}a^2,\\qquad H=a\\sqrt{\\frac{2}{3}}\\). Height \\(H\\) of the regular pyramid with six edges of length \\(a\\)."
+]
+],
+"G06.288": [
+[
+"the square of the hypotenuse less 1/3",
+"The calculation that follows takes 3/4 of the square of the hypotenuse, not 2/3."
+]
+],
+"G06.301": [
+[
+"figure with nine edges",
+"*navāśrakṣetram*: A triangular prism."
+]
+],
+"G07.22": [
+[
+"every pair will make a rectangle",
+"With finitely many pieces the outer edges stay curved. The rectangle comes out only in the limit."
+]
+],
+"G07.24": [
+[
+"in stages beginning with pairs of atoms",
+"*dvyaṇukādikrameṇa*: A *dvyaṇuka* is a unit of two atoms in the Vaiśeṣika account of how composite bodies form."
+]
+],
+"G08.5": [
+[
+"variable",
+"*niyatam; aniyatam*: The distinction is whether the side lengths fix the diagonals. The variable-diagonal “square” and “rectangle” include what are now called a rhombus and an oblique parallelogram, respectively."
+]
+],
+"G08.8": [
+[
+"with unequal perpendiculars",
+"*samalambam; viṣamalambam*: The perpendiculars are dropped from the ends of the face to the ground. When they are equal the face and ground are parallel."
+]
+],
+"G10.13": [
+[
+"",
+"In today’s notation: \\(C/D\\notin\\mathbb Q\\). Incommensurability of the circumference and diameter."
+]
+],
+"G10.18": [
+[
+"3,927",
+"Said in words, the last digits first: *bha* = 27 asterisms, *nanda* = 9 Nandas, *agni* = 3 sacrificial fires."
+],
+[
+"1,250",
+"Said in words, the last digits first: *kha* = 0, *bāṇa* = 5 arrows of *kāma*, *sūrya* = 12 Suns."
+]
+],
+"G10.31": [
+[
+"2,827,433,388,233",
+"Said in words, the last digits first: *vibudha* = 33 shining ones, *netra* = 2 eyes, *gaja* = 8 elephants, *ahi* = 8 serpents, *hutāśana* = 3 fires, *tri* = 3, *guṇa* = 3 qualities, *veda* = 4 Vedas, *bha* = 27 asterisms, *vāraṇa* = 8 elephants, *bāhu* = 2 arms."
+],
+[
+"",
+"*nikharva*: The name of the \\(10^{11}\\) place here."
+]
+],
+"G10.37": [
+[
+"",
+"*vyāpyavyāpakabhāva*: Literally the relation of the pervaded to the pervader: wherever the former holds, the latter holds."
+]
+],
+"G11.1": [
+[
+"21,600",
+"Said in words, the last digits first: *kha* = 0 twice, *ṣaḍghana* = 216, the cube of 6."
+]
+],
+"G11.9": [
+[
+"Sine differences in minutes",
+"*kalārdhajyāḥ*: The table in the gītikā chapter gives differences, not cumulative Sines, as {{G11.63}} makes explicit."
+]
+],
+"G11.16": [
+[
+"",
+"*samacāpajyārdhāni*: The second reading takes the equality to be between a Sine and its own arc, rather than between successive arc segments."
+]
+],
+"G11.59": [
+[
+"",
+"In today’s notation: \\(S(\\theta/2)=\\tfrac12\\sqrt{S(\\theta)^2+(R-C(\\theta))^2}=\\sqrt{R(R-C(\\theta))/2}\\). Halving the arc using the Sine \\(S\\) and Cosine \\(C\\)."
+]
+],
+"G11.63": [
+[
+"225",
+"In Āryabhaṭa’s syllables: *ma* = 25, *khi* = 200."
+]
+],
+"G11.69": [
+[
+"224",
+"In Āryabhaṭa’s syllables: *bha* = 24, *khi* = 200."
+],
+[
+"between the uprights of the second and third Sines",
+"224 is the difference between the first upright and the second. Between the second and the third it is 222."
+]
+],
+"G11.77": [
+[
+"7",
+"In Āryabhaṭa’s syllables: *cha* = 7."
+],
+[
+"",
+"In today’s notation: \\(V_n=R-S_{24-n},\\qquad V_n-V_{n-1}=S_{25-n}-S_{24-n}\\quad(1\\le n\\le24)\\). Versed Sines \\(V_n\\) accumulate the tabular Sine differences in reverse order."
+]
+],
+"G11.87": [
+[
+"",
+"In today’s notation: \\(C\\approx384R\\sin(\\pi/192)\\). The circumference is approximated by the perimeter of the inscribed 192-gon."
+]
+],
+"G12.6": [
+[
+"the Sine that is as long as its arc",
+"*cāpajyārdham*: The Sine is treated as equal to its arc at the working precision; see {{G11.86}}."
+]
+],
+"G12.16": [
+[
+"distributively",
+"*vīpsā*: Repetition makes an expression apply separately in each case."
+]
+],
+"G12.28": [
+[
+"222",
+"In Āryabhaṭa’s syllables: *pha* = 22, *khi* = 200."
+]
+],
+"G12.30": [
+[
+"219",
+"In Āryabhaṭa’s syllables: *dha* = 19, *khi* = 200."
+]
+],
+"G12.64": [
+[
+"",
+"In today’s notation: \\(\\bigl(S(m+\\delta/2)-S(m-\\delta/2),\\,C(m-\\delta/2)-C(m+\\delta/2)\\bigr)=\\frac{F}{R}\\bigl(C(m),S(m)\\bigr)\\). The two projections of the full chord \\(F\\) of a step \\(\\delta\\) with midpoint \\(m\\)."
+]
+],
+"G12.65": [
+[
+"the mother and father lines",
+"*mātṛpitṛrekhe*: The names of the two perpendicular diameters, east–west and south–north."
+]
+],
+"G12.121": [
+[
+"",
+"Read as sva-iṣu-gūḍhayoḥ. It could instead be divided as sveṣu gūḍhayoḥ, “hidden in their respective Sines.”"
+]
+],
+"G12.142": [
+[
+"Earlier, because it was the difference between the midpoint Cosines that was being found",
+"The earlier calculation took the Cosines at the two ends of one arc, not at the midpoints of two."
+]
+],
+"G12.158": [
+[
+"the principle of multiplication by parts",
+"*khaṇḍaguṇananyāyena*: Here the difference of two products is found by multiplying the difference by their common factor."
+]
+],
+"G12.175": [
+[
+"",
+"In today’s notation: \\(D_n-D_{n+1}=\\frac{F^2}{R^2}S_n,\\qquad \\frac{F^2}{R^2}=4\\sin^2(\\delta/2)=\\frac{D_1-D_2}{S_1}\\). The difference of successive Sine differences \\(D_n=S_n-S_{n-1}\\), for step \\(\\delta\\) and its full chord \\(F\\)."
+]
+],
+"G12.194": [
+[
+"",
+"In today’s notation: \\(S_{n-1}=S_n-\\left(D_{n+1}+\\frac{2D_N}{R}S_n\\right),\\qquad D_N=R-S_{N-1}\\). The reverse recurrence using the last Sine difference, at \\(S_N=R\\)."
+]
+],
+"G12.203": [
+[
+"",
+"In today’s notation: \\((m',d')=(k,kd/m)\\ \\text{or}\\ (km/d,k)\\). Either the new multiplier or the new divisor can be set to the chosen value \\(k\\)."
+]
+],
+"G12.215": [
+[
+"",
+"In today’s notation: \\(S_{i-1}=2S_i-S_{i+1}-(2h/R)S_i\\). Backward recurrence for equal arc steps; \\(h\\) is the first arrow, or the Versed Sine of one step."
+]
+],
+"G12.229": [
+[
+"",
+"The quotation ends in two fragments whose connection is not clear without the intervening text."
+]
+],
+"G12.245": [
+[
+"13,751",
+"Said in words, the last digits first: Unit 1, arrows 5, mountains 7, fires 3, Moon 1."
+]
+],
+"G12.247": [
+[
+"",
+"In today’s notation: \\((S',C')\\approx\\bigl(S+x(C-xS/2),\\,C-x(S+xC/2)\\bigr),\\quad x=d/R\\). Mādhava’s two-step interpolation; \\(S,C\\) are the tabular Sine and Cosine and \\(d\\) is the signed arc length from the tabular division."
+]
+],
+"G12.250": [
+[
+"224′ 50″ 22‴",
+"In letters, the last digits first: *śre* 2, *ṣṭhaṃ* 2, *nā* 0, *ma* 5, *va* 4, *ri* 2, *ṣṭhā* 2, *nāṃ* 0."
+],
+[
+"448′ 42″ 58‴",
+"In letters, the last digits first: *hi* 8, *mā* 5, *dri* 2, *ve* 4, *da* 8, *bhā* 4, *va* 4, *naḥ* 0."
+],
+[
+"670′ 40″ 16‴",
+"In letters, the last digits first: *ta* 6, *pa* 1, *no* 0, *bhā* 4, *nu* 0, *sū* 7, *kta* 6, *jño* 0."
+],
+[
+"889′ 45″ 15‴",
+"In letters, the last digits first: *ma* 5, *dhya* 1, *maṃ* 5, *vi* 4, *ddhi* 9, *do* 8, *ha* 8, *nam* 0."
+]
+],
+"G12.251": [
+[
+"1,105′ 1″ 39‴",
+"In letters, the last digits first: *dhi* 9, *gā* 3, *jyo* 1, *nā* 0, *śa* 5, *naṃ* 0, *ka* 1, *ṣṭaṃ* 1."
+],
+[
+"1,315′ 34″ 7‴",
+"In letters, the last digits first: *cha* 7, *nna* 0, *bho* 4, *gā* 3, *śa* 5, *yā* 1, *mbi* 3, *kā* 1."
+],
+[
+"1,520′ 28″ 35‴",
+"In letters, the last digits first: *mṛ* 5, *gā* 3, *hā* 8, *ro* 2, *na* 0, *re* 2, *śo* 5, *yaṃ* 1."
+],
+[
+"1,718′ 52″ 24‴",
+"In letters, the last digits first: *vī* 4, *ro* 2, *ra* 2, *ṇa* 5, *ja* 8, *yo* 1, *tsu* 7, *kaḥ* 1."
+]
+],
+"G12.252": [
+[
+"1,909′ 54″ 35‴",
+"In letters, the last digits first: *mū* 5, *laṃ* 3, *vi* 4, *śu* 5, *ddhaṃ* 9, *nā* 0, *ḷa* 9, *sya* 1."
+],
+[
+"2,092′ 46″ 3‴",
+"In letters, the last digits first: *gā* 3, *ne* 0, *ṣu* 6, *vi* 4, *ra* 2, *ḷā* 9, *na* 0, *rāḥ* 2."
+],
+[
+"2,266′ 39″ 50‴",
+"In letters, the last digits first: *a* 0, *śu* 5, *ddhi* 9, *gu* 3, *ptā* 6, *co* 6, *ra* 2, *śrīḥ* 2."
+],
+[
+"2,430′ 51″ 15‴",
+"In letters, the last digits first: *śa* 5, *ṅku* 1, *ka* 1, *rṇo* 5, *na* 0, *ge* 3, *śva* 4, *raḥ* 2."
+]
+],
+"G12.253": [
+[
+"2,584′ 38″ 6‴",
+"In letters, the last digits first: *ta* 6, *nū* 0, *jo* 8, *ga* 3, *rbha* 4, *jo* 8, *mi* 5, *traṃ* 2."
+],
+[
+"2,727′ 20″ 52‴",
+"In letters, the last digits first: *śrī* 2, *mā* 5, *na* 0, *tra* 2, *su* 7, *khī* 2, *sa* 7, *khe* 2."
+],
+[
+"2,858′ 22″ 55‴",
+"In letters, the last digits first: *śa* 5, *śī* 5, *rā* 2, *trau* 2, *hi* 8, *mā* 5, *hā* 8, *ro* 2."
+],
+[
+"2,977′ 10″ 34‴",
+"In letters, the last digits first: *ve* 4, *ga* 3, *jñaḥ* 0, *pa* 1, *thi* 7, *si* 7, *ndhu* 9, *raḥ* 2."
+]
+],
+"G12.254": [
+[
+"3,083′ 13″ 17‴",
+"In letters, the last digits first: *chā* 7, *yā* 1, *la* 3, *yo* 1, *ga* 3, *jo* 8, *nī* 0, *lo* 3."
+],
+[
+"3,176′ 3″ 50‴",
+"In letters, the last digits first: *ni* 0, *rma* 5, *lo* 3, *nā* 0, *sti* 6, *sa* 7, *tku* 1, *le* 3."
+],
+[
+"3,255′ 18″ 22‴",
+"In letters, the last digits first: *rā* 2, *trau* 2, *da* 8, *rpa* 1, *ṇa* 5, *ma* 5, *bhrā* 2, *ṅgaṃ* 3."
+],
+[
+"3,320′ 36″ 30‴",
+"In letters, the last digits first: *nā* 0, *ga* 3, *stu* 6, *ṅga* 3, *na* 0, *kho* 2, *ba* 3, *lī* 3."
+]
+],
+"G12.255": [
+[
+"3,371′ 41″ 29‴",
+"In letters, the last digits first: *dhī* 9, *ro* 2, *yu* 1, *vā* 4, *ka* 1, *thā* 7, *lo* 3, *laḥ* 3."
+],
+[
+"3,408′ 20″ 11‴",
+"In letters, the last digits first: *pū* 1, *jyo* 1, *nā* 0, *rī* 2, *ja* 8, *nai* 0, *rbha* 4, *gaḥ* 3."
+],
+[
+"3,430′ 23″ 11‴",
+"In letters, the last digits first: *ka* 1, *nyā* 1, *gā* 3, *re* 2, *nā* 0, *ga* 3, *va* 4, *llī* 3."
+],
+[
+"3,437′ 44″ 48‴",
+"In letters, the last digits first: *de* 8, *vo* 4, *vi* 4, *śva* 4, *stha* 7, *lī* 3, *bhṛ* 4, *guḥ* 3."
+]
+],
+"G12.256": [
+[
+"great Sines",
+"*mahājyā*: The full tabular Sine lengths, as distinct from the Sine differences."
+]
+],
+"G12.313": [
+[
+"3,438",
+"In letters, the last digits first: *ja* 8, *le* 3, *va* 4, *laṃ* 3."
+]
+],
+"G12.341": [
+[
+"",
+"In today’s notation: \\(S'\\approx S+x\\bigl(C-\\tfrac{x}{2}(S+\\tfrac{x}{4}(C-\\tfrac{x}{8}S))\\bigr),\\quad x=d/R\\). Four successive applications of the rule of three, at an eighth, a quarter, a half, and the whole of the signed interval \\(d\\)."
+]
+],
+"G12.349": [
+[
+"",
+"In today’s notation: \\(\\Delta_\\delta^k S(t)=(2\\sin(\\delta/2))^k S(t+k\\delta/2+k\\pi/2),\\quad S(t)=R\\sin t,\\quad\\Delta_\\delta S(t)=S(t+\\delta)-S(t)\\). Successive differences on an equally spaced grid alternate between Cosines and Sines, with the appropriate signs."
+]
+],
+"G12.354": [
+[
+"",
+"In today’s notation: \\(S(a\\pm b)=\\bigl(S(a)C(b)\\pm C(a)S(b)\\bigr)/R\\). The Sines of the sum and difference of two arcs."
+]
+],
+"G12.372": [
+[
+"northwest corner",
+"*vāyukoṇa; agnikoṇa*: The compass corners named for Vāyu, the wind divinity, and Agni, the fire divinity."
+]
+],
+"G12.381": [
+[
+"the second chord",
+"*dvitīyajyā*: In the drawing the whole chord consists of two equal halves, each the length called the second Sine."
+]
+],
+"G12.422": [
+[
+"",
+"The reference of *yoge* is uncertain. The equality is between the Sine of the difference and the southern piece left by subtraction."
+]
+],
+"G12.487": [
+[
+"mṛdaṅga drum",
+"*mṛdaṅgākāra*: A comparison with the rounded body of the two-headed drum."
+]
+],
+"G12.510": [
+[
+"",
+"In today’s notation: \\(\\ell\\approx\\sqrt{S^2+\\tfrac43h^2},\\quad S=R\\sin(\\ell/R),\\quad h=R(1-\\cos(\\ell/R))\\). Short-arc approximation from the Sine and its arrow; \\(\\ell\\) is the length of the half arc subtended by the full chord."
+]
+],
+"G12.546": [
+[
+"",
+"In today’s notation: \\((\\text{base},\\text{upright},\\text{hypotenuse})=(|a^2-b^2|,2ab,a^2+b^2)\\). Construction of a right triangle from two chosen numbers without extracting a square root."
+]
+],
+"G12.585": [
+[
+"by the Sine complementary to the other",
+"*parasparanijetarābhyāṃ*: Each Sine is multiplied by its partner’s complementary Sine, not its own."
+]
+],
+"G12.597": [
+[
+"",
+"*bhāskara*: The younger Bhāskara; the procedure is attributed to his Līlāvatī at {{G12.721}}."
+]
+],
+"G12.607": [
+[
+"",
+"In today’s notation: \\((a',b',R')=(2ab,b^2-a^2,a^2+b^2),\\quad 0<a\\le b,\\quad R'=R^2\\). The doubled-arc Sine and Cosine after rescaling; \\(a,b\\) are the original base and upright."
+]
+],
+"G12.610": [
+[
+"the difference of like Sines",
+"The two Sines are unequal; “unlike” would be right."
+]
+],
+"G12.705": [
+[
+"",
+"The initial Sine of 20 was described as north–south. It is unclear whether this means an equal Sine in the other orientation."
+]
+],
+"G12.709": [
+[
+"in the quadrant at the Wind’s corner",
+"*vāyukoṇapadagatā*: Vāyu, the Wind, has the northwest as his corner."
+]
+],
+"G12.765": [
+[
+"counterpart",
+"*pratiyoginī*: Here the Sine paired with a given Sine by complementation, not its partner in the operation."
+]
+],
+"G12.789": [
+[
+"by the radius",
+"*vistṛtiguṇena*: Literally the Sine of the span; the divisor in the rule for adding or subtracting arcs."
+],
+[
+"",
+"In today’s notation: \\(S(\\alpha\\pm\\beta)=\\dfrac{S(\\alpha)C(\\beta)\\pm S(\\beta)C(\\alpha)}{R}\\). Mādhava’s rule for Sines of the sum and difference of two arcs."
+]
+],
+"G12.807": [
+[
+"",
+"The sentence before and the difference of the squares ask for subtraction."
+]
+],
+"G12.814": [
+[
+"25",
+"Said in words: *tattva*, the principles, = 25."
+]
+],
+"G12.818": [
+[
+"168",
+"Said in words, the last digits first: *aṣṭa* = 8; *nṛpa*, kings, = 16."
+]
+],
+"G12.819": [
+[
+"336",
+"Said in words, the last digits first: *ṣaṭ* = 6; *deva*, the shining ones, = 33."
+]
+],
+"G12.820": [
+[
+"527",
+"Said in words, the last digits first: *bha*, asterisms, = 27; *iṣu*, arrows, = 5."
+]
+],
+"G12.842": [
+[
+"1,441,200",
+"Said in words, the last digits first: *kha*-*dvaya* = two zeros; *dvādaśaka* = 12; *abdhi*, oceans, = 4; *manu* = 14."
+]
+],
+"G12.843": [
+[
+"2,882,400",
+"Said in words, the last digits first: *kha*-*dvaya* = two zeros; *jina* = 24; *ahi*, serpents, = 8; *manu*-*yuk*, a pair of Manus, = 28."
+]
+],
+"G12.845": [
+[
+"2,401",
+"Said in words, the last digits first: *bhū*, earth, = 1; *vyoma*, sky, = 0; *jina* = 24."
+]
+],
+"G12.846": [
+[
+"144",
+"Said in words, the last digits first: *abdhi*, oceans, = 4; *manu* = 14."
+]
+],
+"G12.849": [
+[
+"2,882,401",
+"Said in words, the last digits first: *rūpa*, unit, = 1; *ākāśa*, space, = 0; *jina* = 24; *aṣṭa* = 8; *aṣṭa* = 8; *yama*, the twins, = 2."
+]
+],
+"G12.861": [
+[
+"",
+"In today’s notation: \\((b,R)=(n,n+1)\\ \\Longrightarrow\\ (a',b',R')=(2n+1,\\,2n(n+1),\\,2n(n+1)+1)\\). Choosing the upright and hypotenuse keeps their difference equal to 1 at every step."
+]
+],
+"G12.867": [
+[
+"parārdha",
+"*parārdha*: The place-value unit \\(10^{17}\\). Ten of these put a 1 in the 19th place, counting the units as the first."
+]
+],
+"G12.896": [
+[
+"",
+"In today’s notation: \\(S_0=0,\\quad d_n=S_n-S_{n-1},\\quad d_{n+1}=d_n-q_n,\\quad S_{n+1}=S_n+d_{n+1},\\quad q_n=S_n/S_1\\). The tabular recurrence, with \\(q_n\\) the quotient used in the computation."
+]
+],
+"G12.917": [
+[
+"",
+"In today’s notation: \\(E(\\theta)=R(\\theta-\\sin\\theta)\\sim R\\theta^3/6,\\quad E(\\theta/2)\\sim E(\\theta)/8\\quad(\\theta\\to0)\\). The small-arc error is cubic to leading order, so doubling the half-arc error gives one quarter of the original error to that order."
+]
+],
+"G12.925": [
+[
+"",
+"In today’s notation: \\(S(\\theta\\pm\\theta/2)=\\dfrac{(R-h)S(\\theta)\\pm(c/2)C(\\theta)}{R},\\quad c=2S(\\theta/2),\\quad h=R-C(\\theta/2)\\). The two midpoint Sines from the first Sine and the full chord \\(c\\) with arrow \\(h\\)."
+]
+],
+"G12.930": [
+[
+"",
+"In today’s notation: \\(C(h/2)\\approx R-\\frac{S(h)^2}{8R}\\). The starting value for the midpoint Cosine when the first Sine is taken equal to its arc; \\(S\\) and \\(C\\) denote Sine and Cosine."
+]
+],
+"G12.946": [
+[
+"",
+"In today’s notation: \\(S(b)-S(a)=\\frac{2S((b-a)/2)\\,C((a+b)/2)}{R},\\quad V(b)-V(a)=\\frac{2S((b-a)/2)\\,S((a+b)/2)}{R}\\). Sine and arrow differences from the full chord and the Sines at the midpoint; \\(V(x)=R-C(x)\\) is the Versed Sine."
+]
+],
+"G12.954": [
+[
+"half-rectangle",
+"*ardhāyatacaturaśraṃ*: A right triangle regarded as half of a rectangle cut along its diagonal."
+]
+],
+"G12.993": [
+[
+"106",
+"In Āryabhaṭa’s syllables: स्त combines स् = 90 and त = 16."
+],
+[
+"7",
+"In Āryabhaṭa’s syllables: छ = 7; the ending marks “from”."
+]
+],
+"G12.995": [
+[
+"119",
+"In Āryabhaṭa’s syllables: धा = 19 and ह = 100."
+]
+],
+"G12.996": [
+[
+"the Sine difference for the pair of arc intervals, the eighth and ninth",
+"The difference of the two arrows is meant. The Sine difference belongs to intervals 16 and 17, as the next sentence says."
+]
+],
+"G12.1000": [
+[
+"225 plus 224",
+"In Āryabhaṭa’s syllables: म = 25, भ = 24, and खि = 200 in both numbers."
+]
+],
+"G12.1021": [
+[
+"",
+"In today’s notation: \\(V(30^\\circ+h)-V(30^\\circ-h)=S(h)=S(60^\\circ+h)-S(60^\\circ-h),\\quad 0\\le h\\le30^\\circ\\). The arrow difference across the end of the first sign, and the equivalent rule for extending the Sine table into the third sign."
+]
+],
+"G12.1026": [
+[
+"",
+"*vācyavācakabhāvaḥ*: The two directions of the relation between a meaning and the word for it."
+]
+],
+"G12.1028": [
+[
+"",
+"In today’s notation: \\(y=x(1\\pm a/b)\\ \\Longrightarrow\\ x=y\\bigl(1\\mp a/(b\\pm a)\\bigr)\\). Reversing the addition or subtraction of a fraction of a quantity."
+]
+],
+"G12.1031": [
+[
+"",
+"The text names the arrow difference after the two sides but counts only three lengths including the chord. The arrow difference is the chord triangle’s base."
+]
+],
+"G12.1067": [
+[
+"the base that runs south–north",
+"In the second circle the base runs east–west, as he says at {{G12.1050}} and {{G12.1070}}."
+]
+],
+"G12.1069": [
+[
+"in the northeast quarter",
+"*īśapādasthā*: The quarter of Īśa, or Īśāna, who presides over the northeast."
+]
+],
+"G12.1074": [
+[
+"",
+"Here this appears to be the base of the full-chord triangle, the arrow difference. The same compound earlier denotes the difference between base Sines."
+]
+],
+"G12.1078": [
+[
+"prastha",
+"*prastha*: A measure of capacity, used here for the paddy."
+],
+[
+"kuḍuba",
+"*kuḍuba*: A smaller measure of capacity, traditionally a quarter of a prastha."
+]
+],
+"G12.1079": [
+[
+"khārī",
+"*khārī*: A large measure of capacity containing many prasthas."
+]
+],
+"G12.1101": [
+[
+"",
+"The text singles out a factor of 4 without identifying the wish for which it is used."
+]
+],
+"G12.1117": [
+[
+"222",
+"In Āryabhaṭa’s syllables: फ = 22 and खि = 200."
+]
+],
+"G12.1128": [
+[
+"reasoning",
+"*tarka*: Reasoned deliberation that assists a means of knowledge rather than supplying independent evidence."
+]
+],
+"G12.1139": [
+[
+"",
+"In today’s notation: \\(s_0=0,\\quad s_{n+1}=\\frac{S^2}{2R-s_n}\\). Successive values of the arrow \\(s\\) for a given Sine \\(S\\)."
+]
+],
+"G12.1141": [
+[
+"",
+"In today’s notation: \\(2S(h/2)=\\sqrt{S(h)^2+s^2},\\quad s=R-C(h)\\). The full chord of \\(h\\) from its base Sine and arrow; \\(h\\) is half the arc subtended by that Sine taken as a half chord."
+]
+],
+"G12.1146": [
+[
+"in the Vasantatilakā meter",
+"*vasantatilakena*: A Sanskrit meter with 14 syllables in each quarter."
+]
+],
+"G12.1182": [
+[
+"is to be subtracted from the first Sine",
+"From the square of the first Sine, as at {{G12.1184}}."
+]
+],
+"G12.1183": [
+[
+"",
+"The stated proportion holds for the reduced first Sine, not for the perpendicular just found by the rule of three."
+]
+],
+"G12.1193": [
+[
+"the Cosine of the second Sine",
+"The Cosine of the first Sine is meant, as at {{G12.1191}}."
+]
+],
+"G12.1199": [
+[
+"",
+"In today’s notation: \\(S(\\alpha\\pm\\beta)=\\sqrt{S(\\alpha)^2-H^2}\\ \\pm\\sqrt{S(\\beta)^2-H^2},\\quad H=\\frac{S(\\alpha)S(\\beta)}{R},\\quad 0\\le\\beta\\le\\alpha\\le90^\\circ\\). Mādhava’s sum and difference rule using the same perpendicular \\(H\\) for both Sines."
+]
+],
+"G13.12": [
+[
+"oblique quadrilateral",
+"*viṣamacaturaśra*: Here the opposite sides are equal but the angles are not right angles."
+]
+],
+"G13.30": [
+[
+"depending on what you take as a reference",
+"*upādhibhiḥ*: The divisions of “across” depend on an external condition, identified below as the turning of the celestial lights."
+]
+],
+"G13.49": [
+[
+"at Meru",
+"*merau*: Meru marks the northern end of the Earth’s axis in this account."
+]
+],
+"G13.73": [
+[
+"",
+"The discussion referred to has not been identified with certainty."
+]
+],
+"G15.7": [
+[
+"great gnomon",
+"*mahāśaṅku*: The vertical side of the large astronomical figure, not the physical gnomon."
+]
+],
+"G16.22": [
+[
+"a fifth quantity",
+"With the hypotenuse, which is drawn already, there are six, as at {{G16.43}}."
+]
+],
+"G16.39": [
+[
+"",
+"In today’s notation: \\(\\frac{T}{s_2-s_1}=\\frac{u_i}{s_i}=\\frac{H}{g}=\\frac{\\ell_i}{\\sqrt{g^2+s_i^2}},\\quad i=1,2\\). Common scale factor: T is the gap between the shadow tips, s the shadow lengths, g the gnomon, and u, H, and \\(\\ell\\) the large uprights, base, and hypotenuses."
+]
+],
+"G16.91": [
+[
+"",
+"In today’s notation: \\(d_i=\\frac{D\\,s_i}{s_2-s_1},\\quad i=1,2\\). Distances d from the lampstand to the gnomons, from their separation D and their shadow lengths."
+]
+],
+"G16.124": [
+[
+"The ends of the lines will meet",
+"They meet only if the upright is at least as long as the base."
+]
+],
+"G16.203": [
+[
+"not too narrow",
+"*nāvyāptiḥ … nāpyativyāptiḥ*: The rule covers every intended case and does not extend to cases outside that class."
+]
+],
+"G16.222": [
+[
+"",
+"The printed expression does not occur in the cited area rules. The argument recalls the half-side, भुजार्ध, used to make a rectangle from a triangle in {{G06.2}}."
+]
+],
+"G17.16": [
+[
+"",
+"In today’s notation: \\(2R=h+y^2/h\\). Diameter from the Sine \\(y\\) and either nonzero arrow \\(h\\)."
+]
+],
+"G17.25": [
+[
+"",
+"In today’s notation: \\(a(\\theta)=c(\\theta)^2/(2R),\\quad c(\\theta)=2R\\sin(\\theta/2),\\quad a(\\theta)=R(1-\\cos\\theta)\\). The full chord spans the arc of angle \\(\\theta\\); the arrow at that arc is the sagitta of the arc of angle \\(2\\theta\\)."
+]
+],
+"G17.27": [
+[
+"",
+"In today’s notation: \\(y(\\theta/2)=\\sqrt{(R/2)a(\\theta)},\\quad y(\\theta)=R\\sin\\theta\\). Sine of a half arc from the arrow at the original arc."
+]
+],
+"G17.28": [
+[
+"",
+"The wording is unclear; the operation gives the complementary Sine."
+]
+],
+"G17.46": [
+[
+"",
+"In today’s notation: \\(y(\\theta/2)^2=\\bigl(y(\\theta)^2+a(\\theta)^2\\bigr)/4\\). Halving an arc by using both its Sine and its arrow."
+]
+],
+"G17.53": [
+[
+"",
+"The text calls the chord a height, although the next sentence distinguishes it from the vertical height."
+]
+],
+"G17.76": [
+[
+"the square of each full chord",
+"The two quarters give the square of the Sine of the halved arc, not of its full chord."
+]
+],
+"G17.92": [
+[
+"by half the diameter",
+"The divisor is the whole diameter."
+]
+],
+"G17.93": [
+[
+"",
+"The wording is compressed. The exact excess over a quarter of the previous arrow is the new arrow square divided by the diameter."
+]
+],
+"G17.94": [
+[
+"",
+"In today’s notation: \\(a(\\theta/2)^2/a(\\theta)^2>1/16\\), and the ratio goes to \\(1/16\\) when \\(\\theta\\) goes to 0. The arrow squares approach successive sixteenths from above."
+]
+],
+"G17.97": [
+[
+"1,000,000,000,000,000,000",
+"*parārdhadaśakatvam*: A parārdha is \\(10^{17}\\), the 18th decimal place counting the units as the first. The larger arrow is ten of these."
+]
+],
+"G17.150": [
+[
+"",
+"In today’s notation: \\(\\sum_{k=1}^{\\infty}A/d^k=A/(d-1),\\quad d>1\\). Sum of the infinite succession of parts, excluding the original whole."
+]
+],
+"G17.165": [
+[
+"",
+"In today’s notation: \\(A/3-\\sum_{k=1}^{n}A/4^k=A/(12\\cdot4^{n-1}),\\quad n\\ge1\\). Shortfall from a third after finitely many successive quarters."
+]
+],
+"G17.181": [
+[
+"the result of the multiplying and squaring",
+"*guṇavargajaṃ phalam*: The power obtained by recording halving and subtraction steps and reversing them as squarings and multiplications."
+]
+],
+"G17.188": [
+[
+"",
+"In today’s notation: \\(2^n\\). Number of patterns of heavy and light syllables in a line of \\(n\\) syllables."
+]
+],
+"G17.200": [
+[
+"",
+"In today’s notation: \\(\\sum_{k=0}^{n-1}q^k=(q^n-1)/(q-1),\\quad q>1\\). Sum of a finite geometric progression starting at 1."
+]
+],
+"G17.202": [
+[
+"",
+"It is unclear whether “less 1” here still refers to reducing the denominator or to the subtraction that the finite series requires in the dividend."
+]
+],
+"G17.244": [
+[
+"",
+"In today’s notation: \\(\\ell\\approx\\sqrt{y^2+\\tfrac43a^2},\\quad y=R\\sin(\\ell/R),\\quad a=R(1-\\cos(\\ell/R))\\). Small-arc length from its Sine and arrow; the approximation falls short."
+]
+],
+"G17.259": [
+[
+"multiplying by a large square",
+"*mahāvargaguṇana*: Scaling the radicand by a square to retain more places when extracting its root."
+]
+],
+"G17.274": [
+[
+"",
+"In today’s notation: \\(\\ell-y=(\\ell^2-y^2)/(\\ell+y)\\). Exact conversion of a difference of squares into the arc–Sine difference."
+]
+],
+"G17.282": [
+[
+"fourth power",
+"*vargavarga*: Literally, the square of the square."
+]
+],
+"G17.285": [
+[
+"the dividend",
+"A divisor is meant, not a dividend."
+]
+],
+"G17.303": [
+[
+"",
+"In today’s notation: \\(\\ell-y\\approx c^3/(6R^2)\\). Small-arc correction using the cube of the full chord."
+]
+],
+"G17.305": [
+[
+"",
+"In today’s notation: \\(y\\approx\\ell-\\ell^3/(6R^2)\\). Cubic Sine approximation using the remaining arc itself."
+]
+],
+"G17.328": [
+[
+"210",
+"In Āryabhaṭa’s syllables: ñ(a) = 10; kh(*i*) = 200."
+]
+],
+"G17.329": [
+[
+"215",
+"In Āryabhaṭa’s syllables: ṇ(*ā*) = 15; kh(*i*) = 200."
+],
+[
+"205",
+"In Āryabhaṭa’s syllables: ṅ(a) = 5; kh(*i*) = 200."
+]
+],
+"G17.330": [
+[
+"22",
+"In Āryabhaṭa’s syllables: ph(a) = 22."
+],
+[
+"7",
+"In Āryabhaṭa’s syllables: ch(a) = 7."
+]
+],
+"G17.335": [
+[
+"44 thirds",
+"In letters, the last digits first: *vi* = 4; *dvāṃ* = 4. The digits are read in reverse order and grouped into minutes, seconds, and thirds."
+],
+[
+"33 seconds and 6 thirds",
+"In letters, the last digits first: *tu* = 6; *nna* = 0; *ba* = 3; *laḥ* = 3."
+],
+[
+"41 thirds",
+"In letters, the last digits first: *ka* 1, *vī* 4, *śa* 5, *ni* 0, *ca* 6, *yaḥ* 1."
+],
+[
+"273 minutes, 57 seconds, and 47 thirds",
+"In letters, the last digits first: *sa* = 7; *rvā* = 4; *rtha* = 7; *śī* = 5; *la* = 3; *sthi* = 7; *ro* = 2."
+],
+[
+"2,220 minutes, 39 seconds, and 40 thirds",
+"In letters, the last digits first: *ni* = 0; *rvi* = 4; *ddhā* = 9; *ṅga* = 3; *na* = 0; *re* = 2; *ndra* = 2; *ruṅ* = 2."
+],
+[
+"",
+"In today’s notation: \\(u=\\frac{2a}{\\pi R},\\quad S(a)\\approx a-u^3\\bigl(c_0-u^2(c_1-u^2(c_2-u^2(c_3-u^2c_4)))\\bigr)\\). Mādhava’s nested Sine approximation. The last arc is a quadrant, and the coefficients \\(c_0\\) through \\(c_4\\) are the five numbers in reverse order."
+]
+],
+"G17.373": [
+[
+"the ratio of base to upright",
+"*bhujākoṭyorvibhāgaḥ*: How much of the upright the base makes up."
+]
+],
+"G17.432": [
+[
+"inner hypotenuse",
+"*avāntarakarṇa*: A line inside the figure that serves as the hypotenuse of a smaller right triangle."
+]
+],
+"G17.458": [
+[
+"northeast corner",
+"*īśakoṇa, nirṛtikoṇa*: The directions named for Īśa and Nirṛti."
+]
+],
+"G17.498": [
+[
+"",
+"In today’s notation: \\((a+b+c)^2=a^2+b^2+c^2+2ab+2ac+2bc\\). The nine pieces of the square, with \\(a,b,c\\) the values of the three places."
+]
+],
+"G17.510": [
+[
+"multiplied by the whole multiplier and doubled",
+"Once, not twice: the next sentence accounts for the other copies of the cross products."
+]
+],
+"G17.541": [
+[
+"with lac or the like",
+"*lākṣādinā*: Lac is a resin used here as an adhesive."
+]
+],
+"G18.1": [
+[
+"arrows at the crossing",
+"*sampātaśarayoḥ*: The two sagittas, one from the common chord to the middle of each arc."
+]
+],
+"G18.12": [
+[
+"chord at the crossing",
+"*sampātajīvā*: The full chord common to the two circles, not a tabular Sine."
+]
+],
+"G18.28": [
+[
+"in exactly the same ratio as the arrows",
+"*śarasamānayogakṣemāveva*: The comparison is smaller to larger within each pair; the smaller circle has the longer arrow."
+]
+],
+"G18.53": [
+[
+"diameters less the bite",
+"*grāsonavyāsau*: The same bite, the sum of both arrows, is subtracted from each diameter."
+]
+],
+"G18.69": [
+[
+"",
+"In today’s notation: \\(\\frac{s_L}{s_S}=\\frac{D_S-s_S}{D_L-s_L}=\\frac{D_S-g}{D_L-g},\\quad g=s_L+s_S\\). The two proportionalities, with \\(L\\) and \\(S\\) labeling the larger and smaller circles, \\(s\\) their arrows, and \\(g\\) the bite."
+]
+],
+"G18.155": [
+[
+"",
+"In today’s notation: \\(J_i=Rh/r_i,\\qquad a_i=(r_i/R)\\operatorname{arc}_R(J_i)\\). Scale the common half chord \\(h\\) to the Radius, then scale the corresponding half arc back to the disk of radius \\(r_i\\)."
+]
+],
+"G18.185": [
+[
+"",
+"In today’s notation: \\(A_{\\mathrm{sector}}=ra\\). Sector area, with \\(a\\) the half arc length."
+]
+],
+"G18.209": [
+[
+"both equal to half the ground",
+"The base is half the ground, but the upright is the perpendicular, as at {{G18.203}} and {{G18.210}}."
+]
+],
+"G18.222": [
+[
+"",
+"In today’s notation: \\(A_{\\mathrm{seized}}=\\sum_{i=1}^{2}\\bigl[r_i a_i-h(r_i-s_i)\\bigr]\\). The sum of the two segment areas, with half arcs \\(a_i\\), common half chord \\(h\\), and signed distances \\(r_i-s_i\\)."
+]
+],
+"G18.228": [
+[
+"a minute on the Moon’s orbit",
+"*candrakakṣyāgatāḥ kalā*: The minutes are compared as lengths at the respective orbits, not as angles."
+]
+],
+"G19.2": [
+[
+"",
+"The beginning of the sentence is missing in the print."
+]
+],
+"G19.65": [
+[
+"count the second and third terms and half a term, and multiply that count by the common difference to get its value",
+"This is the part that comes from the increments alone, 10. With the first term, 2, the middle value is 12, as at {{G19.43}}."
+]
+],
+"G20.42": [
+[
+"",
+"The recap omits the greater case given in {{G20.23}}; “either way” in the next sentence appears to assume both unequal cases."
+]
+],
+"G20.64": [
+[
+"",
+"In today’s notation: \\(4xy+(x-y)^2=(x+y)^2\\). Area identity for the square made from four rectangles of sides \\(x\\) and \\(y\\) and the central square."
+]
+],
+"G21.7": [
+[
+"pile",
+"*upacitiḥ*: The terms piled together as a series figure, distinct from the pile of partial sums defined in {{G21.10}}."
+]
+],
+"G21.13": [
+[
+"",
+"In today’s notation: \\(P_n=\\sum_{k=1}^{n}\\sum_{j=1}^{k}j\\). The pile is the sum of the successive partial sums."
+]
+],
+"G22.6": [
+[
+"the square of the sum of the terms",
+"*saṅkalitavargaḥ*: What is squared here is 1 + 2 + … + n, not the pile of partial sums in G21."
+]
+],
+"G22.154": [
+[
+"",
+"In today’s notation: \\(T_n^2-T_{n-1}^2=n^3,\\quad T_n=\\sum_{j=1}^{n}j\\). The pieces outside the smaller square make one cube."
+]
+],
+"G23.2": [
+[
+"sum",
+"*samparka*: Āryabhaṭa’s word for the sum, glossed by Nīlakaṇṭha with yoga."
+]
+],
+"G25.2": [
+[
+"together with the interest on this interest",
+"*saphalam*: Literally “with its fruit”: the original interest lent out again, together with what it earns."
+]
+],
+"G25.4": [
+[
+"paṇa",
+"*paṇa*: A monetary unit; the passage does not specify a particular coinage."
+]
+],
+"G25.50": [
+[
+"",
+"In today’s notation: \\(J=tI^2/C\\). Interest \\(J\\) earned by one period’s interest \\(I\\), over \\(t\\) periods at the same simple rate \\(I/C\\) on capital \\(C\\)."
+]
+],
+"G25.65": [
+[
+"",
+"In today’s notation: \\(I=(\\sqrt{tJS+J^2/4}-J/2)/t,\\quad S=C+I\\). Finding the first interest \\(I\\) when the capital with its interest \\(S\\), the second interest \\(J\\), and the time \\(t\\) are known."
+]
+],
+"G25.72": [
+[
+"second interest",
+"*praphala*: The verse’s name for the interest earned by lending out the interest on the capital."
+]
+],
+"G26.7": [
+[
+"210,389",
+"In letters, the last digits first: *dhī* 9, *ja* 8, *ga* 3, *nnū* 0, *pu* 1, *ra* 2."
+],
+[
+"576",
+"In letters, the last digits first: *ta* 6, *tsa* 7, *ma* 5."
+]
+],
+"G26.43": [
+[
+"inverse rule of three",
+"*vyastatrairāśika*: The rule for inverse proportion, in which the product of the wish and its fruit stays constant."
+]
+],
+"G26.48": [
+[
+"",
+"In today’s notation: \\(F_w=MF/w\\). Inverse rule of three: the measure \\(M\\) gives fruit \\(F\\), and the wish \\(w\\) gives fruit \\(F_w\\)."
+]
+],
+"G26.72": [
+[
+"has gone to the bright world above",
+"*svargate*: A way of saying that the man has died."
+]
+],
+"G27.13": [
+[
+"",
+"In today’s notation: \\(\\frac{(a/b)(c/d)}{e/f}=\\frac{acf}{bde}\\). The commentary specifies which factors go into the new dividend and which into the new divisor."
+]
+],
+"G27.22": [
+[
+"subordinate",
+"*śeṣatvam*: The denominator serves the numerator by specifying what kind of part it counts."
+]
+],
+"G27.28": [
+[
+"kind",
+"*varṇa*: The class of fractional parts identified by a denominator; the author explicitly distinguishes this sense from “letter.”"
+]
+],
+"G27.44": [
+[
+"parṇa",
+"*luptarepheṇa parṇaśabdena*: The local form described here is paṇa, without the r of parṇa."
+]
+],
+"G28.5": [
+[
+"in Mīmāṃsā",
+"*mīmāṃsāyām*: The tradition of inquiry into the interpretation and authority of the Veda."
+]
+],
+"G28.6": [
+[
+"vārttika",
+"*vārttika*: An explanatory or critical supplement to an earlier teaching."
+]
+],
+"G28.17": [
+[
+"disappearances in the Sun’s glare",
+"*mauḍhye*: Loss of a planet’s visibility near the Sun, distinct from an eclipse."
+]
+],
+"G29.4": [
+[
+"",
+"The wording is compressed: {{G29.7}} makes clear that the dividend is the sum of the stated subtotals, not the total being sought."
+]
+],
+"G30.1": [
+[
+"niṣka",
+"*niṣka*: A unit of wealth, used here as the larger denomination."
+]
+],
+"G30.6": [
+[
+"bead",
+"*gulikā*: The verse uses beads as the units of unknown value; the commentary treats the same problem as one of two denominations."
+]
+],
+"G31.1": [
+[
+"speed",
+"*javaḥ*: Speed along the orbit, as distinct from angular motion in minutes; compare {{K10.2}}."
+]
+],
+"G32.1": [
+[
+"the grinding",
+"*kuṭṭākāra*: Usually called the pulverizer, after Colebrooke, 1817."
+]
+],
+"G32.8": [
+[
+"11",
+"Said in words: Īśa stands for the 11 Rudras."
+],
+[
+"8",
+"Said in words: The Vasus are a group of eight."
+]
+],
+"G32.27": [
+[
+"",
+"In today’s notation: \\(a m+(r_+-r_-)\\equiv0\\pmod b\\). The condition for choosing \\(m\\), where \\(a,b\\) are what is left of the divisors with the greater and smaller remainders."
+]
+],
+"G32.48": [
+[
+"14",
+"Said in words: There are 14 Manus in a kalpa."
+]
+],
+"G32.53": [
+[
+"grinding with remainders",
+"*sāgrakuṭṭākāra*: The problem gives two divisors and their respective remainders."
+]
+],
+"G32.54": [
+[
+"grinding without remainders",
+"*niragrakuṭṭākāra*: The multiplied dividend is made exactly divisible by adding or subtracting the stated amount."
+]
+],
+"G32.75": [
+[
+"shortfall",
+"*gantavyaśeṣaḥ*: What is still to go before the next multiple of the divisor is reached."
+],
+[
+"excess",
+"*gataśeṣaḥ*: What has already gone past the last multiple of the divisor."
+]
+],
+"G32.78": [
+[
+"",
+"In today’s notation: \\(a x\\pm c=b y\\). The remainder \\(c\\) is the difference between the products; the plus sign is for a shortfall, the minus for an excess."
+]
+],
+"G32.96": [
+[
+"less",
+"For subtraction the multiple of the dividend has to be greater; compare {{G32.77}}."
+]
+],
+"G32.99": [
+[
+"",
+"In today’s notation: \\(N=a x+r_a=b y+r_b\\). The same two counts \\(x,y\\) give the quotients for the number \\(N\\) with the two prescribed remainders."
+]
+],
+"G32.123": [
+[
+"",
+"*Ayuta*, 10,000, is taken over from the words before. The numbers could also be plain 4, 6, 8, and 9."
+]
+],
+"G32.125": [
+[
+"1,577,917,500",
+"Said in words, the last digits first: Sky 0, void 0, Kāma’s arrows 5, mountains 7, Moon 1, bodily openings 9, mountains 7, mountains 7, arrows 5, Moon 1."
+]
+],
+"G32.127": [
+[
+"3,449",
+"Said in words, the last digits first: Nine 9, oceans 4, Vedas 4, sacrificial fires 3."
+],
+[
+"210,389",
+"Said in words, the last digits first: Nine 9, eight 8, sacrificial fires 3, sky 0, unit 1, pair 2."
+],
+[
+"",
+"This is taken as another way to make 210,389. If it refers to all the numbers before it, some of the products do not divide."
+]
+],
+"G32.130": [
+[
+"7,500",
+"Said in words, the last digits first: Sky 0, space 0, Kāma’s arrows 5, mountains 7."
+]
+],
+"G32.147": [
+[
+"",
+"In today’s notation: \\(\\gcd(a,b)=\\gcd(b,a\\bmod b)=r_{\\mathrm{last\\ nonzero}}\\). Each division preserves the common divisors, so the last nonzero remainder is the greatest common divisor."
+]
+],
+"G32.173": [
+[
+"",
+"In today’s notation: \\(a x+c=b y\\ \\text{has integer solutions}\\ \\Longleftrightarrow\\ \\gcd(a,b)\\mid c\\). The additive must be a multiple of the greatest common divisor."
+]
+],
+"G32.182": [
+[
+"Only a number greater than the divisor is not to be specified.",
+"A remainder equal to the divisor is excluded too: {{G32.181}}, {{G32.237}}."
+]
+],
+"G32.187": [
+[
+"576",
+"Said in words, the last digits first: *ṣaṭ* 6, *sapta* 7, *pañca* 5."
+]
+],
+"G32.192": [
+[
+"210,389",
+"In letters, the last digits first: *dhī* 9, *ja* 8, *ga* 3, *nnū* 0, *pu* 1, *ra* 2."
+]
+],
+"G32.194": [
+[
+"",
+"In today’s notation: \\(r_n=Bn\\bmod H,\\quad r_{n+H}=r_n,\\quad \\{r_1,\\ldots,r_H\\}=\\{0,\\ldots,H-1\\}\\). With reduced revolution and day counts \\(B,H\\), one yuga runs through every remainder."
+]
+],
+"G32.202": [
+[
+"",
+"In today’s notation: \\((n,q)\\mapsto(n+kH,q+kB)\\). The same remainder returns after \\(k\\) more yugas, with \\(B\\) more revolutions for each yuga."
+]
+],
+"G32.204": [
+[
+"just as in laying out a table",
+"*prastārayuktyā*: Prastāra, literally “spreading out,” is a systematic array of successive entries."
+]
+],
+"G32.219": [
+[
+"149",
+"Said in words, the last digits first: *nava* gives 9 units; the 14 Manus give 14 tens."
+]
+],
+"G32.223": [
+[
+"365",
+"Said in words, the last digits first: Five 5, six 6, sacrificial fires 3."
+]
+],
+"G32.233": [
+[
+"730",
+"Said in words: Thirty in the last two places, and the seven musical notes for the hundreds."
+]
+],
+"G32.234": [
+[
+"298",
+"Said in words, the last digits first: *nava* gives 9 units, Manu 14 tens, and *yuga* makes a pair of the resulting 149."
+],
+[
+"278",
+"Said in words, the last digits first: *aṣṭa* 8; *bha*, the asterisms, 27."
+],
+[
+"731",
+"Said in words, the last digits first: Unit 1, sacrificial fires 3, musical notes 7."
+]
+],
+"G32.242": [
+[
+"",
+"In today’s notation: \\(r_k=(-1)^k(Bn_k-Hq_k)\\). For the paired counts of days and revolutions \\(n_k,q_k\\) at each division, an odd-step remainder is a shortfall and an even-step remainder an excess."
+]
+],
+"G32.256": [
+[
+"",
+"In today’s notation: \\(A=kB+a,\\quad an=Bq+r\\ \\Longrightarrow\\ An=B(q+kn)+r\\). Restoring the quotient after reducing the dividend."
+]
+],
+"G32.259": [
+[
+"watch",
+"*yāma*: A traditional division of the day or night."
+]
+],
+"G32.263": [
+[
+"the fixed grinding",
+"*sthirakuṭṭākāra*: The calculation is done once for a unit remainder and its results are kept for reuse."
+]
+],
+"G32.264": [
+[
+"",
+"In today’s notation: \\(Au-Bv=\\varepsilon,\\ \\varepsilon=\\pm1\\ \\Longrightarrow\\ A(su)-B(sv)=\\varepsilon s\\). Scaling the solution for a unit remainder."
+]
+],
+"G32.266": [
+[
+"94,602",
+"Said in words, the last digits first: *dasra*, the Aśvins, 2; *kha*, the sky, 0; *aṅga*, the limbs, 6; *abdhi*, the oceans, 4; *randhra*, the openings of the body, 9."
+],
+[
+"259",
+"Said in words, the last digits first: *randhra*, openings, 9; *iṣu*, arrows, 5; *netra*, eyes, 2."
+]
+],
+"G32.268": [
+[
+"149",
+"Said in words, the last digits first: *nava*, 9; *manu*, the Manus, 14."
+],
+[
+"129",
+"Said in words, the last digits first: *nava*, 9; *arka*, the forms of the Sun, 12."
+],
+[
+"",
+"*vallyupasaṃhāra*: Combining the entries from the bottom of the quotient column upward."
+]
+],
+"G32.275": [
+[
+"576",
+"Said in words, the last digits first: *ṣaṭ*, 6; *sapta*, 7; *pañca*, 5."
+]
+],
+"G32.282": [
+[
+"",
+"*takṣaṇa*: Casting out whole multiples of the relevant reduced number."
+]
+],
+"G32.306": [
+[
+"",
+"In today’s notation: \\(B=a_1A+r_1,\\quad mr_1=tA+\\delta\\ \\Longrightarrow\\ A(ma_1+t)=mB-\\delta\\). Reconstructing the multiplier after the first division; the sign of \\(\\delta\\) distinguishes a remainder still to go from an elapsed remainder."
+]
+],
+"G32.307": [
+[
+"the multiplier is the divisor itself",
+"The divisor is the smallest such multiplier; multiples of it leave no remainder either."
+]
+],
+"G32.318": [
+[
+"",
+"In today’s notation: \\(B=a_1A+r_1,\\quad mA=tr_1+\\rho\\ \\Longrightarrow\\ A(a_1t+m)=tB+\\rho\\). The reconstruction when the dividend is multiplied before the second division."
+]
+],
+"G32.370": [
+[
+"the remainder still to go",
+"What is proved at {{G32.365}} is an elapsed remainder."
+]
+],
+"G32.378": [
+[
+"",
+"The printed आर्जस्य is uncertain; the argument is about taking the wording of the sūtra directly."
+]
+],
+"G32.396": [
+[
+"The sum of these products is the multiplier we are looking for here.",
+"The number thought of itself is still missing in this sum. In the finished calculation it is added: {{G32.421}}."
+]
+],
+"G32.420": [
+[
+"109",
+"Said in words, the last digits first: *nava*, 9; *āśā*, directions, 10."
+]
+],
+"G32.421": [
+[
+"",
+"In today’s notation: \\(B=a_1A+r_1,\\quad A=a_2r_1+r_2,\\quad mr_2-s=tr_1\\ \\Longrightarrow\\ n=m(a_1a_2+1)+ta_1,\\quad An-(ma_2+t)B=s\\). Reconstructing the multiplier for an elapsed remainder \\(s\\) after the second division."
+]
+],
+"G32.434": [
+[
+"",
+"In today’s notation: \\(An-Bq=s\\ \\Longrightarrow\\ A(n-kB)-B(q-kA)=s\\). Removing whole cycles preserves the remainder."
+]
+],
+"G32.442": [
+[
+"",
+"*niragrakuṭṭākāra*: Here the operation stops at the multiplier, before the final step that gives the number with the two prescribed remainders."
+]
+],
+"G32.446": [
+[
+"",
+"The compressed wording leaves the referents of तच्छिदः and ते uncertain."
+]
+],
+"G32.447": [
+[
+"",
+"The words are divided as *śaṅkarādi-anirmita*, “not made by Śaṅkara and the others.” What *kālena*, “in time,” adds is uncertain."
+],
+[
+"the science of the courses of the stars",
+"*jyotiṣāmayana*: Literally, the course of the heavenly lights; here the body of astronomical knowledge."
+],
+[
+"of the Gārgya lineage",
+"*gārgyagotreṇa*: Gotra is a lineage reckoned through a Vedic ancestor."
+],
+[
+"followed Āśvalāyana",
+"*āśvalāyanena*: An affiliation with the Vedic school and ritual tradition of Āśvalāyana."
+],
+[
+"a Bhāṭṭa",
+"*bhāṭṭena*: A designation of Brahmanical learning, retained here as a title."
+],
+[
+"Parameśvara, the revered Lord of Śvetāraṇya",
+"*śrīśvetāraṇyanāthaparameśvara*: Parameśvara here is Śiva, not the astronomer named later in the sentence."
+],
+[
+"the science of Vedānta",
+"*vedāntaśāstra*: The body of teaching grounded in the concluding texts of the Veda."
+],
+[
+"Subrahmaṇya",
+"*subrahmaṇya*: A name of the divinity also known as Skanda."
+]
+],
+"K01.10": [
+[
+"Vedic formulas",
+"*mantra*: The utterances prescribed for recitation, distinguished here from the words of praise."
+],
+[
+"traditional histories",
+"*itihāsa*: Accounts handed down about what happened in the past, a recognized kind of authoritative narrative."
+]
+],
+"K01.15": [
+[
+"",
+"*gurvakṣara*: A syllable of long metrical duration, used here as a unit of time at a normal pace of recitation."
+]
+],
+"K02.2": [
+[
+"",
+"In today’s notation: \\(T_{\\mathrm{meet}}=T_{\\mathrm{yuga}}/|N_1-N_2|,\\qquad N_1\\ne N_2\\). The interval between successive meetings from the number of meetings per yuga."
+]
+],
+"K02.11": [
+[
+"yogas beginning with Viṣkambha",
+"*viṣkambhādiyoga*: Named divisions of the sum of the Sun’s and Moon’s longitudes, not meetings of their disks."
+]
+],
+"K02.12": [
+[
+"vyatīpāta",
+"*vyatīpāta*: Here a named occurrence in the cycle of the sum of the solar and lunar longitudes."
+]
+],
+"K02.19": [
+[
+"the Serpent’s Head",
+"*sārpamastaka*: The third named occurrence in the cycle, distinct from the half-circle and full-circle occurrences."
+]
+],
+"K02.21": [
+[
+"Vaidhṛta",
+"*vaidhṛta*: The occurrence at a full circle of the sum."
+],
+[
+"Maitra",
+"*maitra*: The asterism Anurādhā, associated with Mitra."
+]
+],
+"K02.23": [
+[
+"gaṇḍānta",
+"*gaṇḍānta*: An inauspicious junction at the boundary of an asterism."
+]
+],
+"K03.24": [
+[
+"",
+"In today’s notation: \\(Y=(12J+s)\\bmod 60,\\) where \\(J\\) counts completed Jovian revolutions and \\(s\\) counts signs traversed in the current revolution. The index in the 60-year cycle beginning with Vijaya."
+]
+],
+"K04.15": [
+[
+"4,320,000",
+"In Āryabhaṭa’s syllables: *khyu* = 320,000; *ghṛ* = 4,000,000."
+],
+[
+"57,753,336",
+"In Āryabhaṭa’s syllables: *ca* = 6; *ya* = 30; *gi* = 300; *yi* = 3,000; *ṅu* = 50,000; *śu* = 700,000; *chlṛ* = 57,000,000."
+],
+[
+"1,582,237,500",
+"In Āryabhaṭa’s syllables: *ṅi* = 500; *śi* = 7,000; *bu* = 230,000; *ṇḷ* = 1,500,000,000; *khṣṛ* = 82,000,000. The printed ण्लृ is read here with the vowel *ḷ*."
+]
+],
+"K04.20": [
+[
+"",
+"The first half can also be read as referring to the coming into and passing out of being of worlds."
+]
+],
+"K04.22": [
+[
+"",
+"In today’s notation: \\(D_{\\mathrm{civil}}=N_{\\mathrm{Earth}}-N_{\\mathrm{Sun}}\\). Civil days counted by the returns of the Sun relative to the turning Earth."
+]
+],
+"K04.24": [
+[
+"by extension",
+"*lakṣaṇayā*: Lakṣaṇā is the use of a word in a secondary sense connected with its primary one."
+]
+],
+"K04.29": [
+[
+"through Pūṣan’s asterism",
+"*pauṣṇāntānām*: Pūṣan’s asterism is Revatī, the last of the 27."
+]
+],
+"K04.33": [
+[
+"the ancestors and Soma",
+"*indrāgnī … agnīṣomau … pitṛsomakau*: These are pairs of recipients of offerings. The pitṛs are the departed forebears honored in rites."
+]
+],
+"K04.38": [
+[
+"a passage of Jupiter through a sign",
+"*bṛhaspaticāraḥ*: In the Jupiter reckoning discussed here, a revolution gives 12 years, one for each sign."
+]
+],
+"K05.4": [
+[
+"",
+"In today’s notation: \\(M_{\\mathrm{intercalary}}=N_{\\mathrm{Moon}}-13N_{\\mathrm{Sun}}\\). With both counts taken over one yuga, each solar revolution accounts for one synodic month lost and 12 solar months."
+],
+[
+"the Moon’s revolutions in a kalpa",
+"In a yuga: the count of the Sun that goes with it is for a yuga."
+]
+],
+"K05.9": [
+[
+"",
+"In today’s notation: \\(T=\\Delta\\lambda/12^\\circ\\). Elapsed lunar days from the Moon’s eastward advance relative to the Sun."
+]
+],
+"K06.1": [
+[
+"Prajāpati",
+"*prājāpatya*: Prajāpati is the lord of creatures; this measure is subsequently given as Brahmā’s."
+]
+],
+"K06.3": [
+[
+"a day of Brahmā",
+"*brāhmo divasaḥ*: Brahmā is the creator here, distinct from Brahman."
+]
+],
+"K06.17": [
+[
+"",
+"*devāḥ*: The devas, whose day and night in the cited verse are set by the solar year."
+]
+],
+"K06.29": [
+[
+"",
+"In today’s notation: \\(Y_{12}=Y/\\gcd(|N_1|,|N_2|)\\). The first common completion for two bodies starting together and making \\(N_1,N_2\\) revolutions in the full yuga \\(Y\\)."
+]
+],
+"K06.35": [
+[
+"times two sixes",
+"*dviṣaṭkaguṇam*: The wording expresses 12 as two groups of six, which the commentary takes as pointing to two unlike halves."
+]
+],
+"K06.41": [
+[
+"the time of dissolution",
+"*pralayakālaḥ*: Here the cosmic interval of dissolution; compare the ordinary sense of being absorbed in {{K05.12}}."
+]
+],
+"K06.45": [
+[
+"14",
+"In Āryabhaṭa’s syllables: *ḍha* = 14."
+],
+[
+"72",
+"In Āryabhaṭa’s syllables: *śa* = 70; *kha* = 2; both share the a place."
+],
+[
+"6",
+"In Āryabhaṭa’s syllables: *ca* = 6 in गतास्ते च."
+],
+[
+"27",
+"In Āryabhaṭa’s syllables: *cha* = 7; *na* = 20; the long *ā* serves the meter."
+],
+[
+"3",
+"In Āryabhaṭa’s syllables: *ga* = 3."
+],
+[
+"the Bhārata Thursday",
+"*gurudivasāt … bhāratāt*: Guru is Jupiter, lord of Thursday. The commentary places this Bhārata epoch at the end of Dvāpara."
+]
+],
+"K06.54": [
+[
+"at the end of Dvāpara",
+"*dvāparānte*: Dvāpara is the third age, immediately before Kali."
+]
+],
+"K07.2": [
+[
+"the decline",
+"*utsarpiṇī … apasarpiṇī*: The two halves are read first as changes in the state of living beings and then as shifts of the sphere."
+]
+],
+"K07.6": [
+[
+"a growth",
+"*dharmotkarṣaḥ*: Dharma here is the right order of conduct, not a name for a religious affiliation."
+]
+],
+"K07.8": [
+[
+"Jambudvīpa",
+"*jambūdvīpa*: The continent to which the commentary restricts the changing pattern of the ages."
+]
+],
+"K07.9": [
+[
+"like the Tretā age",
+"*plakṣādiṣu … tretāyugasamaḥ*: Plakṣa is another of the cosmographic continents; Tretā is the second of the four ages."
+]
+],
+"K07.20": [
+[
+"",
+"In today’s notation: \\(t_k=kY/|N_1-N_2|\\). Times of the intervening meetings after an initial meeting, with signed revolution counts over \\(Y\\)."
+]
+],
+"K07.28": [
+[
+"includes the endpoint",
+"*abhividhau*: The range expressed by the ablative is read as extending right up to and including its limit."
+]
+],
+"K07.30": [
+[
+"",
+"The question is elliptical; the directions are supplied from the preceding sentence."
+]
+],
+"K07.37": [
+[
+"Pravaha",
+"*āvaha … pravaha*: The inner wind brings things down; the outer one carries things round. The commentary explains both names below."
+]
+],
+"K07.43": [
+[
+"the Earth, the bearer of all",
+"*viśvambharā*: A name of the Earth that matters to the explanation of the wind associated with it."
+]
+],
+"K07.55": [
+[
+"3,375",
+"In Āryabhaṭa’s syllables: *gi* = 300; *yi* = 3,000; *ṅa* = 5; *śa* = 70."
+]
+],
+"K07.65": [
+[
+"",
+"The wording is retained literally. At {{K08.21}} the commentary gives the full revolution count as 30 times 20, rather than spelling out that count here."
+]
+],
+"K07.67": [
+[
+"Dhaniṣṭhā",
+"*dhaniṣṭhā … śraviṣṭhā*: Two names of the same asterism."
+]
+],
+"K07.68": [
+[
+"the middle of the Serpent’s asterism",
+"*sārpārdha*: Sārpa is Āśleṣā, the asterism associated with the serpent divinities."
+]
+],
+"K07.71": [
+[
+"the beginning of the Vasus’ asterism",
+"*vasudevādi*: Dhaniṣṭhā is named here for its divinities, the Vasus."
+]
+],
+"K07.79": [
+[
+"through accounts handed down from such sightings",
+"*tanmūlaitihyena*: Aitihya is a report handed down, here explicitly grounded in observation."
+]
+],
+"K07.88": [
+[
+"160",
+"Said in words, the last digits first: *gagana*, “sky,” gives 0 in the units place; *nṛpa*, “king,” gives 16 in the tens place."
+]
+],
+"K07.90": [
+[
+"",
+"In today’s notation: \\(P_0=160'\\,S_1/R,\\quad P=P_0(1+s/(R-H)),\\quad C=P\\,S_2/R\\). \\(S_1,S_2\\) are the two base Sines, \\(s\\) the arrow, and \\(H\\) the Moon’s hypotenuse. The final sign is assigned by the halves of the circle in {{K07.90}}."
+]
+],
+"K07.93": [
+[
+"5",
+"*Vi-bhavāḥ* is “less 11”: *bhava*, the Rudras, 11. *Rūpa*, 1, divides the Sine and *pañca*, 5, the Cosine."
+]
+],
+"K08.1": [
+[
+"the sunrise and midnight systems",
+"*audayika … ārdharātrika*: The names refer to the time of day from which the respective reckoning starts."
+]
+],
+"K08.11": [
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{Kali}}=360^\\circ\\operatorname{frac}(3N/4),\\qquad \\lambda_{\\mathrm{unequal}}=360^\\circ\\operatorname{frac}(9N/10)\\). The two epoch constants retain only the fractional part of the revolutions \\(N\\) accumulated over the respective elapsed fractions of a yuga."
+]
+],
+"K08.27": [
+[
+"beginning with Prabhava",
+"*prabhavādīnām*: Prabhava is the first named year in the 60-year cycle."
+]
+],
+"K08.31": [
+[
+"",
+"In today’s notation: \\(\\theta=3't,\\quad b=\\min_{k\\in\\mathbb Z}|\\theta-180^\\circ k|,\\quad |\\Delta|=3b/10\\). For \\(t\\) solar years from zero, fold the mean arc onto its base and take three tenths to obtain the magnitude of the shift."
+]
+],
+"K08.45": [
+[
+"those born under configurations that grant immeasurably long lives",
+"*amitāyuryogajātānām*: Yoga here is an astrological configuration at birth."
+]
+],
+"K08.64": [
+[
+"Kumārila",
+"*bhaṭṭapādaiḥ*: Bhaṭṭapāda is an honorific for Kumārila here."
+]
+],
+"K08.85": [
+[
+"",
+"In today’s notation: \\(\\epsilon=(\\delta_{\\mathrm{north}}-\\delta_{\\mathrm{south}})/2\\). The greatest declination is half the solstitial separation, with the southern declination taken as negative."
+]
+],
+"K08.88": [
+[
+"Brahmagupta",
+"*śrījaiṣṇava*: Jaiṣṇava means “son of Jiṣṇu.” The same name introduces the quotation from Brahmagupta below."
+]
+],
+"K08.91": [
+[
+"36, 12, 16, 9, 16, and 16",
+"Said in words, the last digits first: *ṣaṭkṛti* is read as the square of 6; *sūrya* = 12; *aṣṭi* = 16, from the meter of 16 syllables per quarter; *nava* = 9; *aṣṭi* = 16 twice more."
+]
+],
+"K08.101": [
+[
+"the incarnation as Vyāsa",
+"*vyāsāvatāraḥ*: Avatāra is Viṣṇu’s taking form in the world, here in the person of Vyāsa."
+]
+],
+"K08.106": [
+[
+"",
+"*jātakam*: Jātaka deals with astrological judgments from the circumstances of birth."
+]
+],
+"K08.108": [
+[
+"When the divine Kṛṣṇa had gone to the bright world above",
+"*deve kṛṣṇe divaṃ yāte*: Here deva is an epithet of Kṛṣṇa and div is the bright world to which he goes."
+]
+],
+"K08.118": [
+[
+"20, 60, 40, 80, and 100",
+"In Āryabhaṭa’s syllables: *na* = 20; *va* = 60; *ra* = 40; *ṣa* = 80; *ha* = 100. The last vowel is long for the meter."
+],
+[
+"78, 210, 90, 118, 180, and 236",
+"In Āryabhaṭa’s syllables: *d* and *v* = 18 + 60; *ña* and *khi* = 10 + 200; *sa* = 90; *h* and *d* = 100 + 18; *h*, *l*, and *y* = 100 + 50 + 30; *khi*, *c*, and *y* = 200 + 6 + 30."
+]
+],
+"K08.131": [
+[
+"",
+"The print calls the second system sunset-based in both sentences, although elsewhere in this argument it is called midnight-based."
+]
+],
+"K08.133": [
+[
+"",
+"In today’s notation: \\(M_{\\mathrm{rise}}(t)-M_{\\mathrm{midnight}}(t)=tL(1/D_{\\mathrm{rise}}-1/D_{\\mathrm{midnight}})\\). After agreement, the difference accumulates at the difference of the daily rates; \\(L\\) is the common total of arcminutes in a yuga."
+]
+],
+"K09.12": [
+[
+"to that Bhāskara",
+"*bhāskarāya*: Bhāskara, “maker of light,” names the Sun within the verse and echoes the name of the author quoted."
+]
+],
+"K10.5": [
+[
+"stake on a threshing floor",
+"*medhī*: The central wooden post to which the threshing animals are tethered."
+]
+],
+"K10.8": [
+[
+"12",
+"In Āryabhaṭa’s syllables: *ṭha* = 12."
+],
+[
+"30, 60, and 10",
+"In Āryabhaṭa’s syllables: *ya* = 30, *va* = 60, *ña* = 10; successive multipliers, not a sum."
+],
+[
+"a 60th of the circumference of the stars",
+"In Āryabhaṭa’s syllables: *bha* = the stars here; *va* = 60."
+]
+],
+"K10.21": [
+[
+"the whole stretch traversed",
+"*atyantasaṃyoga*: The grammatical rule licenses the accusative for the full extent of a stretch of space or time."
+]
+],
+"K10.22": [
+[
+"the time in which the motion is completed",
+"*apavarga*: The grammatical rule licenses the instrumental for the time within which an action is brought to completion."
+]
+],
+"K10.33": [
+[
+"the shell of Brahmā’s egg",
+"*brahmāṇḍakaṭāha*: The outer shell of the bounded cosmos, not the limit of space itself."
+]
+],
+"K10.44": [
+[
+"the slow mover",
+"*śanaiścara*: Saturn’s Sanskrit name refers here to the long time it takes to complete its orbit."
+]
+],
+"K10.57": [
+[
+"216,000",
+"*Kha*, *kha*, *viyat* are three words for the sky, 0, 0, 0; *rasa-vṛnda* is the cube of the tastes, of 6: 216."
+],
+[
+"",
+"In today’s notation: \\(C_{\\rm sky}=216{,}000\\,n_{\\rm Moon},\\qquad C_p=C_{\\rm sky}/n_p\\). The revolution counts \\(n\\) are for a yuga; the circumferences \\(C\\) are in yojanas."
+]
+],
+"K10.61": [
+[
+"",
+"In today’s notation: \\(q_p=\\dfrac{C_{\\rm sky}}{D}\\dfrac{A}{C_p}\\). The mean number of turns \\(q_p\\) after \\(A\\) civil days, with \\(D\\) civil days in a yuga."
+]
+],
+"K10.77": [
+[
+"",
+"Said in words: *tithi* = 15, the number of lunar days in a half month."
+]
+],
+"K10.82": [
+[
+"1,050",
+"In Āryabhaṭa’s syllables: *ñi* = 1,000, *lā* = 50."
+]
+],
+"K10.84": [
+[
+"16 yojanas",
+"Exactly 16 2/3 of Āryabhaṭa’s yojanas. They are the 25 of the *Sūryasiddhānta*."
+]
+],
+"K10.85": [
+[
+"",
+"The text does not expressly say on which side of one minute the ninth falls."
+]
+],
+"K10.86": [
+[
+"in the land of Bhārata",
+"*bhārate varṣe*: Bhāratavarṣa is the named geographical region of the traditional cosmography."
+]
+],
+"K10.88": [
+[
+"4,410 and 315",
+"In Āryabhaṭa’s syllables: *ghri* = (4 + 40) × 100, *ñā* = 10; *gi* = 300, *ṇa* = 15."
+]
+],
+"K10.91": [
+[
+"the distance between the centers at contact",
+"*samparkārdham*: Half the sum of the apparent diameters, the angular separation at external contact."
+]
+],
+"K10.93": [
+[
+"annular eclipse",
+"*madhyatamaska*: Literally “dark in the middle”: the Moon covers the center but leaves the Sun’s rim visible."
+]
+],
+"K10.98": [
+[
+"16 times 100",
+"Said in words, the last digits first: *aṣṭi* = 16, from the name of the metrical class; *śata* = 100, an explicit multiplier."
+],
+[
+"6,480",
+"Said in words, the last digits first: *kha* = 0, *aṣṭa* = 8, *abdhi* = 4, *aṅga* = 6."
+],
+[
+"480",
+"Said in words, the last digits first: *śūnya* = 0, *vasu* = 8, *abdhi* = 4."
+]
+],
+"K10.107": [
+[
+"1,668,478",
+"In letters, the last digits first: *haṃ* = 8, *so* = 7, *vi* = 4, *ha* = 8, *taṃ* = 6, *tā* = 6, *pa* = 1."
+]
+],
+"K10.108": [
+[
+"1,681,472",
+"In letters, the last digits first: *grā* = 2, *sa* = 7, *vṛ* = 4, *ddhya* = 1, *rdi* = 8, *to* = 6, ’rka = 1; only the consonant carrying the vowel counts in a cluster."
+]
+],
+"K10.112": [
+[
+"324",
+"Said in words, the last digits first: *veda* = 4, *aśvin* = 2, *rāma* = 3."
+]
+],
+"K10.116": [
+[
+"146,564",
+"In Āryabhaṭa’s syllables: *ḍhu* = 140,000, *ṅvi* = (5 + 60) × 100, *ghva* = 4 + 60."
+],
+[
+"568",
+"Said in words, the last digits first: *bhujaga* = 8, *ṣaṭ* = 6, *pañca* = 5, the quoted low-order digits."
+]
+],
+"K10.118": [
+[
+"364,224",
+"In Āryabhaṭa’s syllables: *khri* = (2 + 40) × 100, *cyu* = (6 + 30) × 10,000, *bha* = 24."
+],
+[
+"220",
+"Said in words, the last digits first: *kha* = 0, *dasra* = 2, *aśvin* = 2."
+]
+],
+"K10.119": [
+[
+"2,296,824",
+"In Āryabhaṭa’s syllables: *bha* = 24, *dli* = (18 + 50) × 100, *jhnu* = (9 + 20) × 10,000, *khṛ* = 2,000,000."
+],
+[
+"832",
+"Said in words, the last digits first: *dasra* = 2, *tri* = 3, *aṣṭa* = 8."
+]
+],
+"K10.120": [
+[
+"488,219",
+"In Āryabhaṭa’s syllables: *jru* = (8 + 40) × 10,000, *ṣkhi* = (80 + 2) × 100, *dha* = 19."
+],
+[
+"211",
+"Said in words, the last digits first: *rudra* = 11, occupying the last two places; *aśvin* = 2 in the hundreds place."
+]
+],
+"K10.121": [
+[
+"17,937,020",
+"In Āryabhaṭa’s syllables: *su* = 900,000, *gu* = 30,000, *śi* = 7,000, *thṛ* = 17,000,000, *na* = 20."
+],
+[
+"60",
+"Said in words, the last digits first: *śūnya* = 0, *ṛtu* = 6."
+]
+],
+"K10.122": [
+[
+"7,022,388",
+"In Āryabhaṭa’s syllables: *ja* = 8, *ṣa* = 80, *bi* = 2,300, *khu* = 20,000, *chṛ* = 7,000,000."
+],
+[
+"76",
+"Said in words, the last digits first: *ṣaṭ* = 6, *sapta* = 7."
+]
+],
+"K10.123": [
+[
+"232,226",
+"In Āryabhaṭa’s syllables: *bu* = 230,000, *phi* = 2,200, *na* = 20, *ca* = 6."
+],
+[
+"34",
+"Said in words, the last digits first: *arṇava* = 4, *agni* = 3; the comparison is with *naca* = 26."
+]
+],
+"K10.125": [
+[
+"24 degrees",
+"In Āryabhaṭa’s syllables *bha* is 24."
+],
+[
+"4 1/2",
+"In Āryabhaṭa’s syllables: Āryabhaṭa’s *jha* = 9; *ardha* halves it."
+],
+[
+"2, 1, and 1 1/2",
+"In Āryabhaṭa’s syllables: *kha* = 2, *ka* = 1, *ga* = 3; *ardha* halves the last."
+],
+[
+"four cubits",
+"In Āryabhaṭa’s syllables *kha* 2 for Venus and for Mercury, *sca* 90 + 6, *gha* 4."
+]
+],
+"K10.126": [
+[
+"27, 9, 12, 6, 12, and 12",
+"Said in words, the last digits first: *tri*-*ghana* = 3 cubed, *randhra* = 9, *arka* = 12, *rasa* = 6, *arka* = 12, *arka* = 12; the order is Moon, Mars, Mercury, Jupiter, Venus, Saturn."
+]
+],
+"K10.135": [
+[
+"12 degrees",
+"Said in words: *arka* = 12, the number of Suns."
+]
+],
+"K10.144": [
+[
+"then 3",
+"In Āryabhaṭa’s syllables *cha* 7, *ga* 3, *cha* 7, *gha* 4, *ḍha* 14, *cha* 7, *jha* 9, for the Moon, the Sun, Mercury, Venus, Mars, Jupiter, and Saturn."
+],
+[
+"9, 16, 53, 59, and 31",
+"In Āryabhaṭa’s syllables: *jha* = 9, *gḍa* = 3 + 13, *gla* = 3 + 50, *jhla* = 9 + 50, *dḍa* = 18 + 13."
+]
+],
+"K10.145": [
+[
+"5, 2, 18, 8, and 13",
+"In Āryabhaṭa’s syllables: *ṅa* = 5, *kha* = 2, *da* = 18, *ja* = 8, *ḍā* = 13."
+],
+[
+"8, 15, 51, 57, and 29",
+"In Āryabhaṭa’s syllables: *jā* = 8, *ṇa* = 15, *kla* = 1 + 50, *chla* = 7 + 50, *jhna* = 9 + 20."
+]
+],
+"K10.148": [
+[
+"",
+"Said in words, the last digits first: *manu* = 14, *rada* = 32 teeth, *nakha* = 20 nails."
+]
+],
+"K10.149": [
+[
+"75, 30, 33, 12, and 49",
+"Said in words, the last digits first: *artha* = 5, *adri* = 7; *kha* = 0, *agni* = 3; *sura* = 33; *sūrya* = 12; *nava* = 9, *arṇava* = 4. The planetary order is Mars, Mercury, Jupiter, Venus, Saturn."
+],
+[
+"72, 28, 32, 11, and 48",
+"Said in words, the last digits first: *dvi* = 2, *aga* = 7; *vasu* = 8, *yama* = 2; *rada* = 32; *rudra* = 11; *gaja* = 8, *abdhi* = 4."
+]
+],
+"K10.150": [
+[
+"235, 133, 70, 262, and 39",
+"Said in words, the last digits first: *artha* = 5, *agni* = 3, *dasra* = 2; *guṇa* = 3, *agni* = 3, *candra* = 1; *kha* = 0, *aga* = 7; *dvi* = 2, *rasa* = 6, *akṣi* = 2; go = 9, *agni* = 3."
+]
+],
+"K10.151": [
+[
+"232, 132, 72, 260, and 40",
+"Said in words, the last digits first: *dvi* = 2, *trika* = 3, *yama* = 2; *dvi* = 2, *viśva* = 13; *yama* = 2, *parvata* = 7; *kha* = 0, *ṛtu* = 6, *dasra* = 2; *viyad* = 0, *veda* = 4."
+]
+],
+"K10.152": [
+[
+"",
+"In today’s notation: \\(p=p_{\\rm even}+(p_{\\rm odd}-p_{\\rm even})J/R\\). Interpolation of the epicycle circumference using the Sine \\(J\\) of the base."
+]
+],
+"K10.181": [
+[
+"Brahmā",
+"*vidhiḥ*: Vidhi, “the Ordainer,” is a name of Brahmā."
+],
+[
+"between Fire and Pūṣan’s star",
+"*analapauṣṇamadhyagaiḥ*: Pauṣṇa is Revatī, the asterism presided over by Pūṣan."
+]
+],
+"K10.187": [
+[
+"what the facts compel us to suppose",
+"*arthāpatti*: A means of knowledge distinct from ordinary inference: positing what must be so for known facts to make sense."
+]
+],
+"K11.1": [
+[
+"planetary hour",
+"*kālahorā*: One of the 24 hours of a civil day and night, assigned a planetary lord in the repeating seven-planet order."
+],
+[
+"the part of the science that deals with predictions",
+"*phalabhāga*: The part that interprets planetary effects, as distinct from computing planetary positions."
+]
+],
+"K11.11": [
+[
+"",
+"In today’s notation: \\(r_m=(2\\lfloor A/30\\rfloor+1)\\bmod 7,\\qquad r_y=(3\\lfloor A/360\\rfloor+1)\\bmod 7\\). Rulers of civil months and years from the elapsed civil-day count \\(A\\); the Sun is counted first."
+]
+],
+"K11.24": [
+[
+"459",
+"Said in words, the last digits first: *nava* = 9, *iṣu* = 5, *abdhi* = 4."
+],
+[
+"the years counted from his epoch",
+"*bhaṭābda*: Āryabhaṭa dates his own reckoning at 3,600 elapsed Kali years in {{K08.2}}."
+]
+],
+"K11.29": [
+[
+"",
+"In today’s notation: \\(M=S+\\lfloor SI/S_y\\rfloor\\). Whole lunar months \\(M\\) from solar months \\(S\\), with \\(I\\) intercalary months and \\(S_y\\) solar months per yuga."
+]
+],
+"K11.38": [
+[
+"",
+"In today’s notation: \\(A=T-\\lfloor TO/L\\rfloor\\). Civil days \\(A\\) from lunar days \\(T\\), with \\(O\\) omitted lunar days and \\(L\\) lunar days per yuga."
+]
+],
+"K11.50": [
+[
+"",
+"*bhāratād*: The war is the event used here to mark the close of Dvāpara."
+]
+],
+"K11.53": [
+[
+"",
+"The fragment does not settle the numerical value of the multiplier."
+],
+[
+"7,500",
+"Said in words, the last digits first: *khadvaya* = two zeroes, *iṣu* = 5, *śaila* = 7; *aṅka* is taken as “digit,” not a further *numeral*."
+],
+[
+"",
+"The compound is compressed. This reading gives 1,577,917,500 ÷ 7,500 = 210,389 days, which leaves the stated remainder of 4."
+]
+],
+"K11.54": [
+[
+"750,000",
+"Said in words, the last digits first: *pañca* = 5, *śaila* = 7, giving 75, with ayuta = 10,000 as multiplier."
+],
+[
+"750,000 Sun–Earth periods",
+"A quarter of 7,500 periods is 1,875. Either number leaves the remainder of 6 that he gives."
+]
+],
+"K11.59": [
+[
+"27",
+"Said in words: *tri* = 3; *ghana* takes its cube."
+]
+],
+"K11.60": [
+[
+"1,953,720,000",
+"Said in words, the last digits first: *khacatuṣka* = four zeroes, *yama* = 2, *adri* = 7, *agni* = 3, *śara* = 5, *nanda* = 9, *niśākara* = 1."
+]
+],
+"K11.61": [
+[
+"Caitra",
+"*madhu*: Madhu is the traditional spring name of the month Caitra."
+]
+],
+"K11.84": [
+[
+"10 muhūrtas",
+"Said in words: *diś* = 10 directions."
+],
+[
+"muhūrta",
+"*muhūrta*: A 30th of a civil day and night, or 48 minutes."
+],
+[
+"",
+"*yavananṛpatiḥ*: Yavana is the conventional Indian designation for Greeks in this astronomical context."
+]
+],
+"K12.21": [
+[
+"line of high and low",
+"*uccanīcarekhā*: The line of apsides, running through apogee and perigee."
+]
+],
+"K12.42": [
+[
+"78",
+"In Āryabhaṭa’s syllables: द् = 18 and व् = 60; आ puts both in the units place."
+],
+[
+"210",
+"In Āryabhaṭa’s syllables: ञ = 10; खि = 2 × 100."
+],
+[
+"90",
+"In Āryabhaṭa’s syllables: स् = 90; आ puts it in the units place."
+],
+[
+"118",
+"In Āryabhaṭa’s syllables: ह् = 100 and द् = 18; आ puts both in the units place."
+],
+[
+"180",
+"In Āryabhaṭa’s syllables: ह् = 100, ल् = 50, and य = 30, all in the units place."
+],
+[
+"236",
+"In Āryabhaṭa’s syllables: खि = 2 × 100; च् = 6 and य = 30 in the units place."
+]
+],
+"K12.58": [
+[
+"21,600",
+"Said in words, the last digits first: ख = 0, ख = 0, षड्घन = 6³ = 216, read from the units end. The same expression *recurs* at {{K12.213}}."
+]
+],
+"K12.85": [
+[
+"",
+"In today’s notation: \\(H=\\sqrt{(R\\sin A)^2+(R\\cos A+e)^2},\\qquad \\lambda=\\varpi+\\operatorname{atan2}(R\\sin A,R\\cos A+e)\\). The eccentric construction gives the distance \\(H\\) and true longitude \\(\\lambda\\) from anomaly \\(A\\), apogee longitude \\(\\varpi\\), and offset \\(e\\)."
+]
+],
+"K12.88": [
+[
+"true circumference",
+"*sphuṭaparidhi*: Here the circumference in degrees used to get the starting radius of the circle of high and low, before scaling by the hypotenuse."
+]
+],
+"K12.90": [
+[
+"",
+"In today’s notation: \\(e_0=Rp/360,\\qquad e_{n+1}=e_0H(e_n)/R\\). Slow eccentric iteration, with \\(p\\) the true circumference in degrees and \\(H(e_n)\\) the hypotenuse for the current offset."
+]
+],
+"K12.95": [
+[
+"in the half beginning with Cancer",
+"*makarādau ... karkyādau*: Here the halves are for the anomaly: 270° through 0° to 90°, and 90° through 180° to 270°."
+]
+],
+"K12.135": [
+[
+"",
+"In today’s notation: \\(\\overrightarrow{MP}=\\overrightarrow{OC},\\qquad |OC|=e\\). The vector from the mean planet \\(M\\) to the true planet \\(P\\) equals the offset from the orbit center \\(O\\) to the eccentric center \\(C\\)."
+]
+],
+"K12.140": [
+[
+"chord",
+"*jyā; jīvā*: Here the common string joining the two crossings, rather than a tabular Sine."
+]
+],
+"K12.145": [
+[
+"",
+"The outward portion is named as the reference, but no particular point on it is specified here."
+]
+],
+"K12.179": [
+[
+"",
+"In today’s notation: \\(B=-e\\sin A,\\qquad U=R+e\\cos A,\\qquad \\lambda=\\bar\\lambda+\\operatorname{atan2}(B,U)\\). In the circle-of-high-and-low construction, the signed base \\(B\\) and upright \\(U\\) give the true longitude from the mean longitude \\(\\bar\\lambda\\)."
+]
+],
+"K12.265": [
+[
+"",
+"In today’s notation: \\(\\bigl(b_0H/R\\bigr)R/H=b_0\\). The two scalings of the base result \\(b_0\\) cancel in the slow correction."
+]
+],
+"K12.296": [
+[
+"",
+"In today’s notation: \\(\\frac{b}{B}=\\frac{u}{U}=\\frac{e}{R}=\\frac{p}{360}\\). Similar triangles give the ratios of the base result \\(b\\) and upright result \\(u\\) to the anomaly base \\(B\\) and upright \\(U\\); \\(p\\) is the circumference of the circle of high and low in degrees."
+]
+],
+"K12.333": [
+[
+"",
+"In today’s notation: \\((b,u)=\\frac{p}{360^\\circ}(R\\sin a,R\\cos a)\\). Base and upright results for circumference \\(p\\) in degrees and anomaly \\(a\\) reduced to its quadrant."
+]
+],
+"K12.358": [
+[
+"avoids making each depend on the other",
+"*itaretarāśrayaparihārārtham*: Each quantity would have to be known before the other could be found."
+]
+],
+"K12.360": [
+[
+"1/21,600",
+"Said in words: Each ख is 0; षड्घन is the cube of 6, or 216, placed before the two zeros; अंश marks a fractional part."
+]
+],
+"K12.362": [
+[
+"final hypotenuse",
+"*aviśeṣakarṇa*: The value that no longer changes when the calculation is repeated, also when it is found in one step."
+]
+],
+"K12.365": [
+[
+"",
+"In today’s notation: \\(H=R^2/H_{\\mathrm{inv}}\\). Conversion from the inverse hypotenuse to the hypotenuse in mean-orbit units."
+]
+],
+"K12.373": [
+[
+"",
+"In today’s notation: \\(H_{\\mathrm{inv}}=\\sqrt{R^2-b^2}\\mp u\\). Mādhava’s inverse hypotenuse from the mean anomaly, with subtraction in the Capricorn half and addition in the Cancer half."
+]
+],
+"K12.376": [
+[
+"into an anuṣṭubh verse",
+"*anuṣṭubhā*: A meter with four eight-syllable quarters."
+]
+],
+"K12.377": [
+[
+"",
+"In today’s notation: \\(H=R\\,\\frac{\\sin M}{\\sin T}\\quad(\\sin T\\ne0)\\). Hypotenuse from the Sines of the mean and true anomalies \\(M\\) and \\(T\\); the same rule is given at {{K12.380}}."
+]
+],
+"K12.392": [
+[
+"",
+"In today’s notation: \\(H_{\\mathrm{apogee}}=\\frac{80}{73}R,\\qquad H_{\\mathrm{perigee}}=\\frac{80}{87}R\\). Lunar hypotenuses at the two apses, retaining the factors of the common vanishing Sine."
+]
+],
+"K12.396": [
+[
+"",
+"*palabhāptena*: The noon shadow of the standard gnomon at an equinox."
+],
+[
+"less 10",
+"Said in words: दिश्, direction, stands for the 10 directions."
+],
+[
+"",
+"In today’s notation: \\(s_{\\mathrm{noon}}=\\frac{C_1\\pm5c_{1/2}/s_{\\mathrm{eq}}}{D-10}\\). Midday shadow from the first ascensional Sine \\(C_1\\), the desired half difference \\(c_{1/2}\\), the equinoctial shadow \\(s_{\\mathrm{eq}}\\), and the day length \\(D\\)."
+]
+],
+"K12.401": [
+[
+"upajāti verses",
+"*upajātibhiḥ*: Upajāti combines two patterns of eleven-syllable quarters."
+]
+],
+"K12.403": [
+[
+"",
+"In today’s notation: \\(H_{\\mathrm{inv}}=\\sqrt{(R\\sin T)^2+(R\\cos T-e)^2},\\qquad M=\\operatorname{atan2}(R\\sin T,R\\cos T-e)\\pmod{2\\pi}\\). Inverse hypotenuse and quadrant of the mean anomaly \\(M\\), from the true anomaly \\(T\\) and the greatest result \\(e\\)."
+]
+],
+"K12.410": [
+[
+"",
+"In today’s notation: \\(M=T+\\arcsin(e\\sin T/H_{\\mathrm{inv}})\\). Mādhava’s alternative recovery of the mean anomaly by adding the signed arc of the correction to the true anomaly."
+]
+],
+"K12.444": [
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{tm}}=\\lambda_{\\mathrm{true}}-\\arcsin\\!\\left(\\frac{p_f}{360^\\circ}\\sin(U_f-\\lambda_{\\mathrm{true}})\\right)\\). Undoing the fast correction with fast circumference \\(p_f\\) and fast apogee \\(U_f\\), without a hypotenuse."
+]
+],
+"K12.456": [
+[
+"14",
+"Said in words: मनु refers to the 14 Manus."
+],
+[
+"32",
+"Said in words: रद refers to the 32 teeth."
+],
+[
+"20 minutes less",
+"Said in words: नख refers to the 20 nails on the fingers and toes."
+]
+],
+"K12.478": [
+[
+"something we have been taught requires us to",
+"*dṛṣṭārthāpattiḥ; śrutārthāpattiḥ*: Two forms of postulation: what is seen or what is stated cannot otherwise be accounted for."
+]
+],
+"K12.494": [
+[
+"counterclockwise",
+"*apasavyam*: A circuit in the reverse of the customary rightward direction."
+]
+],
+"K12.512": [
+[
+"",
+"*evakāreṇa*: The particle reinforces “go round” in {{K12.4}}; Nīlakaṇṭha takes it as a hint at the second construction."
+]
+],
+"K12.526": [
+[
+"",
+"In today’s notation: \\(d=\\sqrt{(H_m+u_f)^2+b_f^2},\\qquad \\lambda_{\\mathrm{true}}=\\lambda_{\\mathrm{tm}}+\\arcsin(b_f/d)\\). Fast correction with slow hypotenuse \\(H_m\\) and signed fast results \\(u_f,b_f\\), all in mean-orbit units."
+]
+],
+"K13.15": [
+[
+"",
+"In today’s notation: \\(v_h=R\\bar v/h\\). Daily motion from the hypotenuse \\(h\\), with \\(\\bar v\\) the mean daily motion."
+]
+],
+"K13.16": [
+[
+"daily motion from the hypotenuse",
+"*karṇabhukti*: The name of a particular scaled daily motion, not of every true daily motion."
+]
+],
+"K13.17": [
+[
+"",
+"In today’s notation: \\(h=R\\ \\Longleftrightarrow\\ (\\bar M+M_{\\mathrm{true}})/2\\equiv90^\\circ\\pmod{180^\\circ}\\). The crossings for a nonzero offset of equal-radius circles; the two anomalies are measured from the same apogee and taken on the same turn."
+]
+],
+"K13.23": [
+[
+"daily motion from the Sine",
+"*jīvābhukti*: A daily motion obtained from the change of the Sine, not by rescaling the mean motion by distance."
+]
+],
+"K13.25": [
+[
+"",
+"In today’s notation: \\(v_J=\\bar v\\pm\\bar v\\,(d_j/\\Delta)(C/80)\\). The tabular Sine rule, with current Sine difference \\(d_j\\), arc interval \\(\\Delta\\), and circumference \\(C\\) on the 80-part scale."
+]
+],
+"K13.39": [
+[
+"Parahita",
+"*parahita*: The Kerala handbook tradition of planetary calculation, not the title of a single handbook here."
+],
+[
+"434",
+"In letters, the last digits first: *vi* = 4, *lo* = 3, *bha* = 4, *na* = 0."
+]
+],
+"K13.40": [
+[
+"2,404",
+"In letters, the last digits first: *vi* = 4, *nī* = 0, *śva* = 4 from *v*, *ra* = 2."
+],
+[
+"6,398",
+"In letters, the last digits first: *du* = 8, *gdha* = 9 from *dh*, *ga* = 3, *ti* = 6."
+]
+],
+"K13.43": [
+[
+"",
+"In today’s notation: \\(b=(F/R)J,\\quad h=J\\ \\Longrightarrow\\ Rb/h=F\\). At the fast maximum the hypotenuse equals the Sine \\(J\\), so the scaled base result equals the greatest result \\(F\\)."
+]
+],
+"K13.45": [
+[
+"",
+"In today’s notation: \\(\\lambda_{n+1}=\\lambda_{\\mathrm{tm}}+\\arcsin\\!\\bigl((C/360)\\sin(\\lambda_{\\mathrm a}-\\lambda_n)\\bigr)\\). Successive fast corrections to the same true mean position, with fast apogee \\(\\lambda_{\\mathrm a}\\) and circumference \\(C\\) in degrees."
+]
+],
+"K13.60": [
+[
+"",
+"In today’s notation: \\((b_h,k_h,F_h)=(h/R)(b_R,k_R,F_R)\\). The slow-circle results scale with the hypotenuse when measured in fixed orbit-circle minutes."
+]
+],
+"K13.70": [
+[
+"",
+"In today’s notation: \\(h=R^2/r_{\\mathrm{inv}}\\). Convert the orbit radius found by working backwards into the slow hypotenuse."
+]
+],
+"K13.109": [
+[
+"225",
+"In Āryabhaṭa’s syllables: Instrumental of *makhi* in *āryabhaṭa*’s notation: *ma* = 25, *khi* = 2 × 100."
+],
+[
+"",
+"In today’s notation: \\(J(m\\Delta+u)=\\sum_{i=1}^{m}d_i+(u/\\Delta)d_{m+1},\\quad \\Delta=225'\\). Linear interpolation with Sine differences; reversing their order gives the Versed Sine."
+]
+],
+"K13.115": [
+[
+"224",
+"In Āryabhaṭa’s syllables: *bha* = 24 and *khi* = 2 × 100."
+]
+],
+"K13.167": [
+[
+"",
+"In today’s notation: \\(dJ/ds=K/R,\\quad J=R\\sin M,\\quad K=R\\cos M,\\quad s=RM\\). The tangent projection gives the instantaneous change in Sine per change in arc, with \\(M\\) in radians."
+]
+],
+"K13.177": [
+[
+"",
+"In today’s notation: \\(v_{\\mathrm{inst}}(t)=D\\,d\\lambda(t)/dt\\). The instantaneous rate expressed as the motion it would produce in one civil day \\(D\\)."
+]
+],
+"K13.178": [
+[
+"motion of the moment",
+"*velābhukti*: A rate at one instant expressed in units of motion per day."
+]
+],
+"K13.184": [
+[
+"in the mnemonic sentences for the true Moon",
+"*candrasphuṭavākyeṣu*: Sentences encoding numerical values for the Moon’s true motion."
+]
+],
+"K13.185": [
+[
+"",
+"For a day centered on the instant, {{K13.180}} gives a strict inequality at apogee and {{K13.182}} gives equality at zero Cosine. The interval intended here is unclear."
+]
+],
+"K13.198": [
+[
+"",
+"In today’s notation: \\(v=\\bar v\\pm v_M\\,k/\\sqrt{R^2-b^2}\\). Instantaneous true motion from the base result \\(b\\), upright result \\(k\\), and daily anomaly motion \\(v_M\\); plus in the Cancer half."
+]
+],
+"K13.216": [
+[
+"",
+"The argument calls for the two rates, perhaps वेगयोः for योगयोः; the Moon’s apogee has its own motion."
+]
+],
+"K13.218": [
+[
+"",
+"In today’s notation: \\(h_P=R\\pm k+k^2/R,\\qquad v_P=R\\bar v/h_P\\). Parameśvara’s adjusted hypotenuse, with \\(k\\) the upright magnitude and the plus sign in the Capricorn half."
+]
+],
+"K13.221": [
+[
+"",
+"*Āpadam* is taken as the extent of what he wanted to be taught. How these lines hang together is uncertain."
+]
+],
+"K13.233": [
+[
+"",
+"The printed वेधस्य is unclear; the rule for the two disks calls for the Moon’s motion in the second member."
+],
+[
+"25",
+"Said in words: भूत, the elements, gives 5; वर्ग squares it."
+],
+[
+"",
+"In today’s notation: \\(d_\\odot=\\tfrac59\\,v_\\odot{\\left(1+\\tfrac1{240}\\right)}\\), \\(d_{\\mathrm{Moon}}=\\tfrac1{25}\\,v_{\\mathrm{Moon}}{\\left(1-\\tfrac1{240}\\right)}\\). A shortcut for the size of the disks in minutes, from the daily motions found with the hypotenuse; the correction of a quarter is counted in seconds."
+]
+],
+"L01.9": [
+[
+"Bhaṭa",
+"*bhaṭāya*: The name used in the verse for Āryabhaṭa."
+]
+],
+"L01.15": [
+[
+"bowl instrument",
+"*kapālayantra*: A time-measuring instrument named for its bowl or shell."
+]
+],
+"L01.41": [
+[
+"are seen in use",
+"*lokyete ... lokaḥ*: The verse connects loka, a world of shared usage, with lokyete, “are seen.”"
+]
+],
+"L01.47": [
+[
+"24",
+"In Āryabhaṭa’s syllables: *bha* is the 24th consonant in the numbered class."
+]
+],
+"L02.3": [
+[
+"",
+"In today’s notation: \\(b=R\\sin24^\\circ,\\qquad d=2R\\sin12^\\circ\\). The perpendicular projection and the tip-to-tip chord at greatest declination."
+]
+],
+"L03.11": [
+[
+"Svarbhānu",
+"*svarbhānu*: A traditional eclipse figure, named here as the Moon’s ascending node."
+],
+[
+"Ketu",
+"*ketu*: Here the name of the Moon’s descending node."
+]
+],
+"L03.21": [
+[
+"true mean longitude",
+"*mandasphuṭa*: The planet’s longitude after the slow correction alone."
+]
+],
+"L03.24": [
+[
+"slow hypotenuse",
+"*mandakarṇa*: The distance measured from the center used for the slow correction."
+]
+],
+"L03.51": [
+[
+"fast hypotenuse",
+"*śīghrakarṇa*: The hypotenuse found in the fast correction, distinguished here from the full Earth-to-planet distance when there is latitude."
+]
+],
+"L03.54": [
+[
+"latitude upright",
+"*vikṣepakoṭiḥ*: The projection of the slow hypotenuse into the plane of the ecliptic."
+],
+[
+"",
+"In today’s notation: \\(H=\\sqrt{M^2-b^2},\\qquad K_f=\\sqrt{(H+u_f)^2+s_f^2}\\). With latitude \\(b\\) in mean-orbit minutes, use the projected slow hypotenuse \\(H\\) in place of \\(M\\) for the fast triangle; \\(u_f,s_f\\) are the signed fast results."
+]
+],
+"L03.83": [
+[
+"final slow hypotenuse",
+"*aviśiṣṭamandakarṇa*: The value that no longer changes when the calculation is repeated."
+]
+],
+"L03.88": [
+[
+"",
+"In today’s notation: \\(b_s=B\\,S_R(\\lambda_m-\\Omega)/R,\\quad b=Mb_s/R,\\quad D=\\sqrt{K_f^2+b^2},\\quad b_{\\rm true}=Mb_s/D\\). The two changes of scale for latitude: \\(B\\) is greatest latitude, \\(S_R(x)=R\\sin x\\), and \\(\\lambda_m,\\Omega\\) are true mean longitude and node."
+]
+],
+"L03.102": [
+[
+"17,937,020",
+"In Āryabhaṭa’s syllables: *su* = 900,000, *gu* = 30,000, *śi* = 7,000, *thṛ* = 17,000,000, and *na* = 20."
+],
+[
+"4,320,000",
+"In Āryabhaṭa’s syllables: *khyu* = 320,000 and *ghṛ* = 4,000,000."
+]
+],
+"L03.119": [
+[
+"",
+"In today’s notation: \\(\\lambda_m=\\bar\\lambda-\\arcsin\\!\\bigl((c_m/360)\\sin(\\bar\\lambda-A_m)\\bigr)\\). The slow correction to the planet’s own mean longitude, with slow apogee \\(A_m\\) and slow circumference \\(c_m\\)."
+]
+],
+"L03.128": [
+[
+"",
+"In today’s notation: \\(r_f=360R/c_f,\\quad K_f=\\sqrt{(r_f+u)^2+s^2},\\quad \\lambda=\\bar\\lambda_\\odot+\\arcsin(s/K_f)\\). The single fast correction to the mean Sun, with corrected circumference \\(c_f\\) and signed results \\(s,u\\) formed using the latitude upright, or the slow hypotenuse at a node."
+]
+],
+"L03.130": [
+[
+"",
+"In today’s notation: \\(D_{\\rm yojana}=(Q/R)\\sqrt{K_f^2+b^2}\\). Conversion to yojanas, where \\(Q\\) is the mean distance in yojanas."
+]
+],
+"L03.138": [
+[
+"string of high and low",
+"*uccanīcasūtram*: The string through the apogee and the diametrically opposite point."
+]
+],
+"L03.158": [
+[
+"270",
+"Said in words, the last digits first: *kha*, “sky,” gives 0 in the units place; *trighana*, “the cube of 3,” gives 27 in the places above it."
+]
+],
+"L03.164": [
+[
+"",
+"In today’s notation: \\(b_\\mathrm{Moon}=B\\,S_R(\\lambda_\\mathrm{Moon}-\\Omega)/R\\). The accepted lunar rule uses the true longitude and the fixed Radius."
+]
+],
+"L03.173": [
+[
+"",
+"In today’s notation: \\(b_\\mathrm{alt}=B\\,S_R(\\bar\\lambda_\\mathrm{Moon}-\\Omega)/M\\). The alternative lunar rule considered here and rejected by comparison with eclipses."
+]
+],
+"L03.203": [
+[
+"",
+"In today’s notation: \\(K_4=\\sqrt{(R+u_f)^2+s_f^2},\\qquad b_{\\rm true}=B\\,S_R(\\lambda_m-\\Omega)/K_4\\). The fourth-hypotenuse divisor in the method described here, as distinct from the full Earth-to-planet distance used earlier."
+]
+],
+"L03.216": [
+[
+"",
+"*grahayuddha*: The traditional name for encounters in which planets pass very close to one another."
+]
+],
+"L03.219": [
+[
+"the Paitāmaha",
+"*paitāmaha*: The siddhānta named for Pitāmaha, “the Grandfather,” Brahmā."
+]
+],
+"L04.10": [
+[
+"the lost Moon",
+"*naṣṭacandraḥ*: The time when the Moon is ordinarily out of sight around new moon."
+]
+],
+"L04.15": [
+[
+"1/5",
+"In Āryabhaṭa’s syllables: *ṅa* = 5, the denominator of the first fraction."
+],
+[
+"1/10",
+"In Āryabhaṭa’s syllables: *ña* = 10, the denominator of the second fraction."
+],
+[
+"1/15",
+"In Āryabhaṭa’s syllables: *ṇa* = 15, the denominator of the third fraction."
+],
+[
+"1/20",
+"In Āryabhaṭa’s syllables: *na* = 20, the denominator of the fourth fraction."
+],
+[
+"1/25",
+"In Āryabhaṭa’s syllables: *ma* = 25, the denominator of the fifth fraction."
+]
+],
+"L05.13": [
+[
+"meaning of a mantra",
+"*mantrārtha*: The mantra is a recited sacred text used here as evidence."
+]
+],
+"L05.24": [
+[
+"there is no other way to account for",
+"*anyathānupapatti*: The fact observed would be inexplicable on any other supposition."
+]
+],
+"L05.64": [
+[
+"rim circle",
+"*pārśvavalaya*: The circle around the side of the lunar globe, used here to mark off the half toward the observer."
+]
+],
+"L05.77": [
+[
+"principle of the fast correction",
+"*śīghrasphuṭanyāya*: The construction for finding the true position by the fast circle is carried over to a change of viewpoint."
+]
+],
+"L05.106": [
+[
+"",
+"In today’s notation: \\(\\lambda_{S,*}=\\lambda_S+\\arcsin\\!\\left(\\frac{d_M\\sin a}{\\sqrt{d_S^2+d_M^2+2d_Sd_M\\cos a}}\\right)\\). Fast correction for the Sun referred to the Moon; \\(d_S,d_M\\) are the true distances and \\(a\\) is the anomaly used to set the sign."
+],
+[
+"",
+"If the signed anomaly is the subtraction in {{L05.104}}, the geometrical change of viewpoint calls for the opposite sign. Taking the fast anomaly as apogee minus mean gives the stated sign and leaves the magnitudes in {{L05.104}} unchanged."
+]
+],
+"L05.108": [
+[
+"",
+"In today’s notation: \\(w=\\frac{D}{2}\\bigl[1-\\cos(\\lambda_M-\\lambda_{S,*})\\bigr]\\). Width of the bright part along the apparent diameter \\(D\\), not the illuminated area."
+]
+],
+"L05.111": [
+[
+"",
+"With an unsigned upright Sine, the even quadrant of the waning fortnight requires subtraction under {{L05.107}}. Addition works in both fortnights if that Sine is given a negative sign in the waning fortnight."
+]
+],
+"L05.123": [
+[
+"from the Moon’s apogee",
+"*indūccāt*: The ablative is taken here as pointing to the apogee as the cause of the correction."
+]
+],
+"L05.124": [
+[
+"160",
+"Said in words, the last digits first: *gagana*, sky, is 0; *nṛpa*, kings, is 16."
+]
+],
+"L05.127": [
+[
+"",
+"In today’s notation: \\(r_{\\mathrm{hl}}=160\\,\\lvert\\cos(\\lambda_S-\\lambda_A)\\rvert\\). Radius of the circle of high and low as a function of the Sun’s distance from the Moon’s apogee \\(\\lambda_A\\); the cosine’s sign determines which apogee to use."
+]
+],
+"L05.134": [
+[
+"the motion is even",
+"*suṣamā, duṣṣamā*: Nīlakaṇṭha reapplies the verse’s good and bad phases of a yuga to even and uneven lunar motion and gives *yuga* a local astronomical sense."
+]
+],
+"L06.11": [
+[
+"space",
+"*ākāśa*: Space is the fifth element, present in material things by giving them room."
+]
+],
+"L07.9": [
+[
+"the shell of Brahmā’s egg",
+"*brahmāṇḍakaṭāha*: The center is the center of the space enclosed by the cosmic shell."
+]
+],
+"L07.12": [
+[
+"restates",
+"*anuvāda*: A kind of words of praise that restates what is known independently."
+]
+],
+"L07.13": [
+[
+"words of praise state a fact",
+"*bhūtārthavāda*: A factual statement neither established nor contradicted by another means of knowledge."
+]
+],
+"L07.15": [
+[
+"figures of speech",
+"*guṇavāda*: A kind of words of praise whose literal sense is contradicted by other knowledge."
+]
+],
+"L07.16": [
+[
+"injunction",
+"*vidhi*: The prescription of an act to which the words of praise belong."
+]
+],
+"L08.6": [
+[
+"",
+"*atyantasaṃyoge dvitīyā*: The grammatical construction uses the accusative for an extent taken as a whole."
+]
+],
+"L09.1": [
+[
+"1,582,237,500",
+"In Āryabhaṭa’s syllables: *ku* means Earth and is not a digit; *ṅi* = 500, *śi* = 7,000, *bu* = 230,000, *ṇḷ* = 1,500,000,000, and *ṣkhṛ* = 82,000,000."
+]
+],
+"L10.5": [
+[
+"the power of what living beings have done",
+"*karmaśakti*: The continuing efficacy of deeds, invoked here to account for the celestial turning."
+]
+],
+"L10.9": [
+[
+"the Lord",
+"*parameśvara*: The supreme Lord, not the astronomer Parameśvara."
+]
+],
+"L11.2": [
+[
+"Himavat",
+"*himavat*: The name means “snowy”; the abundance of snow explains it at {{L11.27}}."
+],
+[
+"the Nandana grove",
+"*nandanavana*: The grove of the shining ones, placed here around Meru."
+]
+],
+"L11.4": [
+[
+"Bhārata",
+"*bhāratavarṣa*: The southern region of the traditional cosmography, regarded here as the region of human habitation."
+]
+],
+"L11.8": [
+[
+"boundary ranges",
+"*kulaparvata*: The principal mountain ranges that divide the traditional cosmographic regions."
+]
+],
+"L11.14": [
+[
+"the bearer of all",
+"*viśvaṃbharā*: An epithet of the Earth; {{L11.22}} draw an argument from taking its meaning seriously."
+]
+],
+"L11.23": [
+[
+"Ananta or the elephants of the quarters or anything of the kind",
+"*anantadiggajādiḥ*: The cosmic serpent and the elephants of the directions are traditional supports of the Earth."
+]
+],
+"L11.25": [
+[
+"the absence of something that ought to be there to be seen",
+"*pratyakṣapratiyogyabhāva*: The absent thing would fall within the reach of perception if it were present."
+]
+],
+"L11.26": [
+[
+"the fact that we do not see what we ought to be able to see",
+"*yogyānupalabdhi*: Nonperception counts as evidence when the thing would be perceptible under the conditions."
+]
+],
+"L11.32": [
+[
+"the bright world above",
+"*svarga*: Here located on the summit of Meru."
+]
+],
+"L11.38": [
+[
+"forms a single statement with an injunction",
+"*vidhinaikavākyatva*: The words of praise and the injunction are read as one unit, whose point is the prescribed act."
+]
+],
+"L12.2": [
+[
+"the world below",
+"*svar, naraka*: The two places are at opposite ends of the Earth; each is below from the other’s standpoint."
+],
+[
+"the Mare’s Mouth",
+"*baḍavāmukha*: The submarine mare’s mouth of traditional cosmography, placed here opposite Meru."
+],
+[
+"",
+"*amaramarā*: The commentary identifies the *amara* as *sura* and takes those opposite them, the *mara* of the verse, to be the *asura*."
+]
+],
+"L13.10": [
+[
+"the siddhānta that starts at sunrise",
+"*audayikaḥ siddhāntaḥ, āstamayikaḥ siddhāntaḥ*: The names distinguish the reckonings by the time at which they begin."
+]
+],
+"L14.13": [
+[
+"reference meridian",
+"*samarekhā*: The line from Laṅkā through Ujjayinī to Meru, from which east-west distance is reckoned."
+],
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{local}}=\\lambda_{\\mathrm{ref}}+\\dot\\lambda\\,(t_{\\mathrm{local}}-t_{\\mathrm{ref}})\\). Correction from reference sunrise to local sunrise; the time difference is negative to the east."
+]
+],
+"L14.40": [
+[
+"vārttika",
+"*vārtika*: An explanatory or supplementary statement that is itself the subject of a commentary."
+]
+],
+"L14.44": [
+[
+"when the Moon darkens and reappears",
+"*candranimīlanonmīlana*: Literally the Moon’s closing and opening, here used for stages of an eclipse timed at two places."
+]
+],
+"L15.12": [
+[
+"",
+"In today’s notation: \\(g=R\\,r_{\\oplus}/d\\). Altitude Sine at half-rising or half-setting; \\(r_{\\oplus}\\) is the Earth’s radius and \\(d\\) the true orbital radius."
+]
+],
+"L16.2": [
+[
+"",
+"*preta*: The dead, placed here at the southern Mare’s Mouth."
+]
+],
+"L17.2": [
+[
+"",
+"*pitṛ*: The ancestral dead, placed on the Moon in this verse."
+]
+],
+"L18.7": [
+[
+"",
+"The text does not specify whether the two are reckoned as arcs or as the corresponding times."
+]
+],
+"L18.22": [
+[
+"8,000",
+"In Āryabhaṭa’s syllables: *ṣ* is 80, and *i* places it in the hundreds."
+]
+],
+"L18.29": [
+[
+"",
+"In today’s notation: \\(\\Delta z=h+\\frac{r_{\\oplus}h}{r_{\\oplus}+h}\\). Vertical drop from eye height \\(h\\) to the point of tangency on an Earth of radius \\(r_{\\oplus}\\)."
+]
+],
+"L18.31": [
+[
+"",
+"The drop scales with the radius of the stars’ orbit; no value for that radius is used here to establish the claimed closeness."
+]
+],
+"L19.1": [
+[
+"",
+"*kṣitijāt*: The north and south latitude arcs are measured from the horizon, as {{L19.4}} explains."
+]
+],
+"L19.12": [
+[
+"lowered circle",
+"*apamaṇḍala*: Here a proposed name with the opposite sense to “raised circle,” not the usual name for the ecliptic."
+]
+],
+"L21.2": [
+[
+"",
+"*dṛkkṣepamaṇḍalamapi*: “Above and below the observer” does not carry over to this circle; see {{L21.24}}."
+]
+],
+"L22.2": [
+[
+"fitting the mechanism",
+"*bījayoga*: The bīja is the concealed working part of the instrument."
+]
+],
+"L22.8": [
+[
+"gourd",
+"*alābu*: The gourd carries the mercury and pulls the string as the water level falls."
+]
+],
+"L23.8": [
+[
+"",
+"*śīghrasphuṭanyāyena*: The geometry used for the fast correction is carried over to the conversion between the two spheres."
+]
+],
+"L23.10": [
+[
+"great gnomon",
+"*mahāśaṅku*: The Sine of the altitude on the scale of the celestial sphere, not the physical shadow stick."
+]
+],
+"L23.36": [
+[
+"each locality has a different circle of its own",
+"*svasvadeśabhūvṛttaṃ*: The locality’s parallel of latitude."
+]
+],
+"L23.38": [
+[
+"reaching Meru and the Mare’s Mouth",
+"*merubaḍavāmukhaprāpi*: Meru and the Mare’s Mouth mark the northern and southern poles of the Earth."
+]
+],
+"L23.50": [
+[
+"",
+"In today’s notation: \\(\\Delta p=ms/C_\\varphi,\\qquad \\Delta t=60s/C_\\varphi,\\qquad C_\\varphi=2\\pi r_{\\oplus}\\cos\\varphi\\). Longitude corrections in position and in nāḍikās for a distance \\(s\\) along the local parallel, with daily motion \\(m\\)."
+]
+],
+"L24.9": [
+[
+"",
+"In today’s notation: \\(S_\\delta=S_\\varepsilon S_\\lambda/R\\). Sine of declination from the Sines of the obliquity and ecliptic longitude."
+]
+],
+"L24.15": [
+[
+"on the colure that passes through the solstices",
+"*ayanaspṛgviṣuvanmaṇḍale*: Here viṣuvanmaṇḍala denotes a colure rather than the equator."
+]
+],
+"L24.27": [
+[
+"",
+"In today’s notation: \\(d=S\\sin\\theta=S\\,d_{\\max}/R,\\qquad d_{\\max}=R\\sin\\theta\\). Distance to the other disk for equal concentric disks inclined by \\(\\theta\\), with \\(S\\) measured from their common diameter."
+]
+],
+"L25.1": [
+[
+"three equinoctial circles",
+"*trīṇi viṣuvanmaṇḍalāni*: Here the name covers the equator and both colures. The colures pass through the celestial poles and either the two solstices or the two equinoxes."
+]
+],
+"L25.23": [
+[
+"21,600",
+"Said in words: Each *kha* is 0; *ṣaḍghana* is the cube of 6, or 216."
+]
+],
+"L26.13": [
+[
+"cross",
+"*svastika*: A crossing of great circles; here, of the horizon and the meridian."
+]
+],
+"L26.56": [
+[
+"",
+"In today’s notation: \\(E_{\\mathrm{day}}=RE/\\rho,\\quad t=\\dfrac{21{,}600}{2\\pi}\\arcsin(E/\\rho)\\). Rescaling the Earth Sine \\(E\\) to the day circle of radius \\(\\rho\\), then finding the interval \\(t\\) in breaths."
+]
+],
+"L26.59": [
+[
+"21,600",
+"Said in words, the last digits first: *kha* is 0, *kha* is 0, and *ṣaḍghana* is the cube of 6, or 216."
+]
+],
+"L26.62": [
+[
+"cara",
+"*cara*: From *car*, “move.” In the calculations *cara* can stand for *caradala*, the interval between rises at the horizon and the six o’clock circle."
+]
+],
+"L26.64": [
+[
+"muhūrta",
+"*muhūrta*: One thirtieth of a full day, or two nāḍikās."
+]
+],
+"L27.2": [
+[
+"",
+"*hi*: The particle is made explicit because {{L27.73}} takes it as a hint at the proof."
+]
+],
+"L27.22": [
+[
+"Earth day",
+"*bhūdina*: The Sun’s civil day, as distinct from a civil day counted by the risings of another body."
+]
+],
+"L27.35": [
+[
+"",
+"In today’s notation: \\(t_{\\mathrm{rise}}\\equiv\\alpha-\\dfrac{21{,}600}{2\\pi}\\arcsin(\\tan\\phi\\,\\tan\\delta)\\pmod{21{,}600}\\). The four quadrant rules in one expression: \\(\\alpha\\) is right ascension in breaths, \\(\\phi\\) geographical latitude, and \\(\\delta\\) signed declination."
+]
+],
+"L27.45": [
+[
+"",
+"In today’s notation: \\(m_{n+1}=m_0+\\dfrac{v}{21{,}600}\\bigl(t_{\\mathrm{rise}}(\\lambda(m_n))-t_0\\bigr)\\). Iteration for the mean Sun at sunrise: \\(m_0,t_0\\) are the mean position and sidereal time at the mean epoch, \\(v\\) is daily motion, and \\(\\lambda(m_n)\\) is the true position from the current estimate."
+]
+],
+"L27.51": [
+[
+"",
+"In today’s notation: \\(\\dfrac{B}{C}=1+\\dfrac{S}{C},\\quad \\operatorname{frac}(nB/C)=\\operatorname{frac}(nS/C)\\). Sidereal days per mean civil day, and the elapsed fraction after \\(n\\) days; \\(B,C,S\\) count Earth revolutions, civil days, and Sun revolutions in the yuga."
+]
+],
+"L27.61": [
+[
+"longitude-corrected",
+"*deśāntarasaṃskṛta*: Adjusted for the observer’s terrestrial longitude relative to the reference meridian."
+]
+],
+"L27.97": [
+[
+"225",
+"Said in words, the last digits first: *ma* is 25 and *khi* is 200, since *kha* is 2 in the hundreds place. The number also gives the tabular interval in minutes of arc."
+]
+],
+"L27.98": [
+[
+"",
+"In today’s notation: \\(\\Delta\\lambda=225\\,b/B\\). Linear interpolation within a tabular arc: \\(B\\) is its rising time in breaths and \\(b\\) the breaths spent traversing the fraction."
+]
+],
+"L27.106": [
+[
+"breaths from meridian passage",
+"*natāsu*: An interval counted from the crossing of the meridian, whether before or after it."
+]
+],
+"L27.107": [
+[
+"point of the ecliptic on the lower meridian",
+"*pātālalagna*: Literally the ascendant of the world below, opposite the ecliptic point on the upper meridian."
+]
+],
+"L28.5": [
+[
+"initiation",
+"*upanayana*: The rite that marks entry into Vedic study."
+]
+],
+"L28.29": [
+[
+"",
+"The exact force of *pratimaṇḍala* here is uncertain; the rest of the sentence identifies the length as the altitude Sine."
+]
+],
+"L28.36": [
+[
+"",
+"In today’s notation: \\(g=R(\\cos\\phi\\cos\\delta\\cos H+\\sin\\phi\\sin\\delta)\\). The altitude Sine \\(g\\) after adding or subtracting the horizon correction; \\(H\\) is hour angle from the meridian."
+]
+],
+"L30.25": [
+[
+"",
+"In today’s notation: \\(A=R\\sin\\delta/\\cos\\phi\\). The signed amplitude Sine for any body, using its true declination, including the effect of latitude."
+]
+],
+"L30.49": [
+[
+"pointing in the opposite direction",
+"*vyastadikkam*: Each shadow component reverses the corresponding component of the Sun’s projection."
+]
+],
+"L30.57": [
+[
+"",
+"In today’s notation: \\(U=\\rho\\sin H\\). The east–west component on the sphere, with day radius \\(\\rho\\) and hour angle \\(H\\) taken positive toward the east."
+]
+],
+"L30.60": [
+[
+"equinoctial shadow",
+"*viṣuvacchāyā*: The noon shadow of a 12-fingerbreadth gnomon at the equinox."
+]
+],
+"L30.85": [
+[
+"",
+"In today’s notation: \\(y=12\\tan\\phi-kA/R\\). The shadow tip’s northward coordinate in fingerbreadths; \\(k\\) is the shadow hypotenuse, and \\(A\\) the signed amplitude Sine. At the equinox \\(A=0\\)."
+]
+],
+"L30.111": [
+[
+"depends on another condition",
+"*aupādhikatvāt*: An *upādhi* is a condition on an apparent general relation. Here the shadow can stand in for its hypotenuse only at a fixed instant."
+]
+],
+"L30.114": [
+[
+"",
+"In today’s notation: \\(d=\\dfrac{k}{R\\cos\\phi}\\lvert D_2-D_1\\rvert\\). The shift of the eastern point in fingerbreadths; \\(k\\) is the shadow hypotenuse and \\(D_1,D_2\\) are the earlier and later declination Sines."
+]
+],
+"L30.120": [
+[
+"principle of equal gnomons",
+"*samaśaṅkunyāya*: The construction compares two equal solar altitudes, at which the physical gnomon casts shadows of equal length."
+]
+],
+"L31.29": [
+[
+"",
+"In today’s notation: \\(G_{\\mathrm{pv}}=R\\,d/a,\\quad d=R\\sin\\delta,\\quad a=R\\sin\\phi,\\quad 0<\\delta<\\phi\\). The prime-vertical gnomon directly from the declination Sine."
+]
+],
+"L31.35": [
+[
+"shadow hypotenuse",
+"*chāyākarṇa*: The length from the top of a physical gnomon to the tip of its shadow."
+]
+],
+"L31.37": [
+[
+"",
+"In today’s notation: \\(C_{\\mathrm{pv}}=12R/G_{\\mathrm{pv}}=12a/d=p\\ell/d,\\quad p=12\\tan\\phi,\\quad \\ell=R\\cos\\phi\\). Equivalent rules for the shadow hypotenuse, including the form in {{L31.48}}."
+]
+],
+"L31.58": [
+[
+"amplitude in fingerbreadths",
+"*agrāṅgulam*: Here the difference between the equinoctial noon shadow and the noon shadow of the day, measured with a physical gnomon."
+]
+],
+"L31.59": [
+[
+"",
+"In today’s notation: \\(C_{\\mathrm{pv}}=C_{\\mathrm{noon}}\\,p/(p-s_{\\mathrm{noon}})\\). The prime-vertical hypotenuse from the measured noon shadow and its hypotenuse."
+]
+],
+"L31.67": [
+[
+"",
+"In today’s notation: \\(B=G_{\\mathrm{pv}}a/d_{\\max},\\quad \\lambda=\\arcsin(B/R)\\ \\text{or}\\ \\pi-\\arcsin(B/R)\\). The Sun’s longitude from the observed gnomon, in the two possible quadrants."
+]
+],
+"L31.73": [
+[
+"desired base Sine",
+"*iṣṭabhujajyā*: For the Sun here, the Radius-scaled Sine of its longitude taken as an angle in the appropriate quadrant."
+]
+],
+"L31.76": [
+[
+"divided by the radius, can also give the Sun’s base Sine",
+"The divisor for the base Sine is the Sine of the greatest declination, as at {{L31.66}}. Division by the radius gives the Sine of the declination."
+]
+],
+"L31.80": [
+[
+"Earth Sine",
+"The divisor has to be the Sine of the latitude, as at {{L31.87}}."
+]
+],
+"L31.82": [
+[
+"great shadow",
+"*mahāchāyā*: The shadow on the scale of the celestial sphere rather than in fingerbreadths; at the prime vertical it is entirely east–west."
+]
+],
+"L31.93": [
+[
+"time Sine",
+"*kālajyā*: A Sine on the scale of the Radius used to reckon the time of the sphere’s turning."
+]
+],
+"L31.95": [
+[
+"breaths from noon",
+"*natāsavaḥ*: The hour angle expressed in breaths, one breath to a minute of diurnal rotation."
+]
+],
+"L31.97": [
+[
+"",
+"In today’s notation: \\(H=\\arccos\\!\\left(Bd_{\\max}\\ell/(RDa)\\right),\\quad D=R\\cos\\delta\\). The hour angle at the crossing; its minutes of arc give the breaths from noon."
+]
+],
+"L32.9": [
+[
+"",
+"In today’s notation: \\(G_{\\mathrm{noon}}=(D\\ell+ad)/R,\\quad d=R\\sin\\delta\\). The noon gnomon, with north declination positive and south declination negative."
+]
+],
+"L32.14": [
+[
+"final Sine",
+"*antyā*: The time Sine at noon, the Radius adjusted by the Sine of the ascensional difference."
+]
+],
+"L32.17": [
+[
+"",
+"In today’s notation: \\(T_0=R+A_c,\\quad T=T_0-R(1-\\cos H),\\quad G=G_{\\mathrm{noon}}T/T_0\\). The time Sine and the gnomon at hour angle \\(H\\), with \\(A_c\\) the signed Sine of the ascensional difference."
+]
+],
+"L32.22": [
+[
+"",
+"In today’s notation: \\(C=C_{\\mathrm{noon}}\\,T_0/T\\). The shadow hypotenuse varies inversely with the time Sine."
+]
+],
+"L32.26": [
+[
+"",
+"In today’s notation: \\(f_w=m f_m/w\\). The inverse rule of three, with measure \\(m\\) and wish \\(w\\)."
+]
+],
+"L32.31": [
+[
+"",
+"In today’s notation: \\(C_1J_1=C_2J_2=R C_{\\mathrm{eq}},\\quad C_{\\mathrm{eq}}=12R/\\ell\\). The product of the shadow hypotenuse and the Sine above the horizon on the day circle is constant at a given latitude."
+]
+],
+"L32.38": [
+[
+"",
+"In today’s notation: \\(S_{\\mathrm{noon}}=(aD-\\ell d)/R\\). The signed noon shadow on the scale of the Radius."
+]
+],
+"L32.39": [
+[
+"shadow at an intermediate compass point",
+"*vidikchāyā*: A shadow in one of the four diagonal compass directions."
+]
+],
+"L32.53": [
+[
+"",
+"In today’s notation: \\((S_0,G_0)=\\dfrac{R}{\\sqrt{2p^2+g^2}}(\\sqrt{2}\\,p,g),\\quad g=12\\). The equinoctial diagonal shadow and gnomon scaled to the Radius."
+]
+],
+"L32.54": [
+[
+"",
+"The verse does not specify arcs in this half. {{L32.50}} and {{L32.66}} indicates that the addition or subtraction is to be done on the corresponding arcs, not directly on the Sines."
+]
+],
+"L32.68": [
+[
+"",
+"In today’s notation: \\(\\eta=\\arcsin(d S_0/(aR)),\\quad z=\\arcsin(S_0/R)-\\eta,\\quad (S,G)=R(\\sin z,\\cos z)\\). Adjusting the diagonal zenith distance for signed declination."
+]
+],
+"L32.80": [
+[
+"",
+"In today’s notation: \\(u_0=p\\tan\\theta,\\quad s_0=\\sqrt{p^2+u_0^2},\\quad C_0=\\sqrt{g^2+s_0^2}\\). The equinoctial shadow triangle for an arbitrary direction, with \\(\\theta\\) measured from the meridian."
+]
+],
+"L32.92": [
+[
+"middle colatitude established for that moment",
+"*tatkālamadhyapariniṣṭhitalambaka*: Bhāskara’s name here for the altitude Sine of the highest point of the ecliptic."
+]
+],
+"L32.95": [
+[
+"",
+"In today’s notation: \\(G=G_{\\max}\\sin\\Delta\\lambda,\\quad G_{\\max}=\\sqrt{R^2-d_*^2},\\quad S=\\sqrt{R^2-G^2}\\). Altitude Sine from the distance \\(\\Delta\\lambda\\) along the ecliptic from the ascendant, with \\(d_*\\) the greatest dṛkkṣepa."
+]
+],
+"L32.98": [
+[
+"middle ascendant",
+"*madhyalagna*: Here, exceptionally, the highest point of the ecliptic, not its crossing with the meridian."
+]
+],
+"L32.99": [
+[
+"parallax in longitude",
+"*harija*: Literally “produced by the horizon.” Nīlakaṇṭha identifies it as लम्बन."
+]
+],
+"L32.108": [
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{asc}}=\\lambda_\\odot\\pm\\arcsin(G/G_{\\max})\\). Finding the eastern ascendant from the gnomon, with addition by day and subtraction by night; the western case reverses the signs."
+]
+],
+"L33.6": [
+[
+"prime vertical of the dṛkkṣepa",
+"*dṛkkṣepasamamaṇḍala*: The vertical circle through the rising and setting ascendants, called लग्नसममण्डल below. It is not necessarily the due east–west circle."
+]
+],
+"L33.7": [
+[
+"Sine of the distance from the horizon to the meridian point",
+"*kṣitijamadhyalagnāntaraguṇa*: The distance here is taken along the ecliptic, not along the meridian."
+]
+],
+"L33.21": [
+[
+"",
+"The comparison makes sense of the geometry, though the ending of उन्नता does not agree with the ablative."
+]
+],
+"L33.25": [
+[
+"upright circle",
+"*koṭimaṇḍala*: An auxiliary circle set up to exhibit the upright; the construction determines which plane it parallels."
+]
+],
+"L33.37": [
+[
+"middle-Sine circle",
+"*madhyajyāmaṇḍala*: The horizontal section through the meridian point of the ecliptic, with the middle Sine as radius."
+]
+],
+"L33.54": [
+[
+"dṛggati circle",
+"*dṛggatimaṇḍala*: The circle through the highest point of the ecliptic parallel to the vertical circle through the ascendants; its radius is the true dṛggati."
+]
+],
+"L33.64": [
+[
+"the two dṛkkṣepa points",
+"*dṛkkṣepalagnadvaya*: The highest point of the ecliptic and its diametrically opposite point."
+]
+],
+"L33.70": [
+[
+"",
+"In today’s notation: \\(d_*=R\\,\\dfrac{\\sqrt{J^2-b^2}}{\\sqrt{R^2-b^2}},\\quad b=JU/R\\). Mādhava’s scaling from the own dṛkkṣepa to the greatest one, with middle Sine \\(J\\) and rising Sine \\(U\\)."
+]
+],
+"L33.112": [
+[
+"always greater",
+"They are equal when the highest point of the ecliptic is on the meridian, and when the greatest dṛkkṣepa is zero."
+]
+],
+"L33.153": [
+[
+"adaptation",
+"*prakṛtiḥ … vikṛtiḥ*: The fixed ecliptic–equator figure supplies the model; the changing dṛkkṣepa figure takes over its reasoning."
+]
+],
+"L33.182": [
+[
+"225 and the tabular Sines that follow it",
+"In Āryabhaṭa’s syllables: मख्यादि begins with मखि: म gives 25 units, and खि gives 2 hundreds."
+],
+[
+"",
+"In today’s notation: \\(S_{\\alpha}=\\dfrac{R\\sqrt{(R\\sin\\lambda)^2-(R\\sin\\delta)^2}}{R\\cos\\delta}\\). The quadrant Sine for the rising at Laṅkā, found by taking the root first and then rescaling."
+]
+],
+"L33.183": [
+[
+"details taught in different places are brought together",
+"*guṇopasaṃhāra-nyāya*: A principle from the interpretation of the Veda: details taught in one place are to be supplied in the other places that treat the same thing. Here *guṇa* is a detail, not a multiplier."
+]
+],
+"L34.2": [
+[
+"shift of sight",
+"*dṛkchāyā*: The change in the line of sight between an observer at the center and one on the Earth’s surface."
+]
+],
+"L34.6": [
+[
+"of the radius",
+"*vyāsasya*: Literally “of the diameter”; the construction takes the complement of the dṛkkṣepa in a circle of radius equal to half the diameter."
+],
+[
+"863",
+"Said in words, the last digits first: *tri* = 3, *ṣaḍ* = 6, *dantin* = 8 elephants."
+],
+[
+"",
+"In today’s notation, in nāḍikās: \\(\\ell=S_\\Delta\\sqrt{R^2-S_d^2}/(863R)\\). Parameśvara’s rule, with \\(S_d\\) the dṛkkṣepa Sine and \\(S_\\Delta\\) the Sine of the Sun’s distance in longitude from the highest point of the ecliptic."
+]
+],
+"L34.74": [
+[
+"",
+"In today’s notation: \\(p_{\\rm arcmin}\\simeq (r_\\oplus/D)R\\sin z\\). Parallax from geocentric zenith distance \\(z\\) and true distance \\(D\\)."
+]
+],
+"L34.76": [
+[
+"the observer’s hypotenuse",
+"*dṛkkarṇaḥ*: The distance from the observer on the Earth’s surface to the planet, on the scale used for the construction."
+]
+],
+"L34.78": [
+[
+"",
+"In today’s notation: \\(D_o=\\sqrt{(D-r_\\oplus\\cos z)^2+(r_\\oplus\\sin z)^2},\\qquad S_{\\rm obs}=R D\\sin z/D_o\\). Parallax by computing the topocentric distance \\(D_o\\)."
+]
+],
+"L34.85": [
+[
+"",
+"In today’s notation: \\(z_{\\rm center,geo}\\simeq z_{\\rm upper\\,limb,obs}-p+s_\\odot\\). Correction for parallax and the Sun’s apparent semidiameter when deriving time from a shadow."
+]
+],
+"L34.96": [
+[
+"",
+"*lagnasamamaṇḍalāt*: The reference circle associated here with the ascendant, used to decide whether to add or subtract the parallaxes."
+]
+],
+"L34.98": [
+[
+"the true separation in latitude",
+"*sphuṭanatiḥ*: The net apparent separation across the ecliptic, after latitude and parallax have both been taken into account."
+]
+],
+"L35.8": [
+[
+"",
+"In today’s notation: \\(S(b)-S(a)=\\operatorname{chord}(b-a)\\,C((a+b)/2)/R\\). Exact Sine difference from the chord and the midpoint Cosine."
+]
+],
+"L35.27": [
+[
+"multiply the uncorrected Earth Sine by the difference between the day radii and divide by the true day radius",
+"What has to be multiplied is the Sine of the uncorrected ascensional difference, not the uncorrected Earth Sine. Then the two parts add up exactly."
+],
+[
+"",
+"In today’s notation: \\(\\frac{R E_1}{D_1}-\\frac{R E_0}{D_0}=\\frac{R(E_1-E_0)}{D_1}+\\frac{R E_0}{D_0}\\frac{D_0-D_1}{D_1}\\). Separate effects of changing the Earth Sine \\(E\\) and the day radius \\(D\\); subscripts 0 and 1 mark the uncorrected and true quantities."
+]
+],
+"L35.37": [
+[
+"",
+"In today’s notation: \\(\\Delta\\theta_{\\rm arcmin}\\simeq 2R(S_2-S_1)/(C_1+C_2)\\). Mādhava’s inverse rule for the arc interval between two close Sines."
+]
+],
+"L35.45": [
+[
+"",
+"*pathyāvakrāhvayārdham*: Pathyāvaktra is the regular form of the śloka meter."
+]
+],
+"L35.57": [
+[
+"",
+"17 is the rounded first-order estimate, not the exact change in the square root."
+]
+],
+"L35.59": [
+[
+"",
+"This estimate is far too large. If the larger Sine \\(S\\) is rounded down by 1/2, the error in the smaller Sine \\(s\\) is \\(\\sqrt{s^2+S-1/4}-s\\), about 54 for \\(s=5\\)."
+]
+],
+"L35.65": [
+[
+"15",
+"Said in words: *tithi* = 15 lunar days in a half month."
+]
+],
+"L35.67": [
+[
+"20",
+"Said in words: *nakha* = 20 finger- and toenails."
+]
+],
+"L35.69": [
+[
+"",
+"In today’s notation: \\(\\Delta\\lambda[^\\circ]\\simeq 30\\,\\Delta t/T_{\\rm sign}\\). Converting a time correction to longitude using the local rising time of the sign."
+]
+],
+"L36.2": [
+[
+"",
+"*utkramaṇaṃ; apakrama*: The explanation in {{L36.42}} specifies a complementary-arc Sine, not a Versed Sine, and the greatest declination as the multiplier."
+]
+],
+"L36.10": [
+[
+"",
+"The preceding sentence and {{L36.22}} gives no correction at the solstice itself. The example of Agastya concerns the region of a solstice, not its exact point."
+]
+],
+"L36.36": [
+[
+"the wind Pravaha",
+"*pravahavāyu*: The wind that carries the stars round without stopping."
+]
+],
+"L36.72": [
+[
+"the latitude-Cosine circle",
+"*vikṣepakoṭimaṇḍala*: A circle parallel to the ecliptic, with radius equal to the Cosine of the planet’s latitude."
+]
+],
+"L36.87": [
+[
+"",
+"In today’s notation: \\(S_{\\lvert\\Delta\\lambda\\rvert}=\\frac{R\\,|S_\\beta S_d|}{C_\\beta C_d}=R|\\tan\\beta\\tan d|\\). Mādhava’s combined rising or setting correction, before turning the Sine into an arc."
+]
+],
+"L36.92": [
+[
+"21,600",
+"Said in words, the last digits first: *kha* = 0, *kha* = 0, *ṣaḍghana* = the cube of 6, or 216; the two zeros go in the units and tens places."
+]
+],
+"L36.109": [
+[
+"900",
+"Said in words, the last digits first: *kha* = 0, *kha* = 0, *aṅka* = 9."
+],
+[
+"setting Sun",
+"*astārkaḥ*: One of two solar longitudes displaced from the actual Sun to mark the limits of invisibility for a particular planet."
+]
+],
+"L36.114": [
+[
+"12, 16, 13, 11, 8, and 15",
+"Said in words: *sūrya* = 12, *aṣṭi* = 16, *viśva* = 13, *rudra* = 11, *aṣṭa* = 8, *tithi* = 15; here these are six separate numbers."
+],
+[
+"300",
+"Said in words, the last digits first: *kha* = 0, *kha* = 0, *agni* = 3 fires."
+]
+],
+"L36.119": [
+[
+"",
+"In today’s notation: \\(\\lambda_-=\\lambda_\\odot-300a/V_\\odot,\\qquad \\lambda_+=\\lambda_\\odot+300a/V_{\\rm opp}\\). The two limits, with \\(a\\) the planet’s assigned number of degrees and \\(V\\) the rising times in vināḍikās."
+]
+],
+"L36.128": [
+[
+"tooth circle",
+"*radamaṇḍalam*: The drawing circle of diameter 32, the number of teeth, and radius 16 fingerbreadths."
+]
+],
+"L36.132": [
+[
+"",
+"In today’s notation: \\(\\lvert\\Delta\\lambda\\rvert[^\\circ]\\simeq\\frac{|\\beta[']\\,v|}{60\\sqrt{16^2-v^2}}\\simeq\\frac{|\\beta[']\\,v|}{900}\\). The Mānasa approximation with deflection \\(v\\) in fingerbreadths."
+]
+],
+"L36.140": [
+[
+"12",
+"Said in words: *bhānu*, the Sun, = 12, the number of the Ādityas."
+]
+],
+"L37.12": [
+[
+"Venus",
+"*sitasya*: Here Sita, “the bright one,” is a name for Venus."
+]
+],
+"L37.14": [
+[
+"",
+"*pañcīkaraṇa*: The mixture of elemental constituents in the formation of a material body."
+]
+],
+"L38.7": [
+[
+"watch",
+"*yāmayoḥ*: Here one of the four divisions of daylight."
+]
+],
+"L39.8": [
+[
+"4,410",
+"In Āryabhaṭa’s syllables: *ghri* = \\((4+40)\\times100\\), *ña* = 10, in *āryabhaṭa*’s notation."
+],
+[
+"1,050",
+"In Āryabhaṭa’s syllables: *ñi* = \\(10\\times100\\), *la* = 50, in *āryabhaṭa*’s notation."
+],
+[
+"the remaining 3,300",
+"4,410 less 1,050 is 3,360. The word for sixty is missing."
+]
+],
+"L39.23": [
+[
+"",
+"In today’s notation: \\(a_\\oplus=\\frac{r_\\oplus(r_\\odot-r_\\oplus)}{\\sqrt{D^2+(r_\\odot-r_\\oplus)^2}}\\). The stated axial offset of the point of contact, with \\(D\\) the distance between the centers."
+],
+[
+"by the square root of the sum of the squares of the Sun’s true hypotenuse in yojanas and half that difference of diameters",
+"For a line that touches both globes the divisor is exactly the distance between the centers. His divisor is the slanting line through the ends of the two diameters."
+]
+],
+"L40.7": [
+[
+"",
+"In today’s notation: \\(t=60s/\\Delta v\\). Time in nāḍikās from the distance \\(s\\) and the difference in daily motions \\(\\Delta v\\)."
+]
+],
+"L41.1": [
+[
+"closing and opening",
+"*nimīlanonmīlana*: The two inner contacts, marking the beginning and end of totality."
+]
+],
+"L41.15": [
+[
+"that is precisely when the bite is greatest",
+"The comparison shows that the bite is greater then than at the end of the half month. It does not give the exact moment of the greatest bite."
+]
+],
+"L43.5": [
+[
+"by implication",
+"*lakṣaṇayā*: The wording conveys the square indirectly, without naming it."
+]
+],
+"L43.14": [
+[
+"circle of the latitude upright",
+"*vikṣepakoṭimaṇḍala*: Here “upright” is relative to the direction of the latitude, not to the observer’s vertical."
+]
+],
+"L43.16": [
+[
+"the base Sine of the Sun less the node",
+"*pātonārkabhujāguṇaḥ*: The base arc is the arc reduced to a quadrant, reckoned here from the nearer node."
+]
+],
+"L43.18": [
+[
+"",
+"In today’s notation: \\(\\Delta t=\\pm\\frac{60}{\\Delta v}\\,|w-u|,\\quad \\sin^2w=(\\sin u\\cos i/\\cos\\beta)^2+\\sin^2\\beta\\). Here \\(u\\) is the base arc of the Sun less the node, \\(i\\) the greatest latitude, \\(\\beta\\) the latitude, \\(\\Delta v\\) the difference of the daily motions; the time is in nāḍikās."
+]
+],
+"L44.25": [
+[
+"time from noon",
+"*natakāla*: The time measured before or after transit across the meridian."
+]
+],
+"L44.34": [
+[
+"utkrama",
+"*utkrama*: The commentary explains the word as a reckoning upward, not as the Versed Sine. The verse as printed has क्रम."
+]
+],
+"L44.40": [
+[
+"225",
+"In Āryabhaṭa’s syllables: म is 25; खि is 2 in the hundreds place."
+]
+],
+"L44.41": [
+[
+"",
+"In today’s notation: \\(v=\\arcsin\\bigl(\\operatorname{Sin}H\\,\\operatorname{Sin}\\phi/R^2\\bigr)\\). The arc of deflection from geographical latitude \\(\\phi\\), for hour angle \\(H\\) measured from noon."
+]
+],
+"L44.63": [
+[
+"on your left",
+"*iḍābhāga; piṅgalābhāga*: Iḍā and Piṅgalā name the left and right channels of the body. Here the sides are those of the person facing the rim."
+]
+],
+"L44.64": [
+[
+"",
+"The text says “from geographical latitude,” although the contrast between the two halves of the year concerns the deflection from the solstices."
+]
+],
+"L44.67": [
+[
+"circle with 1/70 of that radius",
+"*saptatyaṃśavṛtta*: A seventieth of the standard radius gives the Sūryasiddhānta’s projection radius of about 49 fingerbreadths."
+]
+],
+"L44.69": [
+[
+"",
+"Said in words: रद means teeth; the full set numbers 32."
+]
+],
+"L44.79": [
+[
+"passing on the wrong side",
+"*ullekha; apasavya; aṃśuvimarda*: Types of planetary meeting. Passing on the wrong side means passing to the south of the other planet."
+]
+],
+"L44.80": [
+[
+"half the time of darkness in the middle",
+"*madhyatamaskārdha*: Half the duration of the annular phase, between the two inner contacts."
+]
+],
+"L44.81": [
+[
+"a breach at the jaw, a breach at the flank, a breach at the anus",
+"*hanubhedapārśvabhedapāyubheda*: Names for eclipses according to where the disk is first breached, in the bodily imagery of eclipse prognostication."
+]
+],
+"L44.82": [
+[
+"the Saṃhitā",
+"*saṃhitā*: The tradition of celestial omens and their predictions represented by Varāhamihira’s Bṛhatsaṃhitā."
+]
+],
+"L45.17": [
+[
+"",
+"In today’s notation: \\(s=\\sqrt{c^2-\\beta_t^2+(\\beta_0-\\beta_t)^2}\\). The objector’s rule, with \\(c\\) the half sum of the diameters and the middle and chosen latitudes given signs."
+]
+],
+"L45.43": [
+[
+"difference between breaths and minutes",
+"*prāṇakalāntara*: Breaths of rising time measure rotation at the equator; the corresponding minutes along the ecliptic need not be equal in number."
+]
+],
+"L45.55": [
+[
+"",
+"In today’s notation: \\(\\operatorname{Sin}\\delta'=(\\operatorname{Sin}\\delta\\,\\operatorname{Cos}\\beta+\\operatorname{Sin}\\beta\\,\\operatorname{Cos}\\epsilon)/R,\\quad r_{\\mathrm{day}}=\\operatorname{Cos}\\delta'\\). Mādhava’s correction for signed ecliptic latitude \\(\\beta\\), with obliquity \\(\\epsilon\\), and the resulting day radius."
+]
+],
+"L45.57": [
+[
+"3,141",
+"Said in words, the last digits first: the Moon is 1, Kṛta is 4, the Moon is 1, and the Rāmas are 3."
+]
+],
+"L45.72": [
+[
+"the line of its own minute",
+"*svasvakalāmārga*: The line of latitude through the minute marking the planet’s longitude."
+]
+],
+"L45.127": [
+[
+"declination for the point a quarter circle from the planet",
+"*koṭyapakrama*: The declination at the planet’s longitude with three signs added."
+]
+],
+"L45.160": [
+[
+"",
+"In today’s notation: \\(K\\operatorname{Cos}d/R=\\operatorname{Cos}\\epsilon\\). The two projection factors reduce to the Cosine of the obliquity, with \\(K\\) the complementary day radius and \\(d\\) the dṛkkṣepa."
+]
+],
+"L45.167": [
+[
+"complementary day radius",
+"*koṭisvāhorātrārdha*: The radius of the day circle that belongs to the point of the ecliptic a quarter circle away, not the complement of the day radius."
+]
+],
+"L45.174": [
+[
+"base declination",
+"*bhujāpakrama*: The declination obtained from the Sine, rather than the Cosine, of the ecliptic longitude."
+]
+],
+"L45.189": [
+[
+"",
+"In today’s notation: \\(s_{\\pm}=(a\\sqrt{r^2-b^2}\\pm b\\sqrt{r^2-a^2})/r\\). Addition and subtraction of Sines \\(a,b\\) on the circle of radius \\(r\\) used here, with the uprights taken positive."
+]
+],
+"L45.205": [
+[
+"the Moon’s second true position",
+"*dvitīyasphuṭacandraḥ*: The second of the two computed true positions; their separate uses are given at {{L45.445}}."
+]
+],
+"L45.209": [
+[
+"vyatīpāta",
+"*vyatīpāta*: The configuration defined here by a match in the Sun’s and Moon’s declinations, one increasing and the other decreasing."
+]
+],
+"L45.216": [
+[
+"from the node reckoned from the equinox",
+"*sāyanapātāt*: The node’s longitude with the shift of the solstices taken into account."
+]
+],
+"L45.229": [
+[
+"the two poles of the inclined circle",
+"*vikṣepamaṇḍalapārśvadvayam*: Literally its two sides; each pole is a quarter turn from the circle, as {{L45.277}} specifies."
+]
+],
+"L45.239": [
+[
+"24 degrees",
+"Said in words: Jina stands for the 24 Jain Tīrthaṅkaras."
+]
+],
+"L45.242": [
+[
+"",
+"In today’s notation: \\(H=R(\\sin\\varepsilon\\cos i+\\cos\\varepsilon\\sin i\\cos\\Omega),\\quad B=R\\sin i\\sin\\Omega,\\quad D=\\sqrt{H^2+B^2},\\quad R\\sin\\eta=RB/D\\). Instantaneous greatest declination Sine \\(D\\) and signed solstitial shift \\(\\eta\\) for inclination \\(i\\), obliquity \\(\\varepsilon\\), and node \\(\\Omega\\). The lunar longitude correction is \\(-\\eta\\)."
+]
+],
+"L45.289": [
+[
+"",
+"The sentence then calls for applying that shift. अयनचलनलाभे, “once the shift of the solstices has been found,” would agree with {{L45.243}}."
+]
+],
+"L45.293": [
+[
+"time ascendant",
+"*kālalagna*: An angle reckoned by time on the equator; {{L45.317}} gives the time interval that supplies its complementary arc."
+],
+[
+"8,452",
+"Said in words, the last digits first: Hands 2, objects of sense 5, oceans 4, great serpents 8."
+]
+],
+"L45.303": [
+[
+"",
+"In today’s notation: \\(d=R\\,|\\sin\\phi\\cos\\varepsilon+\\cos\\phi\\sin\\varepsilon\\cos\\tau|\\). The dṛkkṣepa \\(d\\) from the geographical latitude \\(\\phi\\), the obliquity \\(\\varepsilon\\), and the time ascendant \\(\\tau\\). Before the bars are set, the sum is positive toward the south."
+]
+],
+"L45.328": [
+[
+"1/180",
+"Said in words, the last digits first: *vyoma*, “sky,” is 0; *dhṛti*, the meter, is 18."
+]
+],
+"L45.342": [
+[
+"",
+"In today’s notation: \\((C/R)^2=(\\cos\\beta_M\\sin\\Delta)^2\\) \\(+\\,(\\cos\\beta_S-\\cos\\beta_M\\cos\\Delta)^2\\) \\(+\\,(\\sin\\beta_M-\\sin\\beta_S)^2\\). \\(C\\) is the chord between the two centers, \\(\\Delta\\) the corrected difference in longitude, \\(\\beta_M\\) and \\(\\beta_S\\) are the latitudes with their signs; the chord is taken apart in the direction of the Sun’s longitude."
+]
+],
+"L45.346": [
+[
+"",
+"In today’s notation: \\((C/R)^2=((\\cos\\beta_S+\\cos\\beta_M)\\sin(\\Delta/2))^2\\) \\(+\\,((\\cos\\beta_S-\\cos\\beta_M)\\cos(\\Delta/2))^2\\) \\(+\\,(\\sin\\beta_M-\\sin\\beta_S)^2\\). The same chord, taken apart in the direction halfway between the two longitudes."
+]
+],
+"L45.347": [
+[
+"observer’s hypotenuse",
+"*dṛkkarṇa*: The distance from the observer to the center of the body, in contrast to its distance from the center of the Earth."
+]
+],
+"L45.349": [
+[
+"",
+"In today’s notation: \\(\\theta'=\\theta+\\operatorname{atan2}(d_M\\sin\\theta,d_S-d_M\\cos\\theta)\\). The apparent separation \\(\\theta\\) adjusted for the illumination geometry, using the Moon’s and Sun’s distances \\(d_M,d_S\\) from the observer."
+]
+],
+"L45.351": [
+[
+"",
+"In today’s notation: \\(w=d_{\\mathrm{disk}}(1-\\cos\\theta')/2\\). Width of the bright part along the diameter used in the drawing."
+]
+],
+"L45.358": [
+[
+"",
+"In today’s notation: \\(h=r_M\\cos a_S\\sin(A_S-A_M)/\\sin\\theta\\). Signed height of the horn in the drawing, from the disk radius \\(r_M\\), solar altitude \\(a_S\\), azimuths \\(A_S,A_M\\), and apparent separation \\(\\theta\\)."
+]
+],
+"L45.378": [
+[
+"Sine of the separation between the disks",
+"*bimbāntarālārdhajyā*: Here *ardhajyā* means the Sine of the arc itself; {{L45.401}} distinguishs this from the full chord."
+]
+],
+"L45.439": [
+[
+"",
+"The text says “two intervals,” but the rule that follows works with a single sum or difference at a time."
+]
+],
+"L45.452": [
+[
+"longitude of conjunction",
+"*yogabhāga*: The longitude assigned to a star for calculating meetings with it."
+]
+],
+"L45.457": [
+[
+"degrees of rising and setting",
+"*udayāstamayabhāga*: For stars close to the Sun, the angular separations at which they become visible or disappear."
+]
+],
+"L46.1": [
+[
+"battles of planets",
+"*grahayuddha*: A close encounter between star-planets, traditionally described as a battle."
+]
+],
+"L46.11": [
+[
+"in the Vedic rites",
+"*śrautakarmaṇi*: Rites prescribed by the Veda, here with a rule triggered by seeing an eclipse."
+],
+[
+"",
+"*prāyaścitta*: A prescribed ritual act in response to the event."
+],
+[
+"a sign in the mantra",
+"*mantraliṅga*: An indication in the wording of the ritual utterance from which its application is inferred."
+]
+],
+"L47.9": [
+[
+"lie on one and the same line",
+"*ekasūtramadhyagatatvam*: The word for the line is literally a string; this is an alignment, not a meeting of the two bodies in space."
+]
+],
+"L47.17": [
+[
+"ritual manuals",
+"*kalpa*: Kalpa here is the branch of Vedic learning that sets out ritual procedure, not the astronomical period."
+]
+],
+"L47.19": [
+[
+"received testimony",
+"*aitihyam*: A report passed down; the account at {{L47.139}} explicitly includes written records of observations."
+]
+],
+"L47.27": [
+[
+"Sāvitrī",
+"*sāvitrī*: The Vedic verse addressed to Savitṛ and recited in twilight worship."
+]
+],
+"L47.29": [
+[
+"abhyuditeṣṭi",
+"*abhyuditeṣṭi*: An offering made when the Moon is seen to rise after the new-moon offering has been begun too early."
+]
+],
+"L47.35": [
+[
+"Vicṛtau",
+"*vicṛtau*: A dual star name; the Vedic speaker is pointing out two stars."
+]
+],
+"L47.38": [
+[
+"where words and their meanings are seen",
+"*lokyete … lokaḥ*: The explanation links the word for the ordinary world of human dealings with the verb “to see.”"
+]
+],
+"L47.42": [
+[
+"the Seven Sages",
+"*agastya; saptarṣi*: Canopus and the stars of the Big Dipper, respectively."
+]
+],
+"L47.46": [
+[
+"minutes of conjunction",
+"*yogakalā*: The longitude assigned to the star for reckoning its meetings with planets."
+]
+],
+"L47.54": [
+[
+"Kuhū",
+"*kuhū*: The dark new moon, also personified under this name."
+]
+],
+"L47.67": [
+[
+"40",
+"Said in words, the last digits first: Sky = 0; Vedas = 4."
+],
+[
+"",
+"Muñjāla’s day count leaves out 357 days, 51 weeks, for every year that has passed. The 40 degrees a year put their motion back."
+]
+],
+"L47.71": [
+[
+"",
+"*jaleśadiśi*: The west is the quarter of Varuṇa, lord of the waters."
+]
+],
+"L47.76": [
+[
+"",
+"In today’s notation: \\(|\\Delta\\lambda|=6^\\circ\\,\\Delta t\\), with \\(\\Delta t\\) in ghaṭikās. The sign depends on the direction."
+]
+],
+"L47.83": [
+[
+"",
+"Said in words, the last digits first: Kings = 16; one = 1 and horses = 7."
+]
+],
+"L47.84": [
+[
+"",
+"Said in words, the last digits first: Sky = 0 twice, *aṣṭi* = 16, and the Aśvins = 2; sky = 0 and the square of six = 36. The two-digit groups are kept together."
+]
+],
+"L47.85": [
+[
+"Citrā",
+"*citrā*: The star Spica, used here to mark the Virgo–Libra boundary."
+]
+],
+"L47.86": [
+[
+"Tiṣya",
+"*tiṣya*: Another name for the asterism Puṣya."
+]
+],
+"L47.98": [
+[
+"",
+"The subsequent rule uses two positions on opposite sides of the apogee; the compound describing the turning point is compressed."
+]
+],
+"L47.99": [
+[
+"",
+"In today’s notation: \\(F_{\\max}=\\tfrac12\\bar\\omega_\\odot(\\Delta t-Y/2)\\). Solar greatest result from the excess over half a year between opposite true positions."
+]
+],
+"L47.108": [
+[
+"",
+"*navāṃśa*: A ninth of a zodiac sign is 3°20′."
+]
+],
+"L47.109": [
+[
+"25° and 18°",
+"Said in words: Principles = 25; the meter *dhṛti* = 18. The readings are two separate quantities."
+]
+],
+"L47.110": [
+[
+"",
+"In today’s notation: \\(F_{\\mathrm{slow}}=(U-L)/2,\\qquad F_{\\mathrm{fast}}=(U+L)/2\\). Separating the greatest slow and fast results from the two extremes \\(U\\) and \\(L\\)."
+]
+],
+"L47.111": [
+[
+"Maitra",
+"*maitra*: The asterism Anurādhā, whose divinity is Mitra."
+]
+],
+"L47.113": [
+[
+"14 ninths of a sign",
+"Said in words: Śakra is Indra; the count is the 14 Indras of a kalpa."
+]
+],
+"L47.115": [
+[
+"201",
+"In letters, the last digits first: *ki* = 1, *nna* = 0, *rā* = 2."
+]
+],
+"L47.116": [
+[
+"13 more",
+"In letters, the last digits first: *lo* 3, *kā* 1; *stu* 6, *hi* 8. A nāḍikā is here a sixtieth of an asterism, 13′ 20″. So 201 and 214 of them are 2,680′ and 2,853′; half the difference is 86′ and half the sum 2,767′, the two results that he gives."
+]
+],
+"L47.117": [
+[
+"2,767",
+"In letters, the last digits first: *sū* = 7, *ta* = 6, *su* = 7, *ra* = 2."
+]
+],
+"L47.127": [
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{fast}}=\\lambda_{\\mathrm{true\\,mean}}\\bigl((t_1+t_2)/2\\bigr)+180^\\circ\\pmod{360^\\circ}\\). Venus’s fast apogee from equal offsets on the two sides."
+]
+],
+"L47.128": [
+[
+"old or young",
+"*vṛddhe bāle*: These are phases of Venus’s period of visibility, not ages of the body itself."
+]
+],
+"L47.133": [
+[
+"there are 5",
+"In letters, the last digits first: *śa* 5, *ba* 3, *rai* 2; *se* 7, *va* 4, *kā* 1; *dā* 8, *nai* 0; *de* 8, *va* 4, *kī* 1. *Śarāḥ*, arrows, are 5. Five times 583.92 days are 8 years less 148 ghaṭikās."
+]
+],
+"L47.134": [
+[
+"",
+"Said in words: the Jain Jinas = 24."
+]
+],
+"L47.137": [
+[
+"73′ short",
+"In letters, the last digits first: *gā* = 3, *thā* = 7."
+],
+[
+"",
+"A fifth of the circle, 72 degrees: that is how far the five places lie from one another."
+]
+],
+"L47.140": [
+[
+"",
+"The printed compound is uncertain; the context is the astronomer’s qualifications and the transmission of his observations."
+]
+],
+"L47.148": [
+[
+"263 years",
+"In letters, the last digits first: *go* = 3, *ca* = 6, *ra* = 2."
+],
+[
+"948 years",
+"In letters, the last digits first: *dai* 8, *vā* 4, *dhī* 9, *naḥ* 0. In this time Venus’s fast apogee meets the Sun 593 times."
+]
+],
+"L47.149": [
+[
+"46 years",
+"In letters, the last digits first: *ta* 6, *ttva* 4. In 46 years Mercury makes 145 revolutions of its anomaly."
+]
+],
+"L47.150": [
+[
+"829",
+"In letters, the last digits first: *ka* 1, *viḥ* 4; *śi* 5, *vā* 4, *ya* 1; *dhā* 9, *trī* 2, *jaḥ* 8; *kṛ* 1, *ṣṇo* 5, *tsa* 7, *va* 4. The revolutions belong to 13, 46, and 263 years."
+]
+],
+"L47.151": [
+[
+"in 83",
+"In letters, the last digits first: *ma* 5, *nī* 0, *ṣā* 6; *ga* 3, *jai* 8; *ya* 1, *tī* 6, *ndre* 2; *vi* 4, *hva* 4, *le* 3. In 605, 83, 261, and 344 years Jupiter goes round 51, 7, 22, and 29 times."
+]
+],
+"L47.152": [
+[
+"1/7",
+"Said in words: There are 7 musical notes; here that number is the denominator."
+]
+],
+"L47.154": [
+[
+"4° and 33′",
+"Said in words, the last digits first: Shining ones = 33; oceans = 4."
+]
+],
+"L47.159": [
+[
+"",
+"In today’s notation: \\(F_{\\mathrm{slow,max}}=\\bar\\omega(T_{\\mathrm{long}}-T_{\\mathrm{short}})/4\\). Greatest slow result from the times to traverse the two halves."
+]
+],
+"L47.164": [
+[
+"",
+"In today’s notation: \\(\\Delta P=R(P_t-P_{\\mathrm{odd}})/\\operatorname{Versine}_R(u)\\). Scaling the measured change in circumference by the Versed Sine of the upright arc \\(u\\)."
+]
+],
+"L47.167": [
+[
+"118°",
+"In Āryabhaṭa’s syllables: *d* = 18 and *h* = 100, both in the units place."
+]
+],
+"L47.168": [
+[
+"17°",
+"Said in words: The meter *atyaṣṭi* has 17 syllables."
+]
+],
+"L47.169": [
+[
+"my teacher’s teacher",
+"*paramācārya*: Parameśvara taught his son Dāmodara, Nīlakaṇṭha’s teacher."
+]
+],
+"L47.171": [
+[
+"",
+"Said in words, the last digits first: Vasus = 8, horses = 7; mountains = 7. The remaining third of a degree is stated directly."
+],
+[
+"7 1/3°",
+"They follow the days of the week: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn. For the Moon it is the place of its apogee at Muñjāla’s epoch, 10 March 932. By today’s elements it stood at 7.4° then, on his own scale."
+]
+],
+"L47.172": [
+[
+"127°",
+"Said in words, the last digits first: Notes = 7, Suns = 12; sky = 0, the meter *ākṛti* = 22; two = 2, mountains = 7, Earth = 1; clouded sky = 0, Jinas = 24."
+],
+[
+"240°",
+"When he quotes the verse again at {{L47.318}}, Saturn has 247: *adri*, mountain, 7, in place of *abhra*, cloud, 0."
+]
+],
+"L47.173": [
+[
+"7 signs 10° 19′",
+"In letters, the last digits first: *dha* = 9, *nyo* = 1, *jño* = 0, *pi* = 1, *sa* = 7; *jñā* = 0, *ni* = 0, *pu* = 1, *tre* = 2, *śa* = 5. The places are minutes, degrees, and signs."
+]
+],
+"L47.174": [
+[
+"2 signs 19° 39′",
+"In letters, the last digits first: *dhi* = 9, *ga* = 3, *ndha* = 9, *kā* = 1, *ra* = 2; *sthū* = 7, *lo* = 3, *cca* = 6, *kha* = 2, *stha* = 7; *nā* = 0, *nā* = 0, *ni* = 0, *bha* = 4. The first two expressions give minutes, degrees, and signs."
+],
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm{slow}}[']=N_{\\mathrm{kalpa}}Y_{\\mathrm{Kali}}/200{,}000\\). A kalpa revolution count gives motion in minutes since \\(4{,}320{,}000{,}000/21{,}600=200{,}000\\)."
+],
+[
+"",
+"A kalpa of 1,000 yugas has 4,000 quarters of a yuga. So the elapsed time is counted here in quarter yugas."
+]
+],
+"L47.175": [
+[
+"",
+"In letters, the last digits first: *sa* = 7, *jja* = 8, *la* = 3; *vā* = 4, *na* = 0, *ro* = 2; *da* = 8, *tti* = 6, *la* = 3; *jñā* = 0, *na* = 0, *dhī* = 9; *mā* = 5, *rga* = 3, *ṇo* = 5; *dhī* = 9, *ga* = 3, *nu* = 0."
+],
+[
+"",
+"In letters, the last digits first: *bhā* = 4, *ska* = 1, *ro* = 2; *de* = 8, *ha* = 8, *vā* = 4; *vā* = 4, *su* = 7, *ki* = 1; *gā* = 3, *na* = 0, *dhī* = 9; *ra* = 2, *kṣi* = 6, *to* = 6."
+]
+],
+"L47.176": [
+[
+"",
+"Said in words, the last digits first: Jinas = 24; Rudras = 11."
+]
+],
+"L47.179": [
+[
+"780",
+"In letters, the last digits first: *na* = 0, *ha* = 8, *sai* = 7."
+]
+],
+"L47.180": [
+[
+"37 revolutions",
+"In letters, the last digits first: *dhī* 9, *sthai* 7; *sthū* 7, *lā* 3; *a* 0, *sa* 7, *ṅkhyā* 1; *go* 3, *ta* 6, *lai* 3."
+]
+],
+"L47.181": [
+[
+"32 revolutions",
+"In letters, the last digits first: *go* 3, *va* 4, *dhai* 9; *pha* 2, *la* 3; *su* 7, *mbha* 4."
+]
+],
+"L47.186": [
+[
+"79, 47, 32, or 15",
+"In letters, the last digits first: *dhī* = 9, *stha* = 7; *sa* = 7, *rva* = 4; *pha* = 2, *la* = 3; *mā* = 5, *nya* = 1."
+]
+],
+"L47.195": [
+[
+"belonging to Brahmā",
+"*brahmadaivate*: The divinity, devatā, presiding over a particular eclipse in the six-month sequence."
+]
+],
+"L47.194": [
+[
+"",
+"In today’s notation: \\(D_1+D_2=\\lvert\\omega_1-\\omega_2\\rvert\\,T\\). Sum of the apparent diameters from the full duration of a central eclipse, with time and motion in matching units."
+]
+],
+"L47.199": [
+[
+"223 months",
+"In letters, the last digits first: *gi* 3, *rī* 2, *ndre* 2. The 223 months, 18 years and 11 days, are called the saros today."
+],
+[
+"3 times 358",
+"In letters, the last digits first: *gā* = 3, *na* = 0; *hi* = 8, *ma* = 5, *gu* = 3; *to* = 6, *ya* = 1, *sa* = 7, *ṅku* = 1, *le* = 3. The *numeral* हिमगु *recurs* at {{L47.206}}."
+]
+],
+"L47.200": [
+[
+"",
+"In letters, the last digits first: *gī* = 3, *ta* = 6, *rā* = 2, *ga* = 3, *jña* = 0; *dha* = 9, *nyā* = 1; *hi* = 8, *mū* = 5, *la* = 3, *tā* = 6, *la* = 3, *jña* = 0."
+],
+[
+"36,358 days",
+"The letters give 36,358, but 3,263 lunar months are 96,358 days and 19 nāḍikās."
+]
+],
+"L47.201": [
+[
+"",
+"In letters, the last digits first: *ku* = 1, *mā* = 5, *ra* = 2; *dha* = 9, *rtā* = 6, *ra* = 2."
+]
+],
+"L47.202": [
+[
+"multiplied by 13",
+"In letters, the last digits first: *go* = 3, *pa* = 1."
+]
+],
+"L47.212": [
+[
+"9 signs 12° 33′",
+"In letters, the last digits first: *bi* = 3, *mba* = 3, *śri* = 2, *ye* = 1, *ddha* = 9; *bā* = 3, *lā* = 3, *pri* = 2, *yā* = 1, *ṅga* = 3, *nā* = 0."
+]
+],
+"L47.213": [
+[
+"by 71 nāḍikās",
+"In letters, the last digits first: *pā* = 1, *rtha* = 7."
+]
+],
+"L47.214": [
+[
+"177 days, 11 nāḍikās, and 1 vināḍikā",
+"In letters, the last digits first: *dhyā* = 1, *na* = 0, *dhye* = 1, *ya* = 1, *stha* = 7, *saṃ* = 7, *khyā* = 1, *ni* = 0."
+]
+],
+"L47.215": [
+[
+"21 1/2",
+"Said in words: the half is stated directly."
+]
+],
+"L47.216": [
+[
+"day 178",
+"In letters, the last digits first: *haṃ* 8, *sā* 7, *ḍhye* 1."
+]
+],
+"L47.217": [
+[
+"totality begins",
+"*nimīlana; unmīlana*: Literally the closing and opening; these are the inner contacts, distinct from the touch and release."
+]
+],
+"L47.219": [
+[
+"176",
+"In letters, the last digits first: *ta* = 6, *cchā* = 7, *yā* = 1."
+]
+],
+"L47.222": [
+[
+"5 signs 4° 54′",
+"In letters, the last digits first: *bā* 3, *la* 3, *pri* 2, *yaṃ* 1; *su* 7, *kha* 2, *sa* 7, *rpa* 1, *ṇaṃ* 5; *vai* 4, *ṣṇa* 5, *vaṃ* 4, *nu* 0, *maḥ* 5. The third angle is the difference of the first two."
+]
+],
+"L47.227": [
+[
+"of 63",
+"In letters, the last digits first: *sa* 7, *rva* 4; *la* 3, *tā* 6. Half a unit at a distance of 47 is seen under 37 minutes of arc, at a distance of 63 under 27: again nearly as 4 to 3."
+]
+],
+"L47.231": [
+[
+"",
+"In today’s notation: \\(D_1-D_2=vT_{\\mathrm{tot}}/60,\\quad D_1+D_2=vT/60,\\quad (D_1-D_2)/(D_1+D_2)=T_{\\mathrm{tot}}/T\\). Difference and sum of diameters at central totality; \\(v\\) is the relative daily motion and the times are in nāḍikās."
+]
+],
+"L47.232": [
+[
+"",
+"The rule converts transit times to arcs, but does not name the particular arcs in the compound."
+]
+],
+"L47.237": [
+[
+"",
+"In today’s notation: \\(\\lvert\\beta\\rvert=\\tfrac12\\sqrt{(D_1+D_2)^2-(vT/60)^2}=\\tfrac12\\sqrt{(D_1-D_2)^2-(vT_{\\mathrm{tot}}/60)^2}\\). Mid-eclipse latitude from either the outer or the inner contacts."
+],
+[
+"13:",
+"In letters, the last digits first: *lo* 3, *kā* 1."
+]
+],
+"L47.245": [
+[
+"",
+"In today’s notation: \\(\\varepsilon=(z_S+z_N)/2,\\ \\phi=(z_S-z_N)/2\\ \\text{for opposite sides};\\quad \\varepsilon=(z_1-z_2)/2,\\ \\phi=(z_1+z_2)/2\\ \\text{for the same southern side}\\). Obliquity and geographical latitude from solstitial noon zenith distances, with the larger distance first in the same-side case."
+]
+],
+"L47.246": [
+[
+"",
+"The printed first clause names the upright, the second explicitly its arc."
+]
+],
+"L47.247": [
+[
+"",
+"In today’s notation: \\(\\beta_{\\max}=(\\delta_{\\max,+}-\\delta_{\\max,-})/2\\). Maximum lunar latitude from the two extreme values of maximum declination."
+]
+],
+"L47.251": [
+[
+"",
+"In today’s notation: \\(C_\\oplus=360^\\circ d/\\lvert z_1-z_2\\rvert\\). Earth’s circumference from a meridian baseline and the difference in a star’s zenith distances. The example uses a difference of \\(1^\\circ\\)."
+],
+[
+"bamboo length",
+"*vaṃśa*: A bamboo rod used as a unit for surveying the distance."
+]
+],
+"L47.254": [
+[
+"",
+"In today’s notation: \\(\\tau=R\\,\\Delta t/J,\\quad p_i=\\bar\\omega_i\\tau/60,\\quad C_i=RC_\\oplus/p_i\\). \\(\\tau\\) is the greatest parallax in longitude as a time, \\(J\\) the dṛggati Sine, \\(\\bar\\omega_i\\) the mean daily motion, \\(C_i\\) the circumference of the orbit."
+]
+],
+"L47.255": [
+[
+"15 times",
+"Said in words: A half month has 15 lunar days."
+]
+],
+"L47.257": [
+[
+"",
+"In today’s notation: \\(C_\\odot=C_{\\mathrm{Moon}}N_{\\mathrm{Moon}}/N_\\odot\\). The Sun’s orbit from the Moon’s and the numbers of revolutions, if both move equally fast in yojanas."
+]
+],
+"L47.265": [
+[
+"6,588",
+"In letters, the last digits first: *de* = 8, *ha* = 8, *mo* = 5, *kṣa* = 6."
+]
+],
+"L47.267": [
+[
+"6,585",
+"In letters, the last digits first: *ma* = 5, *hī* = 8, *mā* = 5, *tṛ* = 6."
+],
+[
+"",
+"The verse does not explicitly assign each visibility condition to one of the two returns."
+]
+],
+"L47.269": [
+[
+"at an interval of 14 nāḍikās",
+"Said in words: Manus = 14."
+]
+],
+"L47.275": [
+[
+"",
+"In today’s notation: \\(\\lvert\\Delta P\\rvert=(R\\,\\lvert\\Delta s\\rvert/J_z)(P_{\\mathrm{noon}}/F_{\\max,\\mathrm{noon}})\\). Circumference correction from the motion discrepancy at the observed onset of totality."
+]
+],
+"L47.276": [
+[
+"both 14° less 20′",
+"The Manus are 14, the sky 0, the Aśvins 2, the lunar days 15, the nails 20. “A pair” means the two circumferences."
+]
+],
+"L47.277": [
+[
+"32° less 24′",
+"The teeth are 32, the siddhas 24, the senses 5. So the values are 31° 36′, and 30° 44′ and 32° 28′."
+]
+],
+"L47.278": [
+[
+"",
+"In today’s notation: \\(\\lvert\\Delta P\\rvert=J_z\\,\\lvert P_2-P_1\\rvert/R\\). Interpolation of the circumference correction by the Sine of zenith distance."
+]
+],
+"L47.284": [
+[
+"Kali year",
+"*kalyabda*: A year of Kali, the last age of the yuga. The epoch intended here is the one in Āryabhaṭīya {{K08.2}}."
+]
+],
+"L47.287": [
+[
+"seed",
+"*bīja*: A coefficient used to correct a planetary position by an amount proportional to elapsed time."
+],
+[
+"25",
+"Said in words, the last digits first: *bāṇa*, arrows, 5; *kara*, hands, 2."
+],
+[
+"114",
+"Said in words, the last digits first: Manu, 14; *bhūmi*, Earth, 1."
+],
+[
+"50",
+"Said in words, the last digits first: *śūnya*, void, 0; *śara*, arrows, 5."
+],
+[
+"430",
+"Said in words, the last digits first: *kha*, space, 0; *agni*, fires, 3; *veda*, Vedas, 4."
+]
+],
+"L47.288": [
+[
+"50",
+"Said in words, the last digits first: *kha*, space, 0; *pañca*, 5."
+],
+[
+"180",
+"Said in words, the last digits first: *kha*, space, 0; *aṣṭa*, 8; *niśākara*, Moon, 1."
+],
+[
+"21",
+"Said in words, the last digits first: *śaśi*, Moon, 1; *kara*, hands, 2."
+],
+[
+"Rāhu",
+"*rāhu*: The name of the eclipse-seizer, used here for the Moon’s ascending node."
+]
+],
+"L47.289": [
+[
+"444",
+"In letters, the last digits first: *bha* 4, *va* 4, *bhā* 4, *nu* 0."
+],
+[
+"235",
+"In letters, the last digits first: *śa* 5, *ba* 3, *ra* 2."
+],
+[
+"",
+"In today’s notation: \\(C_i=s_i b_i\\frac{Y-444}{235}\\,\\mathrm{arcmin}\\). Correction in Śaka year \\(Y\\), with seed \\(b_i\\) and the prescribed sign \\(s_i\\)."
+]
+],
+"L47.292": [
+[
+"444",
+"In letters, the last digits first: *vā* 4, *bhā* 4, *va* 4; *g* *closes* the preceding syllable and is not counted."
+],
+[
+"9",
+"In letters, the last digits first: *dha* 9, *na* 0."
+],
+[
+"65",
+"In letters, the last digits first: *śa* 5, *ta* 6."
+],
+[
+"13",
+"In letters, the last digits first: *la* 3, *ya* 1."
+],
+[
+"85",
+"In letters, the last digits first: *ma* 5, *da* 8."
+],
+[
+"134",
+"In letters, the last digits first: *vai* 4, *la* 3, *ya* 1."
+],
+[
+"32",
+"In letters, the last digits first: *rā* 2, *ga* 3."
+],
+[
+"",
+"The wording of the operation is unclear. These paired ratios reproduce the three corresponding corrections in the preceding rule."
+],
+[
+"45",
+"In letters, the last digits first: *śo* 5, *bhā* 4."
+],
+[
+"420",
+"In letters, the last digits first: *nī* 0, *rū* 2, *ḍha* 4."
+],
+[
+"47",
+"In letters, the last digits first: *saṃ* 7, *vi* 4."
+],
+[
+"153",
+"In letters, the last digits first: *ga* 3, *ṇa* 5, *ka* 1."
+],
+[
+"20",
+"In letters, the last digits first: *na* 0, *ra* 2."
+],
+[
+"235",
+"In letters, the last digits first: *mā* 5, *ga* 3, *ra* 2."
+]
+],
+"L47.295": [
+[
+"420",
+"Said in words, the last digits first: *nakha*, fingernails and toenails, 20; *abdhi*, oceans, 4."
+],
+[
+"25",
+"Said in words, the last digits first: *akṣa*, senses, 5; *dasra*, the pair of Aśvins, 2."
+],
+[
+"114",
+"Said in words, the last digits first: Kṛta, the four-marked throw or age, 4; *śiva*, Rudras, 11."
+],
+[
+"96",
+"Said in words, the last digits first: *ṣaṭ*, 6; *aṅka*, the nonzero digits, 9."
+],
+[
+"47",
+"Said in words, the last digits first: *śaila*, mountains, 7; *abdhi*, oceans, 4."
+],
+[
+"153",
+"Said in words, the last digits first: *tri*, 3; *pañca*, 5; *ka*, Brahmā, 1."
+],
+[
+"250",
+"Said in words, the last digits first: *abhra*, empty sky, 0; *śara*, arrows, 5; *akṣi*, eyes, 2."
+],
+[
+"",
+"The quoted reading gives 250; {{L47.303}} cites a wording that gives 258."
+]
+],
+"L47.296": [
+[
+"48",
+"Said in words, the last digits first: Stamberama, elephants of the directions, 8; *ambudhi*, oceans, 4."
+],
+[
+"20",
+"Said in words, the last digits first: *ambara*, sky, 0; *locana*, eyes, 2."
+],
+[
+"430",
+"Said in words, the last digits first: Vyoman, sky, 0; *agni*, fires, 3; *veda*, Vedas, 4."
+],
+[
+"moving apogee",
+"*calatuṅga*: Lalla’s name here for Mercury’s fast apogee."
+]
+],
+"L47.303": [
+[
+"258",
+"Said in words, the last digits first: *aṣṭa*, 8; *śara*, arrows, 5; *akṣi*, eyes, 2."
+]
+],
+"L47.304": [
+[
+"421",
+"Said in words, the last digits first: *mūrchanā*, musical modes, 21; *abdhi*, oceans, 4."
+]
+],
+"L47.308": [
+[
+"8, 1, 5, and 4",
+"Said in words: *vasu* 8, *eka* 1, *iṣu* 5, *yuga* 4."
+],
+[
+"",
+"He quotes only the beginning. Śaṅkaranārāyaṇa gives both verses in his commentary on the *Laghubhāskarīya* (2.22) and explains them: *manuyuga* is 27 3/4, the yugas gone since the present Manu began; times 8, 1, 5, and 4 it corrects the Sun, the Moon, its apogee, and its node. As the print divides the words, *vasvekeṣu yugaghnam*, the four numbers can’t be seen."
+]
+],
+"L47.314": [
+[
+"854",
+"Said in words, the last digits first: Kṛta, 4; *śara*, arrows, 5; *vasu*, the Vasus, 8."
+]
+],
+"L47.316": [
+[
+"11 signs, 16 degrees, and 12 minutes",
+"Said in words, the last digits first: *aja*, Rudra, 11; *nṛpa*, kings, 16; *arka*, Suns, 12."
+],
+[
+"11 signs, 18 degrees, and 22 minutes",
+"Said in words, the last digits first: *bhava*, Rudra, 11; *dhṛti*, the meter of 18 syllables; *dvi*, 2, and *yama*, twins, 2, give 22."
+]
+],
+"L47.317": [
+[
+"2, 26, and 30",
+"Said in words, the last digits first: *dvi*, 2; *utkṛti*, the meter of 26 syllables; *kha*, space, 0, and *agni*, fires, 3, give 30."
+],
+[
+"4, 26, and 42",
+"Said in words, the last digits first: Yuga, the four ages, 4; *utkṛti*, 26; *kara*, hands, 2, and *abdhi*, oceans, 4, give 42."
+],
+[
+"0, 8, and 9",
+"Said in words, the last digits first: *kha*, space, 0; *aṣṭa*, 8; *nava*, 9."
+],
+[
+"8, 2, and 2",
+"Said in words, the last digits first: *vasu*, the Vasus, 8; *dvi*, 2; *yama*, twins, 2."
+],
+[
+"",
+"The printed Venus constant gives 8 signs. A value in the first degrees of sign 10 would fit the contemporary mean positions better, but the reading cannot be securely restored."
+],
+[
+"9, 28, and 49",
+"Said in words, the last digits first: Go, cows, 9; *aṣṭāviṃśati*, 28; *tāna*, musical patterns, 49."
+]
+],
+"L47.318": [
+[
+"78",
+"Said in words, the last digits first: *vasu*, the Vasus, 8; *turaga*, the Sun’s horses, 7."
+],
+[
+"7 1/3",
+"Said in words: Parvata, mountains, 7; *satryaṃśa*, with a third."
+],
+[
+"127",
+"Said in words, the last digits first: *svara*, notes, 7; *ravi*, Suns, 12."
+],
+[
+"220",
+"Said in words, the last digits first: *kha*, space, 0; *ākṛti*, the meter of 22 syllables."
+],
+[
+"172",
+"Said in words, the last digits first: *dvi*, 2; *naga*, mountains, 7; *bhū*, Earth, 1."
+],
+[
+"247",
+"Said in words, the last digits first: *adri*, mountains, 7; *jina*, Jinas, 24."
+]
+],
+"L47.319": [
+[
+"14",
+"Said in words: Śakra, Indra, one for each of the 14 ages of a Manu."
+],
+[
+"",
+"The compound can also be read as naming constants for ingress and lunar day separately; the verse gives only one number here."
+],
+[
+"8 signs, 9 degrees, and 56 minutes",
+"Said in words, the last digits first: *vasu*, the Vasus, 8; *nava*, 9; *rasa*, tastes, 6, and *iṣu*, arrows, 5, give 56."
+],
+[
+"4, 2, 8, 6, and 10",
+"Said in words, the last digits first: Kṛta, 4; *yama*, twins, 2; *vasu*, the Vasus, 8; *rasa*, tastes, 6; *daśaka*, 10."
+]
+],
+"L47.320": [
+[
+"",
+"In today’s notation: \\(a(Y)=6^\\circ50'+(Y-854)\\,1',\\quad \\lambda_{\\mathrm{eq}}=\\lambda_\\odot+a(Y)\\). Muñjāla’s linear shift, added to the Sun’s longitude to reckon from the vernal equinox."
+]
+],
+"L47.322": [
+[
+"1353",
+"Said in words, the last digits first: *tri*, 3; *iṣu*, arrows, 5; *viśva*, the All-*gods*, 13."
+]
+],
+"L47.326": [
+[
+"",
+"In today’s notation: \\(\\lambda_{\\mathrm A}^{*}=\\lambda_{\\mathrm P}-(Y_{\\mathrm P}-Y_{\\mathrm A})\\frac{\\lambda_{\\mathrm P}-\\lambda_{\\mathrm B}}{Y_{\\mathrm P}-Y_{\\mathrm B}}\\). Extrapolate to Āryabhaṭa’s epoch from the corrected position at the baseline \\(Y_{\\mathrm B}=679\\) and Parameśvara’s at \\(Y_{\\mathrm P}=1353\\), counting complete turns in the longitude difference."
+]
+],
+"L47.332": [
+[
+"divine year",
+"*divyābda*: One divine year is 360 human years in Āryabhaṭa’s reckoning."
+],
+[
+"sunrise system",
+"*audayika*: The system of planetary reckoning with a sunrise epoch, as opposed to the midnight system."
+]
+],
+"L47.335": [
+[
+"21",
+"Said in words: *mūrchanā*, the 21 musical modes."
+]
+],
+"L47.345": [
+[
+"4",
+"Said in words: *abdhi*, oceans, 4."
+]
+],
+"L47.369": [
+[
+"56",
+"Said in words, the last digits first: *ṣaṭ*, 6; *akṣa*, senses, 5."
+]
+],
+"L47.372": [
+[
+"I watched the great planets for 55 years",
+"The end of the quotation is damaged in the print. At {{L47.429}} the whole verse stands."
+]
+],
+"L47.383": [
+[
+"",
+"The long compound is taken to attach “son of Parameśvara” to Nārāyaṇa."
+]
+],
+"L47.385": [
+[
+"Parahita",
+"*parahita*: A system of astronomical calculation used in Kerala, here contrasted with calculation tested against the sky."
+]
+],
+"L47.397": [
+[
+"",
+"In today’s notation: \\(\\lambda^*(Y)=\\lambda_c(Y)+\\frac{Y-679}{674}\\bigl(\\lambda_{\\mathrm D}(1353)-\\lambda_c(1353)\\bigr)\\). Add a linear correction to the already corrected Āryabhaṭīya mean \\(\\lambda_c\\), using its discrepancy with the Dṛggaṇita at Śaka 1353."
+]
+],
+"L47.403": [
+[
+"of the Bhṛgu line",
+"*bhārgava*: Identifies Parameśvara’s inherited ritual lineage."
+]
+],
+"L47.404": [
+[
+"1,653,387",
+"Said in words, the last digits first: *sapta* 7, *nāga* elephants 8, *agni* fires 3, *guṇa* qualities 3, *iṣu* arrows 5, *rasa* tastes 6, *bhūmi* Earth 1."
+],
+[
+"on the bank of the Nilā",
+"All the days from here to the end of this verse are calculated again in @sky{the list of what they saw}."
+]
+],
+"L47.405": [
+[
+"1,655,130",
+"Said in words, the last digits first: *śūnya* 0, *agni* fires 3, *bhū* Earth 1, *śara* arrows 5, *iṣu* arrows 5, *aṅga* limbs 6, *bhū* Earth 1."
+]
+],
+"L47.408": [
+[
+"",
+"*padabhā*: The shadow length is a time-of-day observation. The unit is a foot-length, not the modern standardized foot."
+]
+],
+"L47.409": [
+[
+"1,655,662",
+"Said in words, the last digits first: *dvi* 2, *ṣaṭ* 6, *rasa* tastes 6, *iṣu* arrows 5, *pañca* 5, *aṅga* limbs 6, *vidhu* Moon 1."
+]
+],
+"L47.412": [
+[
+"1,643,524",
+"Said in words, the last digits first: Kṛta 4, *dvi* 2, *bāṇa* arrows 5, *rāma* the three Rāmas 3, *abdhi* oceans 4, *ṣaṭ* 6, *candra* Moon 1."
+]
+],
+"L47.414": [
+[
+"1,647,156",
+"Said in words, the last digits first: *rasa* tastes 6, *tithi* lunar days in a fortnight 15, *adri* mountains 7, *veda* Vedas 4, *ṣaṭ* 6, *bhūmi* Earth 1."
+]
+],
+"L47.415": [
+[
+"1,648,722",
+"Said in words, the last digits first: *dvi* 2, *akṣi* eyes 2, *adri* mountains 7, *aṣṭa* 8, *abdhi* oceans 4, *ṣaṭ* 6, *candra* Moon 1."
+]
+],
+"L47.416": [
+[
+"1,655,484",
+"Said in words, the last digits first: *abdhi* oceans 4, *nāga* elephants 8, *abdhi* oceans 4, *pañca* 5, *iṣu* arrows 5, *aṅga* limbs 6, *eka* 1."
+]
+],
+"L47.417": [
+[
+"1,655,647",
+"Said in words, the last digits first: *adri* mountains 7, *abdhi* oceans 4, *ṣaṭ* 6, *pañca* 5, *bāṇa* arrows 5, *aṅga* limbs 6, *eka* 1."
+],
+[
+"15",
+"Said in words: *tithi*, the 15 lunar days in a fortnight."
+]
+],
+"L47.418": [
+[
+"1,655,293",
+"Said in words, the last digits first: *rāma* the three Rāmas 3, *randhra* bodily openings 9, *yama* twins 2, *prāṇa* vital breaths 5, *bāṇa* arrows 5, *ṣaṭ* 6, *śaśi* Moon 1."
+]
+],
+"L47.419": [
+[
+"1,652,694",
+"Said in words, the last digits first: *veda* Vedas 4, *randhra* bodily openings 9, *rasa* tastes 6, *akṣi* eyes 2, *iṣu* arrows 5, *rasa* tastes 6, *śītāṃśu* Moon 1."
+]
+],
+"L47.420": [
+[
+"1,654,614",
+"Said in words, the last digits first: Manu 14, *aṅga* limbs 6, *abdhi* oceans 4, *iṣu* arrows 5, *ṣaṭ* 6, *candra* Moon 1."
+],
+[
+"1,653,403",
+"Said in words, the last digits first: *tri* 3, *kha* space 0, *abdhi* oceans 4, *tri* 3, *iṣu* arrows 5, *rasa* tastes 6, *indu* Moon 1."
+]
+],
+"L47.423": [
+[
+"1,651,700",
+"Said in words, the last digits first: Vyoman sky 0, *śūnya* void 0, *adri* mountains 7, *candra* Moon 1, *iṣu* arrows 5, *rasa* tastes 6, *bhūmi* Earth 1."
+],
+[
+"4",
+"Said in words: *veda*, the four Vedas."
+],
+[
+"6",
+"Said in words: *rasa*, the six tastes."
+],
+[
+"57",
+"Said in words, the last digits first: *svara*, musical notes, 7; *iṣu*, arrows, 5."
+]
+],
+"L47.424": [
+[
+"23",
+"Said in words, the last digits first: *tri*, 3; *yama*, twins, 2."
+],
+[
+"55",
+"Said in words, the last digits first: *prāṇa*, vital breaths, 5; *śara*, arrows, 5."
+]
+],
+"L47.426": [
+[
+"1,668,478",
+"In letters, the last digits first: *haṃ* 8, *so* 7, *vi* 4, *ha* 8, *ta* 6, *tā* 6, *po* 1. The words also say that the Sun’s heat was checked; the following no means “our”."
+],
+[
+"4,568",
+"In letters, the last digits first: *hi* 8, *taḥ* 6, *śi* 5, *vaḥ* 4. The words also describe the year as *favorable* and auspicious."
+]
+],
+"L47.427": [
+[
+"3",
+"Said in words: *tripura*, the three cities."
+],
+[
+"",
+"*palāṅgula*: The noon shadow at the equinox gives the geographical latitude."
+]
+],
+"L47.430": [
+[
+"1,655,380",
+"In letters, the last digits first: *a* 0, *jo* 8, *ga* 3, *ṇe* 5, *śa* 5, *tu* 6, *lye* 1."
+]
+],
+"L47.431": [
+[
+"1,657,771",
+"In letters, the last digits first: *pā* 1, *rtho* 7, *sau* 7, *so* 7, *ma* 5, *tu* 6, *lye* 1. The elided a is not counted."
+]
+],
+"L47.432": [
+[
+"1,654,143",
+"In letters, the last digits first: *ga* 3, *rbhe* 4, *syād* 1, *vi* 4, *ṣṇu* 5, *tu* 6, *lye* 1."
+],
+[
+"Saturn",
+"By today’s calculation it was Mars that stood beside the Moon that morning, 1.8 degrees away. Saturn was 33 degrees off."
+]
+],
+"L47.433": [
+[
+"1,638,204",
+"In letters, the last digits first: *va* 4, *ne* 0, *rā* 2, *ja* 8, *ga* 3, *tā* 6, *ḍhye* 1."
+]
+],
+"L47.434": [
+[
+"1,652,783",
+"In letters, the last digits first: *ga* 3, *jo* 8, *sau* 7, *rā* 2, *ma* 5, *tu* 6, *lye* 1."
+],
+[
+"On day 1,652,783",
+"The print has सोम, 57, the word of {{L47.431}}, where we read राम, 52. So it is a Thursday morning, 16 March 1424, as he says, and the Moon and Jupiter went down at the same height to a tenth of a degree."
+]
+],
+"L47.436": [
+[
+"1,653,168",
+"In letters, the last digits first: *dā* 8, *tā* 6, *yo* 1, *ga* 3, *śa* 5, *tā* 6, *ḍhye* 1."
+]
+],
+"L47.437": [
+[
+"4",
+"Said in words: *veda*, the four Vedas."
+],
+[
+"1,657,023",
+"In letters, the last digits first: *go* 3, *tra* 2, *jñaḥ* 0, *sa* 7, *ma* 5, *tu* 6, *lye* 1."
+]
+],
+"L47.439": [
+[
+"1,677,546",
+"In letters, the last digits first: *tā* 6, *ve* 4, *ṇe* 5, *sa* 7, *tsu* 7, *tu* 6, *lyau* 1."
+]
+],
+"L47.440": [
+[
+"1,680,002",
+"In letters, the last digits first: *rā* 2, *jñā* 0, *nu* 0, *nno* 0, *ha* 8, *nta* 6, *jyok* 1."
+]
+],
+"L47.441": [
+[
+"1,667,324",
+"In letters, the last digits first: *dvau* 4, *kha* 2, *gau* 3, *sa* 7, *ktau* 6, *ce* 6, *ḍyau* 1. The words describe two *laudable* sky-goers joined together."
+]
+],
+"L47.443": [
+[
+"1,678,851",
+"In letters, the last digits first: *dyauḥ* 1, *ma* 5, *nda* 8, *hā* 8, *si* 7, *tā* 6, *ḍhyā* 1. The words picture the sky smiling gently."
+],
+[
+"Saturn and Venus met",
+"On this day they stood on opposite sides of the sky. If one reads हर for मन्द, Hara’s laughter for a gentle smile, it is day 1,678,281: on the evening of 5 January 1494 the two were 0.2 degrees apart."
+]
+],
+"L48.2": [
+[
+"divinity",
+"*devatā*: Āryabhaṭa does not name the divinity here; Nīlakaṇṭha identifies it as the Self-born at {{L48.5}}."
+]
+],
+"L48.4": [
+[
+"sea monster",
+"*timiṅgila*: The timiṅgila is a creature said to swallow whales."
+]
+],
+"L48.7": [
+[
+"astronomer",
+"*daivajña*: Here the practitioner who can establish the times needed for rites, not just carry out calculations."
+]
+],
+"L48.18": [
+[
+"rites laid down in the Veda and the remembered teachings",
+"*śrautasmārtakarmāṇi*: Śrauta rites rest on the Veda; smārta rites rest on the remembered teachings."
+]
+],
+"L48.21": [
+[
+"astronomer",
+"*sāṃvatsara*: A title for the specialist who determines the calendar and its ritual times."
+]
+],
+"L48.23": [
+[
+"pretend astronomer",
+"*nakṣatrasūcaka*: Literally an announcer of asterisms. {{L48.27}} defines the term as someone who claims expertise without knowing the science."
+],
+[
+"Blind Darkness",
+"*andhatāmisra*: A named region of the world below."
+]
+],
+"L48.27": [
+[
+"defiles the dining row",
+"*paṅktidūṣaka*: His presence is held to pollute the row of people eating together at a ritual meal."
+]
+],
+"L49.1": [
+[
+"",
+"*maṅgala*: An ending that brings good to the work and those who receive it."
+],
+[
+"unseen consequences",
+"*adṛṣṭa*: Consequences not open to direct perception, here the threatened loss of merit and life."
+]
+],
+"L49.9": [
+[
+"",
+"*āropa*: Attributing or projecting something onto what is given in knowledge."
+]
+],
+"L49.11": [
+[
+"phonetics",
+"*śikṣā*: The Vedic discipline concerned with the sounds and their correct recitation."
+]
+],
+"L49.13": [
+[
+"Mīmāṃsā",
+"*mīmāṃsā*: The inquiry into the Veda and its injunctions, understood here as a body of enduring principles."
+]
+],
+"L49.19": [
+[
+"",
+"*vidyāsthāna*: The argument turns on sthāna, a place or foundation: the foundation of the knowledge is not the book that sets it out."
+]
+],
+"L49.22": [
+[
+"the Veda personified",
+"*vedapuruṣa*: The Veda is pictured as a person, with its ancillary disciplines as limbs."
+]
+],
+"L49.23": [
+[
+"secret teaching",
+"*rahasya*: Esoteric instruction studied alongside the limbs of the Veda in the dark fortnight."
+]
+],
+"L49.25": [
+[
+"injunction to study one’s own Veda",
+"*svādhyāyavidhi*: The standing duty of Vedic study and recitation."
+],
+[
+"fault incurred by failing to do so",
+"*pratyavāya*: The adverse consequence of omitting a prescribed duty."
+]
+],
+"L49.29": [
+[
+"knowledge of the stars",
+"*jyotirjñāna*: The discipline includes reckoning time for rites as well as reading auspicious and inauspicious signs."
+]
+],
+"L49.31": [
+[
+"",
+"*devāḥ*: The gods whose recognition gives force to Garga’s praise."
+]
+],
+"L49.32": [
+[
+"sūtras on dharma",
+"*dharmasūtra*: Concise teachings on duties, conduct, and rites."
+]
+],
+"L49.37": [
+[
+"penalty pronounced in words",
+"*dhigdaṇḍa, vāgdaṇḍa, ādānadaṇḍa, vadhadaṇḍa*: The distinction between the first two matters here: the threat in the final sūtra is a penalty spoken in words, not mere disapproval."
+]
+],
+"L49.43": [
+[
+"Kṣatriya",
+"*kṣatriya*: A member of the ruling and warrior order."
+]
+],
+"L49.50": [
+[
+"by austerities",
+"*tapobhiḥ*: Tapas is disciplined religious exertion."
+]
+],
+"L50.6": [
+[
+"",
+"It is not said what lies higher. We take it to be the center from which the motion is reckoned: for the other planets that is not the center of the Earth."
+]
+],
+"G17.348": [
+[
+"a distinguished Kauṣītakin named Nārāyaṇa",
+"Āḍhya, the rich one, is a title of eight great houses of Nambudiri Brahmins, and the Kauṣītakis are a school of the *Ṛgveda*. He calls him also Netranārāyaṇa, the lord ({{K13.220}}). From here to {{G26.68}} it is Nārāyaṇa’s commentary."
+]
+],
+"G17.456": [
+[
+"",
+"Here something is lost in the two manuscripts: the end of what is said on verse 16, and the beginning of the proof that follows. The text goes on in the middle of a drawing, squares of 5, 20, and 100 inside one square of 125."
+]
+],
+"G18.238": [
+[
+"",
+"After this something is lost in the manuscripts: the end of the commentary on verse 18, verse 19, and the beginning of its commentary. The editor put in the verse."
+]
+],
+"G17.552": [
+[
+"",
+"Some words are lost here."
+]
+],
+"K07.32": [
+[
+"there is a rise",
+"Some words are lost in this sentence and in the next."
+]
+],
+"G26.68": [
+[
+"",
+"Here Nārāyaṇa’s commentary ends."
+]
+],
+"G04.214": [
+[
+"by that multiplier",
+"By the square root of the multiplier, as the verse says and he himself two sentences later."
+]
+],
+"G07.2": [
+[
+"Multiplied by its own root, this is the volume of the solid sphere",
+"For the radius 1 this gives about 5.57. The volume is \\(\\frac43\\pi r^3\\), about 4.19."
+]
+],
+"G12.179": [
+[
+"growth of the Sine differences",
+"What grows is the difference between one Sine difference and the next. The Sine differences themselves get smaller."
+]
+],
+"G12.405": [
+[
+"the diameter less the arrow",
+"The proof takes the radius less the arrow, as he says in {{G12.384}} and {{G12.389}}."
+]
+],
+"G12.674": [
+[
+"Sines of a circle whose diameter is the square of the previous one",
+"The radius is squared each time, not the diameter."
+]
+],
+"G12.847": [
+[
+"Twice that plus 1 is the sum of the squares",
+"Twice the product is meant, 1,441,200, not twice the square just named."
+]
+],
+"G16.45": [
+[
+"equal to the sum of the squares of the shorter shadow and the gnomon",
+"The square root of this sum is meant."
+]
+],
+"G16.182": [
+[
+"it has five sides",
+"Counted along its edge it has six."
+]
+],
+"G17.292": [
+[
+"by the square of the Sine and the arc",
+"By their sum, as the sentence before says."
+]
+],
+"G17.317": [
+[
+"that is a little larger than the cube",
+"What is a little larger than the cube is the numerator of the rule that follows, \\(n(n+1)(n+2)\\). The sum is a sixth of it."
+]
+],
+"G24.31": [
+[
+"plus the difference",
+"The square of the difference is meant, as in {{G24.20}}."
+]
+],
+"G32.417": [
+[
+"129 is left",
+"149 is left: twice 129 less 109. The same slip comes again two sentences later."
+]
+],
+"L28.44": [
+[
+"of half the day circle",
+"Of the whole day circle, as the next sentence says."
+]
+],
+"L31.52": [
+[
+"equinoctial Sine times the Sine of the colatitude",
+"The equinoctial shadow is meant, the base of the small triangle."
+]
+],
+"L39.24": [
+[
+"from the Earth’s radius",
+"From the diameter: twice the arrow is as much as the distance falls short of it."
+]
+],
+"L47.349": [
+[
+"Subtract 4 from Venus’s revolutions",
+"Jupiter is meant, as the verse says. The midnight system counts 364,220 revolutions of Jupiter in a yuga, the sunrise system 364,224."
+]
+],
+"G32.227": [
+[
+"427",
+"In words, the last digits first: *bha*, the asterisms, 27; *veda*, the Vedas, 4. And 576 less 149 is 427."
+]
+],
+"L47.132": [
+[
+"year 237",
+"In letters, the last digits first: *sa* 7, *dgu* 3, *rau* 2. In 237 years Jupiter goes round 20 times."
+]
+],
+"L47.165": [
+[
+"the turning points",
+"The turning points of the anomaly, at 90 and 270 degrees, are the ends of the odd quadrants. The junctions of its two halves, at 0 and 180 degrees, are the ends of the even ones."
+]
+],
+"L47.196": [
+[
+"the 358th full moon",
+"In letters, the last digits first: *hi* 8, *ma* 5, *gau* 3. Today these 358 months, nearly 29 years, are called the inex."
+]
+],
+"L47.197": [
+[
+"10,572",
+"In letters, the last digits first: *pra* 2, *tha* 7, *maṃ* 5, *jñe* 0, *yo* 1. By today’s values the 358 months have 10,571.95 days: just 3 nāḍikās less."
+]
+],
+"L47.205": [
+[
+"one of them once",
+"In a cycle of 3,263 months the full moon moves 2 1/8° away from the node, and each of the seven kinds is about 4° wide. So six come twice and one once, 13 in all."
+]
+],
+"L47.206": [
+[
+"about 100 times",
+"In 358 months the full moon moves 0.04° away from the node, and each of the seven kinds is about 4° wide."
+]
+],
+"L47.407": [
+[
+"On day 1,652,000",
+"The print has शशि, 1, where Parameśvara’s own book has खख, 0 and 0 (*Siddhāntadīpikā*, Madras 1957, p. 330); with it the number has only six digits. On that morning, 23 January 1422, the Sun was partly eclipsed. At the greatest bite it stood 11 degrees high, and a shadow was as long as he says in the next verse."
+]
+],
+"L47.428": [
+[
+"the northern part",
+"By today’s calculation the Moon covered the Sun entirely between the Nilā and Gokarṇa. South of that line a thin southern rim stayed in sight, north of it a northern one."
+]
+]
+}

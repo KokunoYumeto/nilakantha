@@ -1,0 +1,378 @@
+Translate these passages from an old Sanskrit book of mathematics and astronomy into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the commentary on the Āryabhaṭīya by Nīlakaṇṭha of Kerala, who had pressed the soma, written in the early sixteenth century, when he was an old man. A thousand years before, Āryabhaṭa had put mathematics and astronomy into 108 short verses. Nīlakaṇṭha had learned the science from Dāmodara, the son of that Parameśvara who tested eclipses and meetings of planets with instruments for fifty-five years. He explains three chapters: mathematics, the reckoning of time with the motion of the planets, and the sphere. What he wants is that the reader sees why every rule is right. He cuts figures apart and lays the pieces together again, piles up series like bricks, builds the sphere from hoops and strings, says what has to be looked at in the sky, because old numbers drift away from it, and what later generations will have to test again. He writes as he taught, in talk: he says something, somebody objects, he answers; "Why?" "How then?" "True, but ..."; he takes up the words of the verse and says what each is there for. He is at home in grammar, logic and the reading of the Veda, and he quotes with pleasure, among others Mādhava of Saṅgamagrāma, many of whose verses are known only through this book. The text is that of the prints of Trivandrum (1930, 1931, 1957).
+
+THE GLOSSARY
+What the words say, in Sanskrit: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+ज्या; चाप; शर; कोटि
+  लस्तकस्तु धनुर्मध्यं मोर्वी ज्या शिञ्जिनी गुणः (अमरकोशः 2)
+  कोटिरस्याटनी (अमरकोशः 2, धनुषः)
+
+न्याय; युक्ति; उपपत्ति; वासना
+  प्रमाणैरर्थपरीक्षणं न्यायः (वात्स्यायनः, न्यायभाष्यम् 1.1.1)
+  अयं न विप्रतिपत्तियोग्यः, स्वसंवेद्यत्वाद् युक्तीनाम् । (नीलकण्ठः, L47.2)
+  अतोऽर्थात्मना सदा सत्यमेवेदं न्यायानां कदाचिदप्यबाध्यत्वात् । (नीलकण्ठः, L49.7)
+
+अनुमान; लिङ्ग; व्याप्ति
+  यत्र यत्र धूमस्तत्राग्निरिति साहचर्यनियमो व्याप्तिः (अन्नम्भट्टः, तर्कसङ्ग्रहः)
+  यथाद्य गणकैः तिथ्यादयोऽनुमीयन्ते, एवं कालान्तरेऽपि तत्तत्कालभवास्तिथ्यादयो ग्रहभैर्लिङ्गभूतैर्नक्षत्रराश्युपलक्षिते ज्योतिश्चक्रेऽनुमेयाः । (नीलकण्ठः, K09.6)
+
+आप्त
+  आप्तः खलु साक्षात्कृतधर्मा यथादृष्टस्यार्थस्य चिख्यापयिषया प्रयुक्त उपदेष्टा (वात्स्यायनः, न्यायभाष्यम् 1.1.7)
+  ऋष्यार्यम्लेच्छानां समानं लक्षणम् (तत्रैव)
+
+सम्प्रदाय; संवाद
+  ततो निश्चितान्वयस्य परस्मै गणितलिङ्गोपदेशः, ततस्तस्याप्तोपदेशावगतान्वयस्यानुमानं संवादः परस्मै चोपदेश इति संप्रदायाविच्छेदात् प्रामाण्यम् । (नीलकण्ठः, G28.8)
+  आम्नायः संप्रदायः (अमरकोशः 3)
+
+अर्थवाद; अन्यपर
+  स्तुतिशब्दाः स्तुवन्तः क्रियां प्ररोचयमाणा अनुष्ठातॄणामुपकरिष्यन्ति क्रियायाः (शबरः, मीमांसाभाष्यम् 1.2.7)
+  भट्टकुमारेण प्रभाकरेण चार्थवादानामन्यपरत्वाद् यथाश्रुतार्थे प्रामाण्याभाव एवाङ्गीक्रियते, नैवमस्माभिः । (नीलकण्ठः, L11.35)
+
+अतिदेश
+  अतिदेशो नाम ये परत्र विहिता धर्मास्तमतीत्यान्यत्र तेषां देशः । यथा देवदत्तस्य भोजनविधिं कृत्वा (शबरः, मीमांसाभाष्यम् 7.1.12)
+  तमेव विधिं यज्ञदत्तेऽतिदिशति, देवदत्तवद्यज्ञदत्तो भोजयितव्य इति (तत्रैव)
+
+लोक; वृद्धव्यवहार
+  लोक्येते यत्र शब्दार्थौ लोकस्तेन स उच्यते । (नीलकण्ठः, L47.38)
+  वृद्धव्यवहारे तु गामानयेत्यादिवाक्यप्रयोगानन्तरं शिष्यादिभिः क्रियमाणं गवानयनादिकं दृष्ट्वैव बालैः शब्दार्थसम्बन्धोऽवगन्तुं शक्यः । (नीलकण्ठः, L47.41)
+
+अधः; गुरुद्रव्य
+  गुरुद्रव्यपतनं ह्यधोदिशो लक्षणम् । (नीलकण्ठः, G13.53)
+  यतो जगदण्डमध्य एव सर्वेषां द्रव्याणां पिपतिषा ततो भूम्यवयवाश्च सर्वेऽप्यहमहमिकया तत्र पतन्तः परस्परं प्रतिबद्धत्वात् तामेव गोलाकारां पिण्डीकुर्वन्ति । (नीलकण्ठः, G13.56)
+
+मेधी
+  पुंसि मेधिः खले दारु न्यस्तं यत्पशुबन्धने (अमरकोशः 2)
+  मेधी इव स्थिता (सोमेश्वरः, आर्यभटीयभाष्यम् 3.15)
+
+प्रवह
+  सर्वाणि वस्तूनि भ्रामयन्नेव वहति इति प्रवहस्कन्धगतानां वस्तूनां भ्रमः, कदाचिदपि न विश्रान्तिरिति तद्वहनस्य प्रकर्षात् प्रवहशब्दवाच्यत्वम् । (नीलकण्ठः, K07.50)
+
+नरक; बडवामुख
+  नरकं न्यरकं नीचैर्गमनम् (यास्कः, निरुक्तम् 1.11)
+  स्वःस्थाः सुरा नरकस्था असुराश्च परस्परमध एव स्थिताः, घनभूमध्यादेवोर्ध्वदिशः प्रवृत्तेः । (नीलकण्ठः, L12.6)
+
+देव; असुर
+  शुक्रशिष्या दितिसुताः पूर्वदेवाः सुरद्विषः (अमरकोशः 1, असुराः)
+
+तमः; ग्रहण
+  छादयति शशी सूर्यम्, शशिनं महती च भूच्छाया (आर्यभटीयम् 4.37)
+  छायायास्तमस्त्वं लोके प्रसिद्धमेवेति हिशब्देन द्योतितम् । (नीलकण्ठः, L37.16)
+
+मति
+  मतिगुणम्, स्वबुद्धिगुणमिति अर्थः (भास्करः, आर्यभटीयभाष्यम् 2.32)
+  यत् पुनर्मतिगुणमधिकाग्रभागहारशिष्टं तदग्रान्तरे अग्रयोरुभयोरन्तरे क्षिप्त्वाप्यूनाग्रभागहारेण हृते यथा शेषस्य शून्यता स्यात् तथा हरणं यया संख्ययाधिकाग्रभागहारशेषे गुणिते भवति सैव संख्या मतिशब्देनोच्यते । (नीलकण्ठः, G32.27)
+
+दैवज्ञ; सांवत्सर; नक्षत्रसूचक
+  सांवत्सरो ज्यौतिषिको दैवज्ञगणकावपि (अमरकोशः 2)
+  अविदित्वैव यः शास्त्रं दैवज्ञत्वं प्रपद्यते । स पङ्क्तिदूषकः पापो ज्ञेयो नक्षत्रसूचकः ॥ (नीलकण्ठः, L48.27)
+
+सोमसुत्वन्
+  सुत्वा त्वभिषवे कृते (अमरकोशः 2)
+
+द्विज; द्विजाति
+  मातुरग्रेऽधिजननं द्वितीयं मौञ्जिबन्धने (मनुस्मृतिः 2.169)
+
+मङ्गल
+  मङ्गलादीनि मङ्गलमध्यानि मङ्गलान्तानि हि शास्त्राणि प्रथन्ते वीरपुरुषाणि च भवन्ति आयुष्मत्पुरुषाणि च (पतञ्जलिः, महाभाष्यम् 1.3.1)
+
+प्रतिकञ्चुक
+  अस्य प्रतिकञ्चुकं प्रतिबिम्बं यः करोति (सोमेश्वरः, आर्यभटीयभाष्यम् 4.50)
+
+TECHNICAL WORDS
+The English that our edition uses for them, in this book from beginning to end.
+-- The talk
+ननु -> But ...?   (An objection from somebody who listens.)
+सत्यम्; मैवम्; नैष दोषः -> True.; No.; There is nothing wrong with that.
+उच्यते -> Here is the answer.   (Or: I will tell you. Vary it as the talk runs, or leave it to the answer itself where that is clear.)
+कुतः; कथम्; कथं पुनः -> Why?; How?; How then?
+तद्यथा; तथाहि; किञ्च; यद्वा, अथवा; इतरथा, अन्यथा -> like this; for, you see; besides; or else; otherwise
+इत्यर्थः; इति भावः; एतदुक्तं भवति -> that is what it means; that is the idea; what this says is
+अत आह; अतएवाह -> and so he says; that is why he says   (He is Āryabhaṭa, or whoever is quoted.)
+द्योत्यते; सूचितम् -> shows; is hinted at
+-- The book
+सूत्र -> sūtra   (A teaching in its shortest form, here a verse of Āryabhaṭa. In a figure सूत्र is a string or a line.)
+पाद -> chapter   (गणितपादः the chapter on mathematics, कालक्रियापादः the chapter on the reckoning of time, गोलपादः the chapter on the sphere, गीतिकापादः the chapter in gītikā verses. Otherwise पाद is a quarter, of a verse or of a circle.)
+शास्त्र; सिद्धान्त; तन्त्र; करण -> science, treatise; siddhānta; treatise; handbook   (शास्त्र is a body of teaching. करण is also the half of a lunar day.)
+आचार्य -> the master   (Without a name: Āryabhaṭa.)
+गणित; ग्रहगणित; लौकिकगणित -> mathematics, calculation; the calculation of the planets; everyday mathematics
+गोलविद्; युक्तिविद्; न्यायविद् -> one who knows the sphere; one who knows the reasons; one who knows the principles
+ब्रह्मन्; परं ब्रह्म; स्वयम्भू -> Brahmā; the highest Brahman; the Self-born
+सत्या देवता -> the truest divinity   (In the verse with which Āryabhaṭa begins his first chapter.)
+देवता; देव, अमर, सुर; असुर; पितृ; ऋषि, मुनि -> divinity; the shining ones; the elder ones; the ancestors; sage   (The Sanskrit word in the notes (kind: term) at its first place.)
+प्रसाद -> kindness   (Of a divinity: what it gives because it is well disposed.)
+नरक; स्वर् -> the world below; the bright world above   (Never hell or heaven.)
+श्रुति; स्मृति; आगम; मीमांसा -> the Veda; the remembered teachings; tradition; Mīmāṃsā   (In a figure श्रुति is the hypotenuse.)
+सुकृत; पाप -> the good that somebody has done; the bad
+वेदाङ्ग; विद्यास्थान; द्विज -> limb of the Veda; branch of knowledge; twice-born
+जगदण्ड; ब्रह्माण्ड -> the cosmic egg; Brahmā's egg   (The world with its shell.)
+योजन; अङ्गुल -> yojana; fingerbreadth   (Measures of length.)
+-- Reasoning
+युक्ति -> reason, reasoning   (Why a rule is right.)
+उपपत्ति; वासना -> proof
+न्याय -> principle   (त्रैराशिकन्याय the principle of the rule of three, भुजाकोटिकर्णन्याय the principle of base, upright and hypotenuse.)
+प्रमाण; प्रत्यक्ष; अनुमान; आप्त -> means of knowledge; perception, what one sees; inference; somebody whose word can be relied on   (In the rule of three प्रमाण is the measure.)
+लिङ्ग; व्याप्ति -> sign; invariable connection
+अर्थवाद; अन्यपर -> words of praise; meant for something else
+अतिदेश; उपलक्षण -> is carried over; stands for others of its kind as well
+अनवस्था; चक्रक -> a regress without end; going round in a circle
+परीक्षा; परीक्ष्य -> testing; by testing   (By looking at the sky, often with an instrument.)
+दृक्; दृक्संवाद, दृक्साम्य; संवाद -> seeing, the eye; agreement with what one sees; agreement
+विप्रतिपत्ति, विसंवाद -> disagreement
+छेद्यक -> drawing   (A figure drawn to show something.)
+-- Numbers
+त्रैराशिक; प्रमाण, फल, इच्छा, इच्छाफल -> rule of three; the measure, the fruit, the wish, the fruit of the wish   (If the measure gives this fruit, what does the wish give? Elsewhere फल is the result.)
+गुण्य; गुणकार, गुणक; संवर्ग, घात, वध, हति, अभ्यास -> multiplicand; multiplier; product
+हार्य, भाज्य; हारक, हार, भागहार, भाजक; लब्ध, आप्त -> dividend; divisor; quotient
+वर्ग, कृति; मूल, पद; घन; घनमूल -> square; square root; cube; cube root
+ओज, विषम; युग्म, सम; वर्गस्थान, अवर्गस्थान -> odd; even; square place, non-square place   (Of the places of the digits.)
+करणी -> surd   (A number given by its square, because the root does not come out.)
+निरवयव; सावयव; निःशेष -> with nothing left over; with something left over; without remainder   (Literally without parts, with parts: whether a measure fits a whole number of times.)
+अंश; छेद; सवर्णन -> part, numerator; denominator; bringing to one kind   (To one denominator.)
+योग; अन्तर, विश्लेष, विशेष -> sum; difference
+धन; ऋण; क्षेप; संस्कार -> positive, added; negative, subtracted; additive; correction
+स्थूल, स्थौल्य; सूक्ष्म; आसन्न -> rough, roughness; exact; close   (आसन्न is what Āryabhaṭa says of his number for the circle.)
+विपरीतकर्म; परिकर्म -> working backwards; operation
+मूल; मूलफल; फल -> capital; interest on the capital; interest   (Only where he speaks of money.)
+-- Figures
+क्षेत्र; फल, क्षेत्रफल; घन; घनफल -> figure; area; solid; volume   (क्षेत्र beside काल, time, is space.)
+समवृत्त -> evenly round circle
+त्र्यश्र; जात्यत्र्यश्र; समचतुरश्र; आयतचतुरश्र; चतुरश्र -> triangle; right triangle; square; rectangle; quadrilateral   (चतुरश्र alone is often a square or a rectangle, as the place shows.)
+षडश्रि; द्वादशाश्रि -> pyramid with six edges; solid with twelve edges
+भूमि, भू; मुख; बाहु, भुजा; पार्श्व -> ground; face; side; side   (A triangle or a quadrilateral stands on its ground; the face is the side opposite.)
+भुजा, दोः; कोटि; कर्ण, श्रुति -> base; upright; hypotenuse   (Of a right triangle: base and upright are the two sides at the right angle, however they lie. कर्ण in a quadrilateral is the diagonal.)
+लम्ब, अवलम्बक -> perpendicular; plumb line   (Plumb line where a weight hangs on a string.)
+आयाम; विस्तार; उत्सेध -> length; width; height
+केन्द्र; परिधि, परिणाह; व्यास, विष्कम्भ; व्यासार्ध -> center; circumference; diameter; radius
+सम्पात, पात -> crossing   (Where lines or circles meet.)
+तुल्यस्वभाव; तुल्याकार -> of the same nature; of the same shape   (He explains himself what he means; today we say similar.)
+व्यस्तदिक्क; तिर्यक्, तिरश्चीन; समतिरश्चीन -> at right angles; slanting, across; straight across
+विप्रकर्ष; अन्तराल, विवर -> distance; the space between
+अधः; ऊर्ध्वम् -> down, below; up, above
+शलाका; बिन्दु; कर्कट; मत्स्य -> rod; point; compasses; fish   (The fish is the lens between two circles.)
+-- Bow and string
+चाप, धनुः -> arc   (Bow where he explains the words.)
+ज्या, जीवा, गुण, मौर्वी, ज्यार्ध, अर्धज्या -> Sine   (With a capital, because it is a length: half the string of the double arc. Where he explains the words, say string and half string.)
+समस्तज्या -> full chord
+खण्डज्या, ज्याखण्ड; पिण्डज्या -> Sine difference; tabular Sine
+कोटिज्या; शर, बाण; उत्क्रमज्या -> Cosine; arrow; Versed Sine   (The arrow stands between the middle of the string and the bow.)
+त्रिज्या -> Radius   (With a capital: the Sine of three signs, 3438 minutes.)
+चापीकरण -> turning a Sine into its arc
+-- Series and the grinding
+श्रेढी; गच्छ, पद; आदि, मुख; चय, उत्तर; अन्त्यधन; मध्यधन; सर्वधन -> series; number of terms; first term; common difference; last term; middle term; sum of all terms
+चितिघन; वर्गचितिघन; घनचितिघन; चितिवर्ग -> the pile; the pile of squares; the pile of cubes; the square of the pile   (चिति is a pile of bricks in layers. The word चितिवर्ग means the square of 1 + 2 + 3 + ...)
+कुट्टाकार; अग्र; अधिकाग्र, ऊनाग्र -> the grinding; remainder; the greater remainder, the smaller remainder   (Note at its first place: usually called pulverizer, after Colebrooke, 1817.)
+अपवर्तन; दृढ -> reduction; reduced   (दृढ is firm: nothing divides both any more.)
+मति; वल्ली -> the number thought of; creeper   (The creeper is the column of quotients, one hanging below the other.)
+-- Time
+सौर; चान्द्र; सावन; आर्क्ष, नाक्षत्र -> solar; lunar; civil; sidereal
+तिथि; पर्वन्; अधिमास; अवम, ऊनरात्र, तिथिप्रलय -> lunar day; new or full moon; intercalary month; omitted lunar day
+नाडिका, घटिका; विनाडिका; प्राण, असु -> nāḍikā, ghaṭikā; vināḍikā; breath   (A 60th of a day, a 60th of that, a sixth of that. In the time of one breath the sky turns by one minute of arc.)
+अहर्गण, द्युगण; भगण; युग; कल्प; मन्वन्तर -> number of days elapsed; revolution; yuga; kalpa; age of a Manu
+शाक, शकाब्द; ध्रुवक -> Śaka year; epoch constant   (Śaka years are counted from 78 CE. The epoch constant is the position on the day from which one calculates.)
+अयन; अयनचलन; विषुवत् -> half of the year, solstice; shift of the solstices; equinox
+प्रतिपत्ति, छेद -> beginning, end   (Of a lunar day and the like.)
+-- The sphere
+गोल; भूगोल; भगोल; खगोल; वायुगोल; दृग्गोल -> sphere; globe of the Earth; sphere of the stars; sphere of the sky; sphere of the wind; sphere of the observer
+ज्योतिश्चक्र, भचक्र; भपञ्जर -> circle of the stars; cage of the stars
+प्रवह -> Pravaha   (The wind that carries the stars round.)
+घटिकामण्डल, विषुवन्मण्डल; अपक्रममण्डल, अपमण्डल; विक्षेपमण्डल -> equator; ecliptic; inclined circle   (The inclined circle is the path of the Moon or of a planet.)
+क्षितिज; उन्मण्डल; सममण्डल; दक्षिणोत्तरमण्डल; दृङ्मण्डल; स्वाहोरात्र -> horizon; six o'clock circle; prime vertical; meridian; vertical circle; day circle
+स्वस्तिक -> cross   (The point where great circles cross on the sphere. The Sanskrit word in the notes at its first place.)
+खमध्य; ध्रुव; राशिकूट -> zenith; pole; pole of the ecliptic   (At the राशिकूट the twelve signs come together.)
+राशि; भाग, अंश; कला, लिप्ता; विकला; तत्परा -> sign; degree; minute; second; third   (With numbers राशि is a number or a quantity.)
+अपक्रम, क्रान्ति; विक्षेप; अक्ष; लम्बक -> declination; latitude; geographical latitude; colatitude
+द्युज्या; क्षितिज्या; चर; अर्काग्रा -> day radius; Earth Sine; ascensional difference; Sine of the amplitude
+शङ्कु; छाया; दृग्ज्या; शङ्क्वग्र -> gnomon, Sine of the altitude; shadow; Sine of the zenith distance; base of the gnomon
+लग्न; मध्यलग्न; दृक्क्षेपलग्न -> ascendant; the point of the ecliptic on the meridian; the highest point of the ecliptic
+दृक्क्षेप; दृग्गति -> dṛkkṣepa; dṛggati   (They stay. दृक्क्षेप: how far the ecliptic stands from the zenith; दृग्गति belongs to it as the upright to the base.)
+मध्यज्या; उदयज्या -> middle Sine; rising Sine
+लम्बन; नति -> parallax in longitude; parallax in latitude
+वलन; आक्ष; आयन; दृक्कर्म -> deflection; from the geographical latitude; from the solstices; correction for the observer
+-- The circles of the planets
+ग्रह; ताराग्रह; नक्षत्र, भ -> planet; star-planet; star, asterism   (Sun and Moon are planets too; the five others are the star-planets.)
+मध्यम; स्फुट; स्फुटमध्यम -> mean, mean planet; true, true planet; true mean planet   (मध्य alone often means the same. The true mean planet is corrected for the slow apogee only.)
+मन्दोच्च; शीघ्रोच्च; उच्च; नीच; पात -> slow apogee; fast apogee; apogee; perigee; node   (उच्च is high and नीच low; say so where he explains the words.)
+कक्ष्या; कक्ष्यामण्डल; प्रतिमण्डल; उच्चनीचवृत्त -> orbit; orbit circle; eccentric circle; circle of high and low   (The orbit circle has its center in the center of the Earth. The circle of high and low is what is called epicycle today.)
+मन्दवृत्त; शीघ्रवृत्त; कर्णवृत्त -> slow circle; fast circle; circle of the hypotenuse
+केन्द्र; भुजाफल, दोःफल; कोटिफल; अन्त्यफल; पद -> anomaly; base result; upright result; greatest result; quadrant
+विपरीतकर्ण; अविशेष; सकृत् -> inverse hypotenuse; repeating until nothing changes; in one step
+गति, भुक्ति, भोग; वक्र; अनुलोम; प्रतिलोम -> motion, daily motion; retrograde; forwards; backwards
+-- Eclipses and the Moon
+ग्रहण; ग्राह्य, छाद्य; ग्राहक, छादक; ग्रास -> eclipse; the one that is seized, covered; the one that seizes, covers; the bite
+स्पर्श; मोक्ष; स्थित्यर्ध; विमर्दार्ध -> the touch; the release; half the duration; half the totality
+बिम्ब; तमः, भूच्छाया; सित; शृङ्गोन्नति -> disk; the darkness, the shadow of the Earth; the bright part; elevation of the horn
+ग्रहयोग; भेद -> meeting of planets; one covering the other
+
+Titles: आर्यभटीय: Āryabhaṭīya; सूर्यसिद्धान्त: Sūryasiddhānta; महाभास्करीय, लघुभास्करीय: Mahābhāskarīya, Laghubhāskarīya (of the older Bhāskara, 7th century); सिद्धान्तशेखर: Siddhāntaśekhara (of Śrīpati); सिद्धान्तशिरोमणि, लीलावती: Siddhāntaśiromaṇi, Līlāvatī (of the younger Bhāskara, 12th century); मानस: Mānasa (the Laghumānasa of Mañjula); बृहत्संहिता, पञ्चसिद्धान्तिका: Bṛhatsaṃhitā, Pañcasiddhāntikā (of Varāhamihira); तन्त्रसङ्ग्रह: Tantrasaṅgraha (his own); गोलदीपिका, दृग्गणित: Goladīpikā, Dṛggaṇita (of Parameśvara)
+
+ĀRYABHAṬA'S VERSES IN OUR ENGLISH
+Where a verse stands in the text, write it as it stands here, and where he quotes words from it or explains them, use the words that stand here. If his explanation shows that a verse has to be said differently, say it differently and enter it in the notes as term.
+G01.7  Having bowed to Brahman, to the Earth, the Moon, Mercury, Venus, the Sun, Mars, Jupiter, Saturn, and the hosts of the stars, Āryabhaṭa tells here the knowledge that is honored in Kusumapura.
+G02.5  One, ten, a hundred, a thousand, an ayuta, a niyuta, a prayuta, a koṭi, an arbuda, a vṛnda: from place to place it is ten times as much.
+G03.3  A square is a figure with four equal sides, and so is its area. It is the product of two equal quantities.
+G03.18  The product of three equal quantities is a cube. So is the solid with twelve edges.
+G04.9  When the square has been subtracted from the square place, always divide the non-square place by twice the square root. The quotient is the root in the next place.
+G05.2  Divide the second non-cube place by three times the square of the cube root. Subtract the square of the quotient, multiplied by three and by what came before, from the first non-cube place, and its cube from the cube place.
+G06.2  The area of a triangle is the product of the upright that its two halves share and half its side. Half the product of this and the upright that rises from it is the solid with six edges.
+G07.2  Half the circumference of an evenly round circle, multiplied by half the diameter, is the area of the circle. Multiplied by its own root, this is the volume of the solid sphere, with nothing left over.
+G08.2  Multiply the two sides by the length and divide by their sum: these are its lines to the crossing. The length multiplied by half the sum of the widths is to be known as the area of the figure.
+G09.2  In all figures, work out the two sides. The area is their product.
+G09.5  The chord of a sixth of the circumference is equal to half the diameter.
+G10.2  Four more than 100, times 8, and 62,000 as well: that is close to the circumference of a circle with the diameter 20,000.
+G11.2  Cut up a quarter of the circumference of an evenly round circle with triangles and quadrilaterals. That gives, on half the diameter, the Sines of equal arcs, as many as you want.
+G12.4  The second Sine, cut down, falls short of the first, the Sine that is as long as its arc, by a certain number. The others fall short by that same number of the parts that division by the first Sine gives.
+G13.2  The circle is made by turning, the triangle by its hypotenuse and the quadrilateral by its diagonals, level ground by water, and down and up by the plumb line alone.
+G14.2  Add the square of the gnomon's measure to the square of its shadow. The square root of the sum is the radius of its own circle.
+G15.3  Multiply the distance between the gnomon and the base by the gnomon and divide by the difference between the gnomon and the base. What comes out is to be known as the gnomon's shadow, from its own foot.
+G16.2  Multiply the distance between the tips of the shadows by the shadow and divide by the difference: that is the upright. The upright, multiplied by the gnomon and divided by the shadow, is the base.
+G16.3  The square of the base plus the square of the upright is the square of the hypotenuse.
+G17.9  In a circle, the product of the arrows of the two arcs is the square of the half chord.
+G17.350  Multiply the distance between the gnomon and the base by the gnomon and divide by the difference between the gnomon and the base. What comes out is to be known as the gnomon's shadow, from its own foot.
+G17.415  Multiply the distance between the tips of the shadows by the shadow and divide by the difference: that is the upright. The upright, multiplied by the gnomon and divided by the shadow, is the base.
+G17.570  In a circle, the product of the arrows of the two arcs is the square of the half chord.
+G18.2  Subtract the bite from each of the two circles, multiply by the bite, and divide each by the sum of the two without the bite. What comes out are the arrows at the crossing, each belonging to the other circle.
+G19.1  Take the number of terms you want, subtract 1, halve it, add the terms that come before, multiply by the common difference, and add the first term: that is the middle term. Multiplied by the number you want, it is the sum you want. Or else add the first and the last and multiply by half the number of terms.
+G20.2  Multiply the sum by 8 and by the common difference, and add the square of the difference between twice the first term and the common difference. Take the root, subtract twice the first term, divide by the common difference, add 1, and halve it: that is the number of terms.
+G21.2  For a pile that begins with 1 and grows by 1, multiply three numbers, the first the number of terms and each 1 more than the one before. A sixth of the product is the pile. Or subtract from the cube of the number of terms plus 1 its root, and take a sixth of that.
+G22.2  Multiply together the number of terms plus 1, this with the number of terms added, and the number of terms. A sixth of the product is the pile of squares. And the square of the pile is the pile of cubes.
+G23.2  From the square of the sum subtract the sum of the squares. Half of what is left is the product of the two factors.
+G24.2  Multiply the product by the square of 2, add the square of the difference between the two, and take the root. Add the difference, subtract the difference, and halve: those are the two factors.
+G25.2  Take the interest on the capital together with the interest on this interest, multiply by the time and by the capital, add the square of half the capital, and take the root. Subtract half the capital and divide by the time: that is the interest on the capital.
+G26.2  In the rule of three, multiply the fruit by the wish and divide what you get by the measure. That is the fruit of the wish.
+G27.2  The denominators of the multipliers and the divisor multiply crosswise. Numbers multiplied, together with their own denominators, by each other's denominators are of one kind.
+G28.3  When you work backwards, multipliers become divisors and divisors multipliers, what is added is subtracted, and what is subtracted is added.
+G29.2  Add up, one after the other, the sums from which one quantity at a time is missing, and divide by the number of terms less 1. That is the sum of them all.
+G30.6  Divide the difference between the coins of two people by the difference between their beads. What comes out is the price of a bead, if what the two own is of equal worth.
+G31.3  When they go in opposite directions, divide the distance between them by the sum of their motions. When they go in the same direction, divide it by the difference of their motions. That is the time since the two met, or until they meet.
+G32.2  Divide the divisor with the greater remainder by the divisor with the smaller remainder. Divide what is left and the other by each other in turn. Multiply by the number thought of, and add this to the difference of the remainders.
+G32.3  Multiply the one below by the one above it and add the last. Divide by the divisor with the smaller remainder. Multiply what is left by the divisor with the greater remainder and add the greater remainder: that is the number that has the two divisors and the two remainders.
+K01.11  A year has 12 months. A month has 30 days, a day has 60 nāḍikās, and a nāḍikā has 60 vināḍikās.
+K01.12  A vināḍikā of the stars is 60 heavy syllables, or 6 breaths. So time is divided, and so is space, from the revolution on.
+K02.4  For any two of them, the difference between their revolutions is the number of times they meet in a yuga.
+K02.12  The revolutions of the Sun and of the Moon among the stars, added together, are the vyatīpātas.
+K03.4  The difference between the revolutions of a planet and those of its own apogee is the number of its turns on its circle of high and low.
+K03.16  The revolutions of Jupiter, multiplied by the signs, are the years of Jupiter, which begin with Āśvayuja.
+K04.2  The revolutions of the Sun are solar years. The meetings of the Sun and the Moon are lunar months. The meetings of the Sun and the Earth are civil days, and the turns of the stars are sidereal days.
+K05.2  The lunar months that a yuga has beyond its solar months are the intercalary months. The lunar days less the civil days are the omitted lunar days.
+K06.2  A year of the Sun is a year of human beings. Thirty of these are a year of the ancestors, and 12 years of the ancestors are what is called a divine year.
+K06.3  A thousand divine years, times 12, are the yuga that all the planets share. A thousand and eight of these yugas of the planets are a day of Brahmā.
+K07.2  The first half of a yuga is the rise, the half after it is the decline. In the middle of a yuga things are good, at the beginning and at the end they are bad, up to the Moon's apogee.
+K08.2  When 60 times 60 years had passed, and three quarters of the yuga, 23 years had passed here since my birth.
+K09.2  The yuga, the year, the month, and the day all began together, with the bright half of Caitra. This time, which has no beginning and no end, is inferred from the planets and the stars in space.
+K10.2  In 60 solar years the planets go through the circumference of the stars, and in a divine yuga through the circumference of the sky, all of them moving equally fast on their own orbits.
+K10.3  The Moon, the lowest of them all, goes round its small circle in a short time. Saturn, above them all, goes round its great circle in a long time.
+K10.4  On a small circle the signs are small, on a great circle they are great, and so are the degrees and the minutes. On their own orbits the divisions are the same.
+K10.5  Below the stars are Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon, and below these is the Earth, in the middle of space, like the stake on a threshing floor.
+K11.2  These seven, beginning with Saturn and each faster than the one before, are the lords of the hours. In the order of speed, every fourth of them is the lord of a day, beginning at sunrise.
+K12.2  All the planets go round on the eccentric circles of their orbits, each at its own pace, forwards from the slow apogee and backwards from the fast apogee.
+K12.3  Each of them has its own eccentric circle, as large as the orbit circle. The center of the eccentric circle lies away from the center of the solid Earth.
+K12.4  The distance between the eccentric circle and the Earth is the radius of the planet's own circle of high and low. On the circumference of the circle the planets go round with their mean motion.
+K12.5  A planet that is faster than its own apogee goes backwards on its own circle in the orbit. A planet that is slower goes round forwards on the circle.
+K12.6  From the slow apogee the circles go forwards, from the fast apogee they go backwards. The mean planet is in the middle of its own circle, which is fixed to the orbit circle.
+K13.2  From the slow apogee on it is subtracted, added, added, subtracted; from the fast apogee on it is the other way round. For Saturn, Jupiter, and Mars, half of what comes from the slow apogee is subtracted or added first.
+K13.3  For the slow planets, half of what comes from the slow and from the fast apogee is subtracted or added. By the slow apogee they are to be known as true mean planets, and by the fast apogee as true planets.
+K13.4  Half of what comes from the fast apogee is to be subtracted or added at the planet's own slow apogee. By the slow apogee so established Venus and Mercury become true mean planets, and then true.
+K13.5  The distance between the Earth and a star-planet is the product of its own hypotenuses, divided by half the diameter. The swing of the planet that there is on the orbit is the one on the slow circle of low and high.
+L01.19  From the beginning of Aries to the end of Virgo half of the ecliptic has turned off to the north, and from the beginning of Libra to the end of Pisces the other half has turned off just as far to the south.
+L02.5  The nodes of the star-planets and of the Moon move without end on the ecliptic, and so does the Sun. And half a circle from the Sun the shadow of the Earth moves on it.
+L03.3  From its node on the Moon goes to the north of the ecliptic, and to the south. So do Mars, Jupiter, and Saturn, and so do Mercury and Venus, by their fast apogees as well.
+L04.2  The Moon, when it has no latitude, can be seen when it stands 12 degrees from the Sun, Venus at 9 degrees, and from Venus on the others at 2 degrees more each, the finer they are.
+L05.4  Of the globes of the Earth, the planets, and the stars, one half is dark with its own shadow. The other half, the one that faces the Sun, shines, each according to what it is made of.
+L06.2  In the middle of the round cage of the stars, surrounded by the orbits, in the middle of space, is the globe of the Earth, made of earth, water, fire, and air, round on every side.
+L07.2  As the head of a kadamba flower is covered with blossoms all around, so the globe of the Earth is covered with all living things, those of the water and those of the land.
+L08.2  In a day of Brahmā the Earth grows by 1 yojana on top. In a night just as long the Earth, heaped up with soil, loses that again.
+L09.2  Somebody in a boat that goes forwards sees what does not move going backwards. In the same way the stars, going due west at Laṅkā, see what does not move.
+L10.2  To make things rise and set, the cage of the stars with the planets, driven on all the time by the wind Pravaha, turns, due west at Laṅkā.
+L11.2  Meru is only 1 yojana high. It gives light, the Himavat lies around it, it stands in the middle of the Nandana grove, it is made of jewels, and it is round on every side.
+L12.2  The bright world above and Meru are in the middle of the land, the world below and the Mare's Mouth are in the middle of the water. The shining ones and the elder ones each think, always, that the others are below them.
+L13.3  When the Sun rises at Laṅkā, it sets at Siddhapura. It is noon then at Yavakoṭi, and midnight in the land of Romaka.
+L14.3  Laṅkā lies a quarter of the Earth's circumference away from the middle of the land and from the middle of the water.
+L14.7  Ujjayinī lies due north of Laṅkā, at a fifteenth.
+L15.2  From level ground, half of the sphere of the stars is seen, less the radius of the Earth. The other half is hidden by the Earth, and it is larger by the radius of the Earth.
+L16.2  The shining ones, who live on Meru, see the northern half of the sphere of the stars going round from left to right. The departed, at the southern Mare's Mouth, see the other half going round from right to left.
+L17.2  The shining ones see the Sun up for half a solar year, and so do the departed. The ancestors, who live on the Moon, see it for half a lunar month, and people here for half a civil day.
+L18.2  One circle runs east and west, down and up, and one runs south and north. The horizon lies level at the sides, where the stars rise and set.
+L19.1  The circle that is fixed to the horizon in the east and in the west, and fixed at the two tips of the latitude, is the six o'clock circle, by which day and night shrink and grow.
+L20.2  One line runs from east to west, one from below to above, and one from south to north. They cross at the place where the observer stands.
+L21.2  The vertical circle runs above and below the observer and faces the planet. So does the dṛkkṣepa circle; its place is the eastern ascendant less three signs.
+L22.3  Make a sphere of wood, evenly round, equally heavy on all sides, and light. With mercury, oil, and water, and with your own wits, make it turn in step with time.
+L23.2  In the half shell of the sphere of the observer, measure off the half of the sphere of the stars by Sines. The equinoctial Sine is the base that comes from the latitude, and the colatitude is its upright.
+L24.2  Subtract the square of the declination you want from the square of half the diameter and take the root. That is the radius of its day circle, north or south of the equator.
+L25.11  Multiply the day radius at the solstice by the Sine you want and divide by the radius of its own day circle. What comes out are the eastward Sines of the risings at Laṅkā, from Aries on.
+L26.2  Multiply the Sine of the latitude by the declination you want and divide by the colatitude. That is the Earth Sine on its own day circle, the Sine by which day and night shrink and grow.
+L27.2  The first and the last quarter of the circle rise in a quarter of a day less half the ascensional difference, the other two in a quarter of a day plus as much, in order and in reverse order.
+L28.3  Multiply the Sine you want on its own day circle, taken from the horizon, by the colatitude and divide by half the diameter. That is the gnomon for what has passed of the day, or for what is left of it.
+L29.2  Multiply the gnomon you want by the equinoctial Sine and divide by its colatitude. That is the base of the Sun's gnomon, to the south of the line of setting and rising.
+L30.2  Multiply the Sine of the greatest declination by the Sine you want, and divide by the Sine of the colatitude. What comes out is the Sine of the Sun's amplitude on the horizon, in the east and in the west.
+L31.2  If it is less than the equinoctial Sine and lies north of the equator, multiply by the colatitude and divide by the equinoctial Sine. What comes out is the gnomon on the prime vertical.
+L32.2  The Sine of the degrees by which it has risen above the horizon is the greatest gnomon. The Sine of the degrees by which it has come down from the middle is the shadow of that same gnomon.
+L33.2  Multiply the middle Sine by the rising Sine and divide by half the diameter. The root of the difference between the square of this and the square of the middle Sine is its own dṛkkṣepa.
+L34.2  The root of the difference between the squares of the Sine of the zenith distance and of the dṛkkṣepa is its own dṛggati. Because of the Earth, the shift of sight is as much as the Earth's radius at the horizon, counted from the middle of the sky.
+L35.2  Multiply the Sine of the geographical latitude by the latitude and divide by the colatitude. When the Moon stands in the north, this is subtracted at rising and added at setting. When it stands in the south, it is added at rising and subtracted at setting.
+L36.2  Multiply the reversed Sine by the latitude and by the declination and divide by the square of half the diameter. When the Moon stands in the north, this is subtracted in the northward half of the year and added in the southward half. When it stands in the south, it is added in the first and subtracted in the second.
+L37.3  The Moon is water, the Sun is fire, the Earth is soil, and its shadow is that darkness. The Moon covers the Sun, and the great shadow of the Earth covers the Moon.
+L38.3  When the Moon, close to a node, enters the Sun at the true end of a lunar month, or the shadow of the Earth at the end of the half month, the middle of the eclipse comes later or earlier.
+L39.3  Multiply the distance between the Earth and the Sun by the Earth and divide by the difference between the Sun and the Earth. What comes out is the length of the shadow, from the diameter of the Earth's globe on.
+L39.4  Multiply the distance between the tip of the shadow and the Moon by the diameter of the Earth and divide by the shadow of the Earth. That is to be known as the diameter of the darkness.
+L40.2  From the square of half the sum of this and the Moon subtract the square of the Moon's latitude. The root of that is half the duration, to be known by the daily motions of the Moon and the Sun.
+L41.2  Take half of the darkness less the radius of the Moon, square it, subtract the square of the latitude, and take the root. That is half the totality.
+L42.2  Subtract the radius of the Moon from the radius of the darkness, and this from the latitude. What is left is the part of the Moon that the shadow of the Earth does not seize.
+L43.2  Subtract what you want from half the duration, square it, add the square of the latitude, and take the root. Subtract this from half the sum of the diameters. What is left is the bite at that moment.
+L44.4  The latitude, multiplied by the Sine counted from noon and divided by half the diameter, is the direction, from the south. And at the touch, with half the duration, there is that of the Sun and the Moon, from the solstice with three signs added.
+L45.2  At the beginning and at the end of an eclipse the Moon is smoky. In a partial eclipse it is black. When it is swallowed whole it is tawny, and in the middle of the darkness it is a dark copper red.
+L46.2  When the rims of the Sun and the Moon meet, an eighth of the Sun is not to be announced, because the Sun is so bright and the rim of the Moon so clear.
+L47.6  The Sun was established by the meeting of the Earth and the Sun, and the Moon by the meeting of the Sun and the Moon, and in the same way all the star-planets by the meetings of the Moon and the star-planets.
+L48.2  From the sea of true and false knowledge I have brought up, by the kindness of a divinity and in the boat of my own understanding, the finest jewel of true knowledge, which had sunk in it.
+L49.2  Its name is Āryabhaṭīya. It is the old teaching of the Self-born, and it is always true. Whoever makes a counterfeit of it loses the good they have done, and their life.
+
+Two examples. A grammarian is asked how we know that words, things, and the tie between them are there already (Patañjali, second century BCE):
+
+कथं पुनर्ज्ञायते सिद्धः शब्दोऽर्थः सम्बन्धश्चेति । लोकतः । यल्लोकेऽर्थमुपादाय शब्दान् प्रयुञ्जते । नैषां निर्वृत्तौ यत्नं कुर्वन्ति । ये पुनः कार्या भावा निर्वृत्तौ तावत् तेषां यत्नः क्रियते । तद्यथा । घटेन कार्यं करिष्यन् कुम्भकारकुलं गत्वाह कुरु घटं कार्यमनेन करिष्यामीति । न तद्वच्छब्दान् प्रयोक्ष्यमाणो वैयाकरणकुलं गत्वाह कुरु शब्दान् प्रयोक्ष्य इति । तावत्येवार्थमुपादाय शब्दान् प्रयुञ्जते ।
+
+But how do we know that words, things, and the tie between them are there already? From the way people live. People have something in mind, and they use words for it. They take no trouble to produce the words. With things that do have to be produced, somebody takes the trouble. Say a man has something to do that needs a pot. He goes to the potter's house and says, "Make me a pot, I have a use for it." Nobody who is about to use words goes to the grammarian's house and says, "Make me some words, I am about to use them." He has something in mind, he uses the words for it, and that is all.
+
+Bhāskara, who explained the same book in 629, on whether any stretch of a circle is as long as its string:
+
+वयं तु ब्रूमः । अस्ति काष्ठतुल्यज्येति । यदि काष्ठतुल्यज्या न स्यात् तदा समायामवनौ व्यवस्थानमेवायोगुडस्य न स्यात् । तेनानुमीमहे कश्चित् प्रदेशः सोऽस्ति येनासावयोगुडः समायामवनाववतिष्ठते । स च प्रदेशः परिधेः षण्णवत्यंशः ।
+
+But I say there is one. If no stretch of the circle were as long as its string, an iron ball could not come to rest on level ground at all. From this I infer that there is some spot by which the ball stands still on the level ground. And that spot is a ninety-sixth of the circumference.
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (सर्व every, all; केवल only; प्रायेण mostly; कदाचित् sometimes; शक्य can; अधिक greater; न्यून, ऊन smaller; तुल्य, सम equal; एव only, exactly, itself, or nothing at all where the English sentence has its stress already). A word that is plainly garbled in the print is translated as it was meant and entered in the notes as slip, with the right word. A wrong statement or a wrong number is translated as it stands and entered in the notes as slip. Where he says how to draw, build or calculate something, it is a plain instruction in English too. A proof keeps its pace: where he goes step by step, so does your English.
+Small numbers that only say how many there are stay words, up to ten: two sides, the three lines, half, a quarter. Numbers that are calculated with, and all from 11 up, stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up. Numbers that are said in words for things (विबुध 33, नेत्र 2, गज 8, read from the last digit to the first), in the letters of the kaṭapayādi, or in Āryabhaṭa's own syllables (मखि 225) stand in figures in your English.
+When he explains a word of a verse, the English word that stands in the verse goes into quotation marks. Where what he says holds only for the Sanskrit word itself, its grammar, its letters, the way a compound is taken apart, that word stands in Latin letters between asterisks, such as *tu*, with its English beside it where the reader needs it.
+Verses become plain prose. Short questions and answers stay short: this is a lesson, and one hears it.
+
+THE INPUT
+The commentary comes in passages. A passage is what he says on one verse of Āryabhaṭa, or on a few that belong together. Its sentences are numbered: [G10.5] is sentence 5 of passage 10 in the chapter on mathematics (G mathematics, K reckoning of time, L sphere). The sentences are cut at the strokes of the print, so one thought often runs over several of them, and a question of one word is a sentence too. [G10.2 ĀRYABHAṬA] is a verse of Āryabhaṭa, [G10.15 VERSE] a verse that is quoted; a stroke / divides its lines. ¶ stands where the print begins a paragraph; that is seldom, and the print often runs on for pages. What stands under BEFORE is only there for you to read.
+Round brackets come from the editors of the print: in (र्य?यु) the manuscripts have the first and the editors propose the second; what stands alone in brackets, such as (न), they have supplied. Take what makes sense, nearly always the second, and write no bracket.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[G10.1] the English of sentence 1
+[G10.2] the English of the verse
+[G10.3-9] the English of sentences 3 to 9, one paragraph on one line
+[H] a heading, where there is one
+[G10.10-14] the English of sentences 10 to 14
+... to the last sentence
+=====END=====
+=====NOTES=====
+G10.5<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+Every sentence belongs to exactly one line, in the order of the original, and the numbers run on without a gap. You decide where a paragraph ends: where a book of today would begin a new one, at a step of the thought, mostly after three to twelve sentences. Every verse has a line of its own, his and the quoted ones; the words that lead to it stand in the line before and end with a colon. A bare इति behind a quotation needs no English: it goes with the numbers of the line that follows, also when that is a verse, or, at the end, of the line before.
+[H] only in passages of more than 600 words: before the paragraph in which he turns to something new, three to eight plain words that say what comes now, one for every 400 to 900 words. These headings are ours and will be marked as ours; they are the only words that you add.
+<TAB> is one TAB character. The kind is one of:
+term (a technical word that is not in the lists above and whose English was a choice, or a word of religion, at its first occurrence);
+slip (a mistake of the print, of the pen or in a calculation: a wrong letter, number or reference; with what is meant; not where the brackets of the editors have the right reading already; what he holds about the world is no slip, also where we see it differently today);
+doubt (a place whose meaning you could not settle);
+number (for every number said in words for things, in letters or in syllables, once: the words, the figures, and as reason the value of every word or syllable; not for ordinary number words);
+source (whose verse or sentence is quoted where he does not say it, or where it stands in that work; only where you are certain);
+formula (for a rule, a theorem or a result of mathematics or astronomy beyond the verses of Āryabhaṭa that he states or proves, once, where a formula tells a reader of today more than his sentence does: under "what you wrote" its statement in the notation of today, in LaTeX between \( and \), one line long, with R for the Radius, and as reason in a few words what it is; none for small steps on the way and none for remarks about words, things or the sky).
+When there is nothing to note, the notes part holds only its two marker lines.
+
+Names stand in the form usual in English (Āryabhaṭa; Nīlakaṇṭha; Mādhava of Saṅgamagrāma; Parameśvara; Dāmodara; Śaṅkara, his brother; Nārāyaṇa; Bhāskara, with a note which of the two he means where you are certain; Govindasvāmin; Brahmagupta, whom he calls the son of Jiṣṇu; Varāhamihira; Śrīpati; Mañjula; Lāṭadeva; Garga; Vṛddhagarga; Parāśara; Vyāsa; Manu; Pāṇini; Piṅgala; Kumārila; Prabhākara). American spelling.

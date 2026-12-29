@@ -1,0 +1,247 @@
+Translate these passages from an old Sanskrit book of mathematics and astronomy into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the commentary on the Āryabhaṭīya by Nīlakaṇṭha of Kerala, who had pressed the soma, written in the early sixteenth century, when he was an old man. A thousand years before, Āryabhaṭa had put mathematics and astronomy into 108 short verses. Nīlakaṇṭha had learned the science from Dāmodara, the son of that Parameśvara who tested eclipses and meetings of planets with instruments for fifty-five years. He explains three chapters: mathematics, the reckoning of time with the motion of the planets, and the sphere. What he wants is that the reader sees why every rule is right. He cuts figures apart and lays the pieces together again, piles up series like bricks, builds the sphere from hoops and strings, says what has to be looked at in the sky, because old numbers drift away from it, and what later generations will have to test again. He writes as he taught, in talk: he says something, somebody objects, he answers; "Why?" "How then?" "True, but ..."; he takes up the words of the verse and says what each is there for. He is at home in grammar, logic and the reading of the Veda, and he quotes with pleasure, among others Mādhava of Saṅgamagrāma, many of whose verses are known only through this book. The text is that of the prints of Trivandrum (1930, 1931, 1957).
+
+THE GLOSSARY
+What the words say, in Sanskrit: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+ज्या; चाप; शर; कोटि
+  लस्तकस्तु धनुर्मध्यं मोर्वी ज्या शिञ्जिनी गुणः (अमरकोशः 2)
+  कोटिरस्याटनी (अमरकोशः 2, धनुषः)
+
+न्याय; युक्ति; उपपत्ति; वासना
+  प्रमाणैरर्थपरीक्षणं न्यायः (वात्स्यायनः, न्यायभाष्यम् 1.1.1)
+  अयं न विप्रतिपत्तियोग्यः, स्वसंवेद्यत्वाद् युक्तीनाम् । (नीलकण्ठः, L47.2)
+  अतोऽर्थात्मना सदा सत्यमेवेदं न्यायानां कदाचिदप्यबाध्यत्वात् । (नीलकण्ठः, L49.7)
+
+अनुमान; लिङ्ग; व्याप्ति
+  यत्र यत्र धूमस्तत्राग्निरिति साहचर्यनियमो व्याप्तिः (अन्नम्भट्टः, तर्कसङ्ग्रहः)
+  यथाद्य गणकैः तिथ्यादयोऽनुमीयन्ते, एवं कालान्तरेऽपि तत्तत्कालभवास्तिथ्यादयो ग्रहभैर्लिङ्गभूतैर्नक्षत्रराश्युपलक्षिते ज्योतिश्चक्रेऽनुमेयाः । (नीलकण्ठः, K09.6)
+
+आप्त
+  आप्तः खलु साक्षात्कृतधर्मा यथादृष्टस्यार्थस्य चिख्यापयिषया प्रयुक्त उपदेष्टा (वात्स्यायनः, न्यायभाष्यम् 1.1.7)
+  ऋष्यार्यम्लेच्छानां समानं लक्षणम् (तत्रैव)
+
+सम्प्रदाय; संवाद
+  ततो निश्चितान्वयस्य परस्मै गणितलिङ्गोपदेशः, ततस्तस्याप्तोपदेशावगतान्वयस्यानुमानं संवादः परस्मै चोपदेश इति संप्रदायाविच्छेदात् प्रामाण्यम् । (नीलकण्ठः, G28.8)
+  आम्नायः संप्रदायः (अमरकोशः 3)
+
+अर्थवाद; अन्यपर
+  स्तुतिशब्दाः स्तुवन्तः क्रियां प्ररोचयमाणा अनुष्ठातॄणामुपकरिष्यन्ति क्रियायाः (शबरः, मीमांसाभाष्यम् 1.2.7)
+  भट्टकुमारेण प्रभाकरेण चार्थवादानामन्यपरत्वाद् यथाश्रुतार्थे प्रामाण्याभाव एवाङ्गीक्रियते, नैवमस्माभिः । (नीलकण्ठः, L11.35)
+
+अतिदेश
+  अतिदेशो नाम ये परत्र विहिता धर्मास्तमतीत्यान्यत्र तेषां देशः । यथा देवदत्तस्य भोजनविधिं कृत्वा (शबरः, मीमांसाभाष्यम् 7.1.12)
+  तमेव विधिं यज्ञदत्तेऽतिदिशति, देवदत्तवद्यज्ञदत्तो भोजयितव्य इति (तत्रैव)
+
+लोक; वृद्धव्यवहार
+  लोक्येते यत्र शब्दार्थौ लोकस्तेन स उच्यते । (नीलकण्ठः, L47.38)
+  वृद्धव्यवहारे तु गामानयेत्यादिवाक्यप्रयोगानन्तरं शिष्यादिभिः क्रियमाणं गवानयनादिकं दृष्ट्वैव बालैः शब्दार्थसम्बन्धोऽवगन्तुं शक्यः । (नीलकण्ठः, L47.41)
+
+अधः; गुरुद्रव्य
+  गुरुद्रव्यपतनं ह्यधोदिशो लक्षणम् । (नीलकण्ठः, G13.53)
+  यतो जगदण्डमध्य एव सर्वेषां द्रव्याणां पिपतिषा ततो भूम्यवयवाश्च सर्वेऽप्यहमहमिकया तत्र पतन्तः परस्परं प्रतिबद्धत्वात् तामेव गोलाकारां पिण्डीकुर्वन्ति । (नीलकण्ठः, G13.56)
+
+मेधी
+  पुंसि मेधिः खले दारु न्यस्तं यत्पशुबन्धने (अमरकोशः 2)
+  मेधी इव स्थिता (सोमेश्वरः, आर्यभटीयभाष्यम् 3.15)
+
+प्रवह
+  सर्वाणि वस्तूनि भ्रामयन्नेव वहति इति प्रवहस्कन्धगतानां वस्तूनां भ्रमः, कदाचिदपि न विश्रान्तिरिति तद्वहनस्य प्रकर्षात् प्रवहशब्दवाच्यत्वम् । (नीलकण्ठः, K07.50)
+
+नरक; बडवामुख
+  नरकं न्यरकं नीचैर्गमनम् (यास्कः, निरुक्तम् 1.11)
+  स्वःस्थाः सुरा नरकस्था असुराश्च परस्परमध एव स्थिताः, घनभूमध्यादेवोर्ध्वदिशः प्रवृत्तेः । (नीलकण्ठः, L12.6)
+
+देव; असुर
+  शुक्रशिष्या दितिसुताः पूर्वदेवाः सुरद्विषः (अमरकोशः 1, असुराः)
+
+तमः; ग्रहण
+  छादयति शशी सूर्यम्, शशिनं महती च भूच्छाया (आर्यभटीयम् 4.37)
+  छायायास्तमस्त्वं लोके प्रसिद्धमेवेति हिशब्देन द्योतितम् । (नीलकण्ठः, L37.16)
+
+मति
+  मतिगुणम्, स्वबुद्धिगुणमिति अर्थः (भास्करः, आर्यभटीयभाष्यम् 2.32)
+  यत् पुनर्मतिगुणमधिकाग्रभागहारशिष्टं तदग्रान्तरे अग्रयोरुभयोरन्तरे क्षिप्त्वाप्यूनाग्रभागहारेण हृते यथा शेषस्य शून्यता स्यात् तथा हरणं यया संख्ययाधिकाग्रभागहारशेषे गुणिते भवति सैव संख्या मतिशब्देनोच्यते । (नीलकण्ठः, G32.27)
+
+दैवज्ञ; सांवत्सर; नक्षत्रसूचक
+  सांवत्सरो ज्यौतिषिको दैवज्ञगणकावपि (अमरकोशः 2)
+  अविदित्वैव यः शास्त्रं दैवज्ञत्वं प्रपद्यते । स पङ्क्तिदूषकः पापो ज्ञेयो नक्षत्रसूचकः ॥ (नीलकण्ठः, L48.27)
+
+सोमसुत्वन्
+  सुत्वा त्वभिषवे कृते (अमरकोशः 2)
+
+द्विज; द्विजाति
+  मातुरग्रेऽधिजननं द्वितीयं मौञ्जिबन्धने (मनुस्मृतिः 2.169)
+
+मङ्गल
+  मङ्गलादीनि मङ्गलमध्यानि मङ्गलान्तानि हि शास्त्राणि प्रथन्ते वीरपुरुषाणि च भवन्ति आयुष्मत्पुरुषाणि च (पतञ्जलिः, महाभाष्यम् 1.3.1)
+
+प्रतिकञ्चुक
+  अस्य प्रतिकञ्चुकं प्रतिबिम्बं यः करोति (सोमेश्वरः, आर्यभटीयभाष्यम् 4.50)
+
+TECHNICAL WORDS
+The English that our edition uses for them, in this book from beginning to end.
+-- The talk
+ननु -> But ...?   (An objection from somebody who listens.)
+सत्यम्; मैवम्; नैष दोषः -> True.; No.; There is nothing wrong with that.
+उच्यते -> Here is the answer.   (Or: I will tell you. Vary it as the talk runs, or leave it to the answer itself where that is clear.)
+कुतः; कथम्; कथं पुनः -> Why?; How?; How then?
+तद्यथा; तथाहि; किञ्च; यद्वा, अथवा; इतरथा, अन्यथा -> like this; for, you see; besides; or else; otherwise
+इत्यर्थः; इति भावः; एतदुक्तं भवति -> that is what it means; that is the idea; what this says is
+अत आह; अतएवाह -> and so he says; that is why he says   (He is Āryabhaṭa, or whoever is quoted.)
+द्योत्यते; सूचितम् -> shows; is hinted at
+-- The book
+सूत्र -> sūtra   (A teaching in its shortest form, here a verse of Āryabhaṭa. In a figure सूत्र is a string or a line.)
+पाद -> chapter   (गणितपादः the chapter on mathematics, कालक्रियापादः the chapter on the reckoning of time, गोलपादः the chapter on the sphere, गीतिकापादः the chapter in gītikā verses. Otherwise पाद is a quarter, of a verse or of a circle.)
+शास्त्र; सिद्धान्त; तन्त्र; करण -> science, treatise; siddhānta; treatise; handbook   (शास्त्र is a body of teaching. करण is also the half of a lunar day.)
+आचार्य -> the master   (Without a name: Āryabhaṭa.)
+गणित; ग्रहगणित; लौकिकगणित -> mathematics, calculation; the calculation of the planets; everyday mathematics
+गोलविद्; युक्तिविद्; न्यायविद् -> one who knows the sphere; one who knows the reasons; one who knows the principles
+ब्रह्मन्; परं ब्रह्म; स्वयम्भू -> Brahmā; the highest Brahman; the Self-born
+सत्या देवता -> the truest divinity   (In the verse with which Āryabhaṭa begins his first chapter.)
+देवता; देव, अमर, सुर; असुर; पितृ; ऋषि, मुनि -> divinity; the shining ones; the elder ones; the ancestors; sage   (The Sanskrit word in the notes (kind: term) at its first place.)
+प्रसाद -> kindness   (Of a divinity: what it gives because it is well disposed.)
+नरक; स्वर् -> the world below; the bright world above   (Never hell or heaven.)
+श्रुति; स्मृति; आगम; मीमांसा -> the Veda; the remembered teachings; tradition; Mīmāṃsā   (In a figure श्रुति is the hypotenuse.)
+सुकृत; पाप -> the good that somebody has done; the bad
+-- Reasoning
+युक्ति -> reason, reasoning   (Why a rule is right.)
+उपपत्ति; वासना -> proof
+न्याय -> principle   (त्रैराशिकन्याय the principle of the rule of three, भुजाकोटिकर्णन्याय the principle of base, upright and hypotenuse.)
+प्रमाण; प्रत्यक्ष; अनुमान; आप्तवाक्य -> means of knowledge; perception, what one sees; inference; the word of somebody who knows   (In the rule of three प्रमाण is the measure.)
+लिङ्ग; व्याप्ति -> sign; invariable connection
+अर्थवाद; अन्यपर -> words of praise; meant for something else
+अतिदेश; उपलक्षण -> is carried over; stands for others of its kind as well
+अनवस्था; चक्रक -> a regress without end; going round in a circle
+परीक्षा; परीक्ष्य -> testing; by testing   (By looking at the sky, often with an instrument.)
+दृक्; दृक्संवाद, दृक्साम्य; संवाद -> seeing, the eye; agreement with what one sees; agreement
+विप्रतिपत्ति, विसंवाद -> disagreement
+छेद्यक -> drawing   (A figure drawn to show something.)
+-- Numbers
+त्रैराशिक; प्रमाण, फल, इच्छा, इच्छाफल -> rule of three; the measure, the fruit, the wish, the fruit of the wish   (If the measure gives this fruit, what does the wish give? Elsewhere फल is the result.)
+गुण्य; गुणकार, गुणक; संवर्ग, घात, वध, आहति, अभ्यास -> multiplicand; multiplier; product
+हार्य, भाज्य; हारक, हार, भागहार, भाजक; लब्ध, आप्त -> dividend; divisor; quotient
+वर्ग, कृति; मूल, पद; घन; घनमूल -> square; square root; cube; cube root
+ओज, विषम; युग्म, सम; वर्गस्थान, अवर्गस्थान -> odd; even; square place, non-square place   (Of the places of the digits.)
+करणी -> surd   (A number given by its square, because the root does not come out.)
+निरवयव; सावयव; निःशेष -> with nothing left over; with something left over; without remainder   (Literally without parts, with parts: whether a measure fits a whole number of times.)
+अंश; छेद; सवर्णन -> part, numerator; denominator; bringing to one kind   (To one denominator.)
+योग; अन्तर, विश्लेष, विशेष -> sum; difference
+धन; ऋण; क्षेप; संस्कार -> positive, added; negative, subtracted; additive; correction
+स्थूल, स्थौल्य; सूक्ष्म; आसन्न -> rough, roughness; exact; close   (आसन्न is what Āryabhaṭa says of his number for the circle.)
+विपरीतकर्म; परिकर्म -> working backwards; operation
+मूल; मूलफल; फल -> capital; interest on the capital; interest   (Only where he speaks of money.)
+-- Figures
+क्षेत्र; फल, क्षेत्रफल; घन -> figure; area; solid
+त्र्यश्र; जात्यत्र्यश्र; समचतुरश्र; आयतचतुरश्र; चतुरश्र -> triangle; right triangle; square; rectangle; quadrilateral   (चतुरश्र alone is often a square or a rectangle, as the place shows.)
+षडश्रि; द्वादशाश्रि -> pyramid with six edges; solid with twelve edges
+भूमि, भू; मुख; बाहु, भुजा; पार्श्व -> ground; face; side; side   (A triangle or a quadrilateral stands on its ground; the face is the side opposite.)
+भुजा, दोः; कोटि; कर्ण, श्रुति -> base; upright; hypotenuse   (Of a right triangle: base and upright are the two sides at the right angle, however they lie. कर्ण in a quadrilateral is the diagonal.)
+लम्ब, अवलम्बक -> perpendicular; plumb line   (Plumb line where a weight hangs on a string.)
+आयाम; विस्तार; उत्सेध -> length; width; height
+केन्द्र; परिधि, परिणाह; व्यास, विष्कम्भ; व्यासार्ध -> center; circumference; diameter; radius
+सम्पात, पात -> crossing   (Where lines or circles meet.)
+तुल्यस्वभाव; तुल्याकार -> of the same nature; of the same shape   (He explains himself what he means; today we say similar.)
+व्यस्तदिक्क; तिर्यक्, तिरश्चीन; समतिरश्चीन -> at right angles; slanting, across; straight across
+विप्रकर्ष; अन्तराल, विवर -> distance; the space between
+शलाका; बिन्दु; कर्कट; मत्स्य -> rod; point; compasses; fish   (The fish is the lens between two circles.)
+-- Bow and string
+चाप, धनुः -> arc   (Bow where he explains the words.)
+ज्या, जीवा, गुण, मौर्वी, ज्यार्ध, अर्धज्या -> Sine   (With a capital, because it is a length: half the string of the double arc. Where he explains the words, say string and half string.)
+समस्तज्या -> full chord
+खण्डज्या, ज्याखण्ड; पिण्डज्या -> Sine difference; tabular Sine
+कोटिज्या; शर, बाण; उत्क्रमज्या -> Cosine; arrow; Versed Sine   (The arrow stands between the middle of the string and the bow.)
+त्रिज्या -> Radius   (With a capital: the Sine of three signs, 3438 minutes.)
+चापीकरण -> turning a Sine into its arc
+-- Series and the grinding
+श्रेढी; गच्छ, पद; आदि, मुख; चय, उत्तर; अन्त्यधन; मध्यधन; सर्वधन -> series; number of terms; first term; common difference; last term; middle term; sum of all terms
+चितिघन; वर्गचितिघन; घनचितिघन; चितिवर्ग -> the pile; the pile of squares; the pile of cubes; the square of the pile   (चिति is a pile of bricks in layers. The word चितिवर्ग means the square of 1 + 2 + 3 + ...)
+कुट्टाकार; अग्र; अधिकाग्र, ऊनाग्र -> the grinding; remainder; the greater remainder, the smaller remainder   (Note at its first place: usually called pulverizer, after Colebrooke, 1817.)
+अपवर्तन; दृढ -> reduction; reduced   (दृढ is firm: nothing divides both any more.)
+मति; वल्ली -> the number thought of; creeper   (The creeper is the column of quotients, one hanging below the other.)
+-- Time
+सौर; चान्द्र; सावन; आर्क्ष, नाक्षत्र -> solar; lunar; civil; sidereal
+तिथि; पर्वन्; अधिमास; अवम, ऊनरात्र, तिथिप्रलय -> lunar day; new or full moon; intercalary month; omitted lunar day
+नाडिका, घटिका; विनाडिका; प्राण, असु -> nāḍikā, ghaṭikā; vināḍikā; breath   (A 60th of a day, a 60th of that, a sixth of that. In the time of one breath the sky turns by one minute of arc.)
+अहर्गण, द्युगण; भगण; युग; कल्प; मन्वन्तर -> number of days elapsed; revolution; yuga; kalpa; age of a Manu
+अयन; अयनचलन; विषुवत् -> half of the year, solstice; shift of the solstices; equinox
+प्रतिपत्ति, छेद -> beginning, end   (Of a lunar day and the like.)
+-- The sphere
+गोल; भूगोल; भगोल; खगोल; वायुगोल; दृग्गोल -> sphere; globe of the Earth; sphere of the stars; sphere of the sky; sphere of the wind; sphere of the observer
+ज्योतिश्चक्र, भचक्र; भपञ्जर -> circle of the stars; cage of the stars
+प्रवह -> Pravaha   (The wind that carries the stars round.)
+घटिकामण्डल, विषुवन्मण्डल; अपक्रममण्डल, अपमण्डल; विक्षेपमण्डल -> equator; ecliptic; inclined circle   (The inclined circle is the path of the Moon or of a planet.)
+क्षितिज; उन्मण्डल; सममण्डल; दक्षिणोत्तरमण्डल; दृङ्मण्डल; स्वाहोरात्र -> horizon; six o'clock circle; prime vertical; meridian; vertical circle; day circle
+स्वस्तिक -> cross   (The point where great circles cross on the sphere. The Sanskrit word in the notes at its first place.)
+खमध्य; ध्रुव; राशिकूट -> zenith; pole; pole of the ecliptic   (At the राशिकूट the twelve signs come together.)
+राशि; भाग, अंश; कला, लिप्ता; विकला; तत्परा -> sign; degree; minute; second; third   (With numbers राशि is a number or a quantity.)
+अपक्रम, क्रान्ति; विक्षेप; अक्ष; लम्बक -> declination; latitude; geographical latitude; colatitude
+द्युज्या; क्षितिज्या; चर; अर्काग्रा -> day radius; Earth Sine; ascensional difference; Sine of the amplitude
+शङ्कु; छाया; दृग्ज्या; शङ्क्वग्र -> gnomon, Sine of the altitude; shadow; Sine of the zenith distance; base of the gnomon
+लग्न; मध्यलग्न; दृक्क्षेपलग्न -> ascendant; the point of the ecliptic on the meridian; the highest point of the ecliptic
+दृक्क्षेप; दृग्गति -> dṛkkṣepa; dṛggati   (They stay. दृक्क्षेप: how far the ecliptic stands from the zenith; दृग्गति belongs to it as the upright to the base.)
+मध्यज्या; उदयज्या -> middle Sine; rising Sine
+लम्बन; नति -> parallax in longitude; parallax in latitude
+वलन; आक्ष; आयन; दृक्कर्म -> deflection; from the geographical latitude; from the solstices; correction for the observer
+-- The circles of the planets
+ग्रह; ताराग्रह; नक्षत्र, भ -> planet; star-planet; star, asterism   (Sun and Moon are planets too; the five others are the star-planets.)
+मध्यम; स्फुट; स्फुटमध्यम -> mean, mean planet; true, true planet; true mean planet   (The true mean planet is corrected for the slow apogee only.)
+मन्दोच्च; शीघ्रोच्च; उच्च; नीच; पात -> slow apogee; fast apogee; highest point; lowest point; node
+कक्ष्या; कक्ष्यामण्डल; प्रतिमण्डल; उच्चनीचवृत्त -> orbit; orbit circle; eccentric circle; circle of high and low   (The orbit circle has its center in the center of the Earth. The circle of high and low is what is called epicycle today.)
+मन्दवृत्त; शीघ्रवृत्त; कर्णवृत्त -> slow circle; fast circle; circle of the hypotenuse
+केन्द्र; भुजाफल, दोःफल; कोटिफल; अन्त्यफल; पद -> anomaly; base result; upright result; greatest result; quadrant
+विपरीतकर्ण; अविशेष; सकृत् -> inverse hypotenuse; repeating until nothing changes; in one step
+गति, भुक्ति, भोग; वक्र; अनुलोम; प्रतिलोम -> motion, daily motion; retrograde; forwards; backwards
+-- Eclipses and the Moon
+ग्रहण; ग्राह्य, छाद्य; ग्राहक, छादक; ग्रास -> eclipse; the one that is seized, covered; the one that seizes, covers; the bite
+स्पर्श; मोक्ष; स्थित्यर्ध; विमर्दार्ध -> the touch; the release; half the duration; half the totality
+बिम्ब; तमः, भूच्छाया; सित; शृङ्गोन्नति -> disk; the darkness, the shadow of the Earth; the bright part; elevation of the horn
+ग्रहयोग; भेद -> meeting of planets; one covering the other
+
+Titles: आर्यभटीय: Āryabhaṭīya; सूर्यसिद्धान्त: Sūryasiddhānta; महाभास्करीय, लघुभास्करीय: Mahābhāskarīya, Laghubhāskarīya (of the older Bhāskara, 7th century); सिद्धान्तशेखर: Siddhāntaśekhara (of Śrīpati); सिद्धान्तशिरोमणि, लीलावती: Siddhāntaśiromaṇi, Līlāvatī (of the younger Bhāskara, 12th century); मानस: Mānasa (the Laghumānasa of Mañjula); बृहत्संहिता, पञ्चसिद्धान्तिका: Bṛhatsaṃhitā, Pañcasiddhāntikā (of Varāhamihira); तन्त्रसङ्ग्रह: Tantrasaṅgraha (his own); गोलदीपिका, दृग्गणित: Goladīpikā, Dṛggaṇita (of Parameśvara)
+
+Two examples. A grammarian is asked how we know that words, things, and the tie between them are there already (Patañjali, second century BCE):
+
+कथं पुनर्ज्ञायते सिद्धः शब्दोऽर्थः सम्बन्धश्चेति । लोकतः । यल्लोकेऽर्थमुपादाय शब्दान् प्रयुञ्जते । नैषां निर्वृत्तौ यत्नं कुर्वन्ति । ये पुनः कार्या भावा निर्वृत्तौ तावत् तेषां यत्नः क्रियते । तद्यथा । घटेन कार्यं करिष्यन् कुम्भकारकुलं गत्वाह कुरु घटं कार्यमनेन करिष्यामीति । न तद्वच्छब्दान् प्रयोक्ष्यमाणो वैयाकरणकुलं गत्वाह कुरु शब्दान् प्रयोक्ष्य इति । तावत्येवार्थमुपादाय शब्दान् प्रयुञ्जते ।
+
+But how do we know that words, things, and the tie between them are there already? From the way people live. People have something in mind, and they use words for it. They take no trouble to produce the words. With things that do have to be produced, somebody takes the trouble. Say a man has something to do that needs a pot. He goes to the potter's house and says, "Make me a pot, I have a use for it." Nobody who is about to use words goes to the grammarian's house and says, "Make me some words, I am about to use them." He has something in mind, he uses the words for it, and that is all.
+
+Bhāskara, who explained the same book in 629, on whether any stretch of a circle is as long as its string:
+
+वयं तु ब्रूमः । अस्ति काष्ठतुल्यज्येति । यदि काष्ठतुल्यज्या न स्यात् तदा समायामवनौ व्यवस्थानमेवायोगुडस्य न स्यात् । तेनानुमीमहे कश्चित् प्रदेशः सोऽस्ति येनासावयोगुडः समायामवनाववतिष्ठते । स च प्रदेशः परिधेः षण्णवत्यंशः ।
+
+But I say there is one. If no stretch of the circle were as long as its string, an iron ball could not come to rest on level ground at all. From this I infer that there is some spot by which the ball stands still on the level ground. And that spot is a ninety-sixth of the circumference.
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (सर्व every, all; केवल only; प्रायेण mostly; कदाचित् sometimes; शक्य can; अधिक greater; न्यून, ऊन smaller; तुल्य, सम equal; एव only, exactly, itself, or nothing at all where the English sentence has its stress already). A word that is plainly garbled in the print is translated as it was meant and entered in the notes as slip, with the right word. A wrong statement or a wrong number is translated as it stands and entered in the notes as slip. Where he says how to draw, build or calculate something, it is a plain instruction in English too. A proof keeps its pace: where he goes step by step, so does your English.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Numbers that are said in words for things (विबुध 33, नेत्र 2, गज 8, read from the last digit to the first), in the letters of the kaṭapayādi, or in Āryabhaṭa's own syllables (मखि 225) stand in figures in your English.
+When he explains a word of a verse, the English word that stands in the verse goes into quotation marks. Where what he says holds only for the Sanskrit word itself, its grammar, its letters, the way a compound is taken apart, that word stands in Latin letters between asterisks, such as *tu*, with its English beside it where the reader needs it.
+Verses become plain prose. Short questions and answers stay short: this is a lesson, and one hears it.
+
+Here you translate only the 108 verses of Āryabhaṭa: the lines marked ĀRYABHAṬA. Under each verse stands the beginning of what Nīlakaṇṭha says about it, cut off after some lines; it is there for you to read, so that the verse says in English what he takes it to say. The verses are short to the point of riddles, and your English says what they mean, as he explains it, in plain sentences; where a verse only makes sense with a word that he supplies, the word stands in your English. A passage is what he says on one verse of Āryabhaṭa, or on a few that belong together. Its sentences are numbered: [G10.5] is sentence 5 of passage 10 in the chapter on mathematics (G mathematics, K reckoning of time, L sphere). The sentences are cut at the strokes of the print, so one thought often runs over several of them, and a question of one word is a sentence too. [G10.2 ĀRYABHAṬA] is a verse of Āryabhaṭa, [G10.15 VERSE] a verse that is quoted; a stroke / divides its lines. ¶ stands where the print begins a paragraph; that is seldom, and the print often runs on for pages.
+Round brackets come from the editors of the print: in (र्य?यु) the manuscripts have the first and the editors propose the second; what stands alone in brackets, such as (न), they have supplied. Take what makes sense, nearly always the second, and write no bracket.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[G01.7] the English of the verse, on one line
+[G02.5] the English of the next
+... to the last verse
+=====END=====
+=====NOTES=====
+G10.5<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+One line for every line marked ĀRYABHAṬA, under its number, and nothing for the others. Some verses are printed in two halves with talk between them; each half has its own number and its own line.
+<TAB> is one TAB character. The kind is one of:
+term (a technical word that is not in the lists above and whose English was a choice, or a word of religion, at its first occurrence);
+slip (a mistake in the original: a misprint, a wrong letter, number or reference; with what is meant);
+doubt (a place whose meaning you could not settle);
+number (once for every number said in words or letters: the words, the figures, and as reason the value of every word or syllable);
+source (whose verse or sentence is quoted where he does not say it, or where it stands in that work; only where you are certain);
+formula (for every rule, theorem or result that he states or proves, once: under "what you wrote" its statement in the notation of today, in LaTeX, one line long, with R for the Radius, and as reason in a few words what it is).
+When there is nothing to note, the notes part holds only its two marker lines.
+
+Names stand in the form usual in English (Āryabhaṭa; Nīlakaṇṭha; Mādhava of Saṅgamagrāma; Parameśvara; Dāmodara; Śaṅkara, his brother; Nārāyaṇa; Bhāskara, with a note which of the two he means where you are certain; Govindasvāmin; Brahmagupta, whom he calls the son of Jiṣṇu; Varāhamihira; Śrīpati; Mañjula; Lāṭadeva; Garga; Vṛddhagarga; Parāśara; Vyāsa; Manu; Pāṇini; Piṅgala; Kumārila; Prabhākara). American spelling.

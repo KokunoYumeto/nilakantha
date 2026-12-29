@@ -1,25 +1,69 @@
-# आर्यभटीयभाष्यम्: Nīlakaṇṭha's commentary on the *Āryabhaṭīya*
+# आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-**A draft: the Sanskrit text is complete, the English translation is in work (28 December 2026).**
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 465 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 327 pages
 
-Nīlakaṇṭha Somasutvan of Kerala (born in 1444) explains three of the four chapters of Āryabhaṭa's book of 499: mathematics, the reckoning of time with the motion of the planets, and the sphere. He wants the reader to see why every rule is right. In this book stand, among much else, Mādhava's table of 24 Sines and his number for the circle to 11 places, the statement that circumference and diameter have no common measure, a proof that an endless series with a fixed ratio has a finite sum, and the demand that the numbers of astronomy be tested against the sky again in every age. We know of no translation of the whole into any language.
+About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 
-| File | |
+Some places to begin with, by the passages of `commentary.jsonl`:
+
+| Passage | |
 |---|---|
-| `text/1-mathematics.txt` | गणितपादः, 180 pages |
-| `text/2-reckoning-of-time.txt` | कालक्रियापादः, 64 pages |
-| `text/3-the-sphere.txt` | गोलपादः, 164 pages |
-| `text/passages.json` | the same text in 95 passages, one for each verse or group of verses, with the sentences numbered: `a` a verse of Āryabhaṭa, `v` a verse that is quoted, `s` a sentence, `h` a heading |
-| `method/reading.md` | what each of the two readers was told |
-| `method/settling.md` | what the reader was told who looked up the differences |
-| `method/notation.md` | the notation of this book, sent with both |
+| G10 | The circumference of a circle. Why no measure goes into both the diameter and the circumference without a remainder, and Mādhava's number for the circle, right to eleven places. |
+| G12 | The Sines out of their differences, and Mādhava's 24 Sines. We calculated them again: [the table](madhava-24-sines.tsv). |
+| G17 | A quarter, a quarter of that quarter, and so on without end make a third. |
+| G21, G22 | Piles of numbers, squares, and cubes, laid together like bricks until one sees their sum. |
+| G13 | Why down is where heavy things fall, and why the Earth is round. |
+| L09 | The boat on the river, and whether the Earth turns or the stars. |
+| L47 | How Parameśvara watched the sky for fifty-five years, and why everybody should test the numbers before teaching them. The days of fourteen eclipses and eleven meetings of planets stand there, from 1384 to 1498. We calculated all of them, and they fit: [the table](observations.tsv). (Thirteen of the eclipses had been calculated by K. Chandra Hari in 2003, with the same dates.) |
 
-In the text files `# ` marks a verse of Āryabhaṭa, `> ` a verse that is quoted, `¶` the beginning of a paragraph. Round brackets are the editors': in `(X?Y)` the manuscripts have X and the editors propose Y; what stands alone in brackets they have supplied. `[?]` marks the 14 places that cannot be read for certain in our scan.
+Verses 15 to 26 of the first chapter are explained by Nārāyaṇa, his patron, whose commentary Nīlakaṇṭha put into his own.
 
-## How it was made
-Every page was typed twice from the scan, by Claude Opus 5.6 and by Claude Sonnet 5.6 (Anthropic), both at effort low, neither knowing the other's text. A program compared the two; every place where they differ was cut out of the scan and settled by Claude Opus 5.6 at effort medium. We had tried this on ten pages with a third, slower reading beside it: in 7,426 words of Arabic and Sanskrit there was no place where the two agreed on something that the third read otherwise. Claude Opus 5.6 at effort max wrote the programs, tested them and put the text together. The coordination is Floris Alderliefste's.
+## Where the Sanskrit comes from
 
-The print: K. Sāmbaśiva Śāstrī (ed.), *Āryabhaṭīya of Āryabhaṭācārya with the Bhāṣya of Nīlakaṇṭha Somasutvan*, parts 1 and 2, Trivandrum Sanskrit Series 101 and 110, 1930 and 1931; part 3 edited by Suranad Kunjan Pillai, Trivandrum Sanskrit Series 185, 1957. Pages 54, 55, 84 and 85 stand twice in the scan and once here.
+From the Trivandrum print: *The Āryabhaṭīya of Āryabhaṭācārya with the Bhāṣya of Nīlakaṇṭha Somasutvan*, parts 1 and 2 edited by K. Sāmbaśiva Śāstrī, part 3 by Suranad Kunjan Pillai, Trivandrum Sanskrit Series 101, 110, and 185, 1930, 1931, and 1957. The scans are in the Internet Archive ([volume I](https://archive.org/details/aryabhatiya-bhashya-of-gargyakerala-nilakantha-somasutvan-ed.-samabasiva-sastri-), [volume II](https://archive.org/details/aryabhatiyabhashyaofgargyakeralanilakanthasamabasivasastrik.vol2universityoftravancore110_464_G), [volume III](https://archive.org/details/aryabhatiyabhashyaofgargyakeralanilakanthasuranandkunjanpillaivol3universityoftravancore185_204_)).
+
+1. **Typed twice.** Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, both at effort low) typed all 408 pages, each without the other's work. What they were told: [the brief](reading/brief-for-the-readers.md), [the notation](reading/notation.md).
+2. **Compared.** The two differ in 353 words, apart from spaces and the numbers of footnotes. Claude Opus 5.6 (effort medium) looked each of them up in the scan: [the places and the decisions](reading/decisions-on-the-print.tsv), [the brief](reading/brief-for-the-differences.md). Fourteen places cannot be read for certain in our scan; they have `[?]` in [text/](text/).
+3. **The readings of the editors.** Where the manuscripts seemed wrong to them, the editors put their own reading in brackets. The book has their reading. [readings.tsv](readings.tsv) has every place with the words of the manuscripts, and also the slips of the print that we corrected ourselves.
+
+At two places in the first chapter something is lost, in the manuscripts too: at the end of what is said on verse 16, and from the end of verse 18 to the beginning of verse 20.
+
+**The English.** How it was made, with the whole instruction, every change, and the test of the reading: [translation-20261228](translation-20261228/).
+
+We know of no older translation of the whole commentary into any language. Parts have been translated: by K. Ramasubramanian and M. D. Srinivas (2010) from what he says about roots, the circumference, and the endless series; by K. Mahesh, D. G. Sooryanarayan, and K. Ramasubramanian (2021) proofs in which figures are cut apart; by Kim Plofker (2007) a part of the proof for the sum of cubes. The translator did not have them.
+
+## The files
+
+| File | Content |
+|---|---|
+| `commentary.jsonl` | The whole book in its order, one piece a line: passage, chapter, verses, numbers of the first and the last sentence, kind (verse of Āryabhaṭa, other verse, prose, heading), page of the print, Sanskrit, English, source of a quoted verse, notes. |
+| `passages.tsv` | The 95 passages with their titles and pages. G is the chapter on mathematics, K the reckoning of time, L the sphere. |
+| `verses-of-aryabhata.tsv` | The 108 verses alone, in Sanskrit and English, numbered as in the *Āryabhaṭīya*. |
+| `glossary.tsv` | The technical words in Devanagari and in Latin letters, with our English and remarks. |
+| `quotations.tsv` | Sentences from old books, and from this one, that say what some of the words mean, in Sanskrit and English. |
+| `quoted-verses.tsv` | The verses that he quotes or has made himself, and the book each comes from, where it was found. |
+| `observations.tsv` | What Parameśvara and Nīlakaṇṭha saw in the sky, beside today’s calculation. The program is `programs/tr/sky.py`. |
+| `madhava-24-sines.tsv` | Mādhava's 24 Sines: the words, the numbers in them, and the exact values. |
+| `readings.tsv` | The readings of the editors and of the manuscripts. |
+| `older-translations.tsv` | Āryabhaṭa's verses on mathematics in the English of G. R. Kaye (1908), and five of them in the French of Léon Rodet (1879). |
+| `text/` | The pages as they stand in the print, line by line. `# ` marks a verse of Āryabhaṭa, `> ` a verse that is quoted, `¶` a new paragraph. In `(X?Y)` the manuscripts have X and the editors propose Y; what stands alone in brackets they supplied. |
+| `reading/` | How the Sanskrit was read. |
+| `translation-20261228/` | How the English was made. |
+| `reader/` | The LaTeX of the two books, `nila-sa-en.tex` and `nila-en.tex`, for pdfLaTeX. The Devanagari is drawn from `sa-glyphs.tex`, so no font for it is needed. |
+| `programs/` | The programs, with their data. |
+
+## Please check us
+
+Nobody behind this edition is an expert on Sanskrit or on Indian astronomy. It was made by a person who checks whether things make sense, and by AI models that know something about both. If you know these texts and see something that is wrong, a word that should be chosen differently, or a better way to do all this, please tell us in an [issue](https://github.com/KokunoYumeto/nilakantha/issues). A line is enough, and it need not be polite.
+
+The glossary above all can be checked piece by piece: `glossary.tsv` has each word with our English, `quotations.tsv` the old sentences on which the choice of the loaded words rests. It is not a list for this book alone. The same words occur in [Brahmagupta’s two books](https://github.com/KokunoYumeto/brahmagupta), and [our common glossary](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/glossaries) sets the lists of all our books side by side.
+
+## To translate the book into another language
+
+Start from `commentary.jsonl`. Make a glossary in your language from `glossary.tsv` and `quotations.tsv`, put it in place of ours in [the instruction](translation-20261228/instruction.txt), and change the name of the language there. Translate Āryabhaṭa's verses first, with [their own instruction](translation-20261228/instruction-for-the-verses.txt): the commentary takes them apart word by word, and its words have to be the same. Give the translator whole passages, through a batch API if there is one. Then compare every sentence with the Sanskrit.
 
 ## Rights
-The work is in the public domain. The introductions, the notes and the variants of the editors are left out. What we have added is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+The works of Āryabhaṭa and Nīlakaṇṭha are in the public domain. The introductions, the notes, and the lists of variants of the editors are left out. Where we hold rights in the AI-produced transcription, translation, notes, and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines in `reader/sa-glyphs.tex` are those of the font [Shobhika](https://github.com/Sandhi-IITBombay/Shobhika) (SIL Open Font License 1.1). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open an [issue](https://github.com/KokunoYumeto/nilakantha/issues) and we will take it down.
+
+Coordination: Floris Alderliefste.

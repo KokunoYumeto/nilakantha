@@ -1,0 +1,29 @@
+# How the English of Nīlakaṇṭha's commentary was made
+
+GPT-6.2 Sol (OpenAI, reasoning effort max) translated the whole book from the Sanskrit on 28 December 2026: 71,175 words of Sanskrit in 95 passages, 212,769 words of English. Everything went through the batch API, and all of it together cost $8.8.
+
+1. **The verses.** First came Āryabhaṭa's 108 verses alone, because Nīlakaṇṭha takes them apart word by word, so their English must be settled before that of the commentary. The translator had what Nīlakaṇṭha says about each verse beside it. Claude Opus 5.6 (Anthropic, effort max) then went through them with the commentary and settled the wording.
+2. **A trial.** Five passages, 2,192 words, were translated and read; the instruction was made clearer after that.
+3. **The commentary.** Whole passages with numbered sentences, in 31 requests. The translator had the prompt that we use for old works since 24 December 2026, what the old Sanskrit books and Nīlakaṇṭha himself say about the loaded words, the glossary, the settled verses, and rules. All of this is in [instruction.txt](instruction.txt). It was asked to say where the text cannot be right, and to join and divide sentences only where English needs it, with the numbers of the Sanskrit sentences at every piece.
+
+Then came the readings:
+
+1. Claude Opus 5.6 (effort medium) read the English beside the Sanskrit from beginning to end on 29 December, in ten shares, each with a fresh start. To see how closely it reads, 90 places had been changed in its copy. It found 84. It also named 192 other places.
+2. Claude Opus 5.6 (effort max) decided each of these places with the Sanskrit, and looked up every slip of the print in the scan. It worked out the formulas and the numbers in letters again, read once more the passages that the README names and the difficult verses on the elements of the planets, and wrote the notes. It did not read the whole English a second time.
+3. The eclipses and the meetings of planets that the text reports were calculated with the ephemerides of today. The calculation corrected the translation in one place and showed four wrong words in the print; one of them was then found, as we had read it, in the book from which Nīlakaṇṭha quotes.
+
+| File | Content |
+|---|---|
+| `instruction.txt` | What the translator was told. |
+| `instruction-for-the-verses.txt` | The same for Āryabhaṭa's verses. |
+| `verses-as-returned.jsonl` | The verses as the model gave them. |
+| `english-as-returned.jsonl` | The commentary as the model gave it, one piece a line. |
+| `changes.tsv` | What was changed after that: the words before and after. |
+| `notes-of-the-translator.tsv` | Its remarks: `slip` a mistake of the text, `term` the choice of a word, `doubt` a doubt, `formula` a statement in today's notation, `number` a number written in words for things or letters, `source` a verse that it recognized. |
+| `brief-for-the-reader.md` | What the reader of the finished English was told. |
+| `test-with-planted-changes.tsv` | The places that had been changed in the reader's copy, and which of them were found. |
+| `findings-of-the-reader.tsv` | What the reader found besides. |
+
+The corrections themselves, with a reason for each, are in `programs/tr/edits.tsv` (English) and `programs/tr/slips.tsv` (Sanskrit).
+
+The places are those of `commentary.jsonl`: passage and sentence.
