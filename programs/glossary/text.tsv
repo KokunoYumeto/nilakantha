@@ -662,3 +662,33 @@ L47.141	and who is well supported by a king who does what is right and seeks vic
 # ---- 29 December, evening: the check of the changed passages against the Sanskrit
 G01.35	The Self-existent itself brought forth	The Self-existent himself brought forth	here it is Brahmā, who teaches Garga: “I received it from the Self-existent”
 G07.9	Just let someone who knows how to draw trace it with the tip of a wick smeared with lampblack or the like.	Just let people skilled in painting trace it with the tip of a brush dipped in lampblack or the like.	citrakarmakuśala: skilled in painting; vartikā: the painter’s brush
+# ---- 29 December, 20:05 UTC: one word for one thing, one English for a verse quoted twice (decolonize_20261229/lessons/out/sa_transfer.tsv)
+K10.188	an Earth without limit	an Earth without end	ananta; the same verse as in L11.17
+L11.17	these five confirmations of the stated circumference rule out both an immense circumference for the Earth and one without end	these five checks of the stated circumference rule out both a greater circumference for the Earth and one without end	pratyaya: check, as in K10.188
+G12.510	that is very nearly the arc	that is approximately the arc	prāyaḥ, as in G17.244, where he discusses the word
+G12.895	*	An eighth of the minutes in one sign is called the first Sine. Divide it by itself, take away the quotient, and add what is left to the first Sine: that gives the second.	the same verse as in G12.35
+G16.230	*	Add the square of the difference of two quantities to twice their product, and you get the sum of their squares. Now take the product of their sum and their difference:	the same verse as in G06.50
+G16.231	*	that gives the difference of their squares. A discerning person should know this in every case.	the same verse as in G06.51
+K12.456	At the ends of the odd quadrants, each is 20 minutes less.	At the ends of the odd quadrants both are 20 minutes smaller.	the same verse as in K10.148
+K12.374	Divide the square of the Radius by that to get the final hypotenuse without any trouble.	Divide the square of the Radius by that. You have the hypotenuse without the trouble of repeating until nothing changes.	aviśeṣa; the same verse as in K13.70
+G01.62	*	Whoever knows mathematics knows the sphere, and whoever knows the sphere understands the motion of the planets. How can anyone outside mathematics and the sphere know the motion of the planets?	Brahmagupta 22.3, in our English of that book
+K10.163	*	Whoever knows mathematics knows the sphere, and whoever knows the sphere understands the motion of the planets. How can anyone outside mathematics and the sphere know the motion of the planets?	Brahmagupta 22.3, in our English of that book
+L10.14	*	For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the sphere.	Brahmagupta 21.1, in our English of that book
+G12.517	it is easy to get a precise result. In this way you can get a very high degree of precision.	it is easy to get an exact result. In this way you can get a very high degree of exactness.	sūkṣma: exact
+G17.95	you can still get an accurate result	you can still get an exact result	sūkṣmatā
+G17.257	different degrees of accuracy	different degrees of exactness	saukṣmya, against sthaulya, roughness
+G17.257	Then the result is very accurate and the calculation easy.	Then the result is very exact and the calculation easy.	atisūkṣmatva
+G10.3	is given only as an approximation	is given only as one that comes close	āsannatayaiva: he explains the word of the verse with the word itself
+G04.207	is a close approximation to the root	is a root that comes close	āsannamūla
+G31.9	is accurate only for planets whose meeting is close	is the actual one only for planets whose meeting is close	vāstava: actual, as everywhere else
+G18.9	Here is a drawing to show why.	Here is a drawing for the proof.	vāsanāchedyaka
+G12.1066	even someone slow to understand will see it	even someone slow to understand will be sure of it	pratyaya
+G12.244	Write down, with their fractional parts,	Set down, with their fractional parts,	nyas: figures are set down in places on the board
+G12.245	write down as a divisor 13,751	set down as a divisor 13,751	nyas
+G12.259	Write down somewhere,	Set down somewhere,	vinyas
+G12.274	write down the quotient somewhere	set down the quotient somewhere	vinyas
+K11.38	write the result down twice	set the result down in two places	pṛthag vinyasya
+G05.70	Write the highest digit three times, each time in its own place	Set down the highest digit three times, each time in its own place	triṣu sthāneṣu sthāpita
+G08.3	with fixed diagonals or with variable diagonals	with fixed diagonals or with diagonals that are not fixed	aniyata: the same sides allow other diagonals
+G08.3	Only when they are variable are they unequal.	Only when they are not fixed are they unequal.	aniyata
+G08.3	The kind with variable diagonals is itself	The kind whose diagonals are not fixed is itself	aniyata

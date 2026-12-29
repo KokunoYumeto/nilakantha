@@ -2,7 +2,7 @@
 
 > **How the English was checked.** GPT-6.2 Sol translated the book in December 2026, and Claude Opus 5.6 read the whole of it beside the Sanskrit. On 29 December 2026 the words for gods, rites, and the world were revised; every passage changed in this was read against the Sanskrit once more, and so were 22 passages drawn at random, about 2,300 words, in which one small inaccuracy was found and corrected. No person who knows Sanskrit has read the whole yet. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/nilakantha/issues).
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 871 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 575 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 872 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 576 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 

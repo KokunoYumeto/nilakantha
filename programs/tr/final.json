@@ -228,7 +228,7 @@ null,
 62,
 62,
 "v",
-"One who knows mathematics knows the sphere. One who knows the sphere knows the motions of the planets. How could anyone without mathematics or the sphere know the motions of the planets?"
+"Whoever knows mathematics knows the sphere, and whoever knows the sphere understands the motion of the planets. How can anyone outside mathematics and the sphere know the motion of the planets?"
 ],
 [
 "G01",
@@ -746,7 +746,7 @@ null,
 207,
 210,
 "s",
-"So it is only the roots of square numbers that come out with nothing left over. Even when there is a fractional part, you cannot know exactly how much it is. So all you can find in that case is a close approximation to the root. For that Bhāskara says:"
+"So it is only the roots of square numbers that come out with nothing left over. Even when there is a fractional part, you cannot know exactly how much it is. So all you can find in that case is a root that comes close. For that Bhāskara says:"
 ],
 [
 "G04",
@@ -1264,7 +1264,7 @@ null,
 70,
 78,
 "s",
-"But how can there be two places between the cubes of neighboring digits? Here is why. Write the highest digit three times, each time in its own place, and multiply the three copies together. The place number of the cube is exactly 3 times the digit’s place number minus 2. For when you multiply two digits set down with their place values, all that doubles is the number of their zeros. It is not the highest place number that doubles. You put the zeros of one factor below the zeros of the other, and the product of the digits goes right in the digit place above the zeros. Since the highest place itself is not doubled, the place number of the product is 1 less than twice the original place number. When you multiply by the third factor, again you put only its zeros below. You do not move the digit you already multiplied up an extra place, so you put the new product right there. Each of the two multiplications therefore comes out one place short. So when you multiply three equal factors together, the highest place number is 2 less than 3 times the place number of a factor."
+"But how can there be two places between the cubes of neighboring digits? Here is why. Set down the highest digit three times, each time in its own place, and multiply the three copies together. The place number of the cube is exactly 3 times the digit’s place number minus 2. For when you multiply two digits set down with their place values, all that doubles is the number of their zeros. It is not the highest place number that doubles. You put the zeros of one factor below the zeros of the other, and the product of the digits goes right in the digit place above the zeros. Since the highest place itself is not doubled, the place number of the product is 1 less than twice the original place number. When you multiply by the third factor, again you put only its zeros below. You do not move the digit you already multiplied up an extra place, so you put the new product right there. Each of the two multiplications therefore comes out one place short. So when you multiply three equal factors together, the highest place number is 2 less than 3 times the place number of a factor."
 ],
 [
 "G05",
@@ -2216,7 +2216,7 @@ null,
 3,
 8,
 "s",
-"There are three kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral. Each in turn is of two kinds, with fixed diagonals or with variable diagonals. In the rectangle, and in the square as well, the two diagonals are equal when they are fixed. Only when they are variable are they unequal. But in an irregular quadrilateral with fixed diagonals, the two can be unequal even though they are fixed. That is what sets it apart from the other two kinds. The kind with variable diagonals is itself of two kinds, with equal perpendiculars or with unequal perpendiculars."
+"There are three kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral. Each in turn is of two kinds, with fixed diagonals or with diagonals that are not fixed. In the rectangle, and in the square as well, the two diagonals are equal when they are fixed. Only when they are not fixed are they unequal. But in an irregular quadrilateral with fixed diagonals, the two can be unequal even though they are fixed. That is what sets it apart from the other two kinds. The kind whose diagonals are not fixed is itself of two kinds, with equal perpendiculars or with unequal perpendiculars."
 ],
 [
 "G08",
@@ -2328,7 +2328,7 @@ null,
 3,
 7,
 "s",
-"He gives the numerical relation between the circumference and the diameter by saying that, in units of 1/20,000 of the diameter, the circumference measures 62,000 plus 8 times 104. The same relation also tells you that the diameter measures 20,000 in units of 1/62,832 of the circumference. The relation is the same for every circle, small or large. “Close”: this number for the circumference of a circle with a diameter of 20,000 is given only as an approximation."
+"He gives the numerical relation between the circumference and the diameter by saying that, in units of 1/20,000 of the diameter, the circumference measures 62,000 plus 8 times 104. The same relation also tells you that the diameter measures 20,000 in units of 1/62,832 of the circumference. The relation is the same for every circle, small or large. “Close”: this number for the circumference of a circle with a diameter of 20,000 is given only as one that comes close."
 ],
 [
 "G10",
@@ -2909,14 +2909,14 @@ null,
 244,
 244,
 "v",
-"Write down, with their fractional parts, the two Sines given nearest the base and upright arcs you want, and find the arc of shortfall or excess."
+"Set down, with their fractional parts, the two Sines given nearest the base and upright arcs you want, and find the arc of shortfall or excess."
 ],
 [
 "G12",
 245,
 245,
 "v",
-"To correct each Sine by the other, write down as a divisor 13,751 divided by twice that arc in minutes."
+"To correct each Sine by the other, set down as a divisor 13,751 divided by twice that arc in minutes."
 ],
 [
 "G12",
@@ -3007,7 +3007,7 @@ null,
 259,
 264,
 "s",
-"Write down somewhere, with their fractional parts, the Sine and Cosine tabulated at the divisions nearest the base and upright arcs you want, respectively. Then work out the one arc of shortfall or excess common to the two. But how is it common to both? It has the same numerical value. If the nearest division is below one of the two desired arcs, that very same division is above the other. The base starts from the equinox, you see, and the upright from the solstice. So in an odd quadrant the Sine is reckoned from the beginning of the quadrant and the Cosine from its end."
+"Set down somewhere, with their fractional parts, the Sine and Cosine tabulated at the divisions nearest the base and upright arcs you want, respectively. Then work out the one arc of shortfall or excess common to the two. But how is it common to both? It has the same numerical value. If the nearest division is below one of the two desired arcs, that very same division is above the other. The base starts from the equinox, you see, and the upright from the solstice. So in an odd quadrant the Sine is reckoned from the beginning of the quadrant and the Cosine from its end."
 ],
 [
 "G12",
@@ -3021,7 +3021,7 @@ null,
 274,
 278,
 "s",
-"“13,751” means 4 times the radius. The radius is given in minutes, so put the arc of shortfall or excess in minutes too. Divide the minutes in 4 times the radius by twice the minutes in the arc of shortfall or excess and write down the quotient somewhere. What for? To use as the divisor."
+"“13,751” means 4 times the radius. The radius is given in minutes, so put the arc of shortfall or excess in minutes too. Divide the minutes in 4 times the radius by twice the minutes in the arc of shortfall or excess and set down the quotient somewhere. What for? To use as the divisor."
 ],
 [
 "G12",
@@ -3392,7 +3392,7 @@ null,
 510,
 510,
 "v",
-"Increase the arrow’s square by a third of itself, add the Sine’s square, and take the square root: that is very nearly the arc."
+"Increase the arrow’s square by a third of itself, add the Sine’s square, and take the square root: that is approximately the arc."
 ],
 [
 "G12",
@@ -3406,7 +3406,7 @@ null,
 517,
 521,
 "s",
-"There is no restriction on the choice of a unit for the circle, so it is easy to get a precise result. In this way you can get a very high degree of precision. How? You can start from any figure whose base, upright, and hypotenuse come out with nothing left over. By going through these operations again and again, you can make the arc smaller too. I will show the successive operations starting from the figure whose base, upright, and hypotenuse are consecutive, starting with 3."
+"There is no restriction on the choice of a unit for the circle, so it is easy to get an exact result. In this way you can get a very high degree of exactness. How? You can start from any figure whose base, upright, and hypotenuse come out with nothing left over. By going through these operations again and again, you can make the arc smaller too. I will show the successive operations starting from the figure whose base, upright, and hypotenuse are consecutive, starting with 3."
 ],
 [
 "G12",
@@ -3847,7 +3847,7 @@ null,
 895,
 895,
 "v",
-"An eighth of the minutes in a sign is called the first Sine. Add to it itself less the quotient you get by dividing it by itself: that is the second Sine."
+"An eighth of the minutes in one sign is called the first Sine. Divide it by itself, take away the quotient, and add what is left to the first Sine: that gives the second."
 ],
 [
 "G12",
@@ -4099,7 +4099,7 @@ null,
 1066,
 1072,
 "s",
-"Put the rule of three into words like this. In the second circle, if the base is this long when the radius is the hypotenuse, how long is it when the full chord, which is part of that radius, is the hypotenuse? That gives the base that runs south–north. This makes no difference either, since the base there is just the same as the base in the first circle. When the eighth Sine is the south–north base in the northeast quarter of the first circle, the base in the second circle is the eighth Sine too. In that circle it is in the southeast quarter and runs east–west. Put it this way and even someone slow to understand will see it. So there is nothing wrong with finding the Sine differences from the full chord."
+"Put the rule of three into words like this. In the second circle, if the base is this long when the radius is the hypotenuse, how long is it when the full chord, which is part of that radius, is the hypotenuse? That gives the base that runs south–north. This makes no difference either, since the base there is just the same as the base in the first circle. When the eighth Sine is the south–north base in the northeast quarter of the first circle, the base in the second circle is the eighth Sine too. In that circle it is in the southeast quarter and runs east–west. Put it this way and even someone slow to understand will be sure of it. So there is nothing wrong with finding the Sine differences from the full chord."
 ],
 [
 "G12",
@@ -4932,14 +4932,14 @@ null,
 230,
 230,
 "v",
-"Add the square of the difference of two quantities to twice their product. That is how you get the sum of their squares. And the product of their sum and their difference"
+"Add the square of the difference of two quantities to twice their product, and you get the sum of their squares. Now take the product of their sum and their difference:"
 ],
 [
 "G16",
 231,
 231,
 "v",
-"gives the difference of their squares. Anyone with understanding should know that this holds everywhere."
+"that gives the difference of their squares. A discerning person should know this in every case."
 ],
 [
 "G16",
@@ -5100,7 +5100,7 @@ null,
 95,
 98,
 "s",
-"The smaller the arcs get, the smaller that excess gets, in keeping with their size. How small the arc is shows in how close one arrow is to the diameter and how close the smaller one is to zero. That is why I showed how to jump ahead. Start where the larger arrow is 1,000,000,000,000,000,000 and the other is 1. From there, even if you take the square of each arrow to be a sixteenth of the one before, you can still get an accurate result. This very rule, “In a circle, the product of the arrows,” was given precisely to show that."
+"The smaller the arcs get, the smaller that excess gets, in keeping with their size. How small the arc is shows in how close one arrow is to the diameter and how close the smaller one is to zero. That is why I showed how to jump ahead. Start where the larger arrow is 1,000,000,000,000,000,000 and the other is 1. From there, even if you take the square of each arrow to be a sixteenth of the one before, you can still get an exact result. This very rule, “In a circle, the product of the arrows,” was given precisely to show that."
 ],
 [
 null,
@@ -5310,7 +5310,7 @@ null,
 257,
 261,
 "s",
-"Since all the Sines and arrows are in the form of surds, you cannot avoid the roughness that comes of leaving out their fractional parts. Even the principle of multiplying by a large square does not let you keep everything. It only gives you different degrees of accuracy. With so many digits and so many repeated operations, the work is heavy and you may make a mistake. To avoid that, you can choose the diameter from the start so that the two arrows are very far apart and do not involve surds. Then the result is very accurate and the calculation easy. That is why this rule was given."
+"Since all the Sines and arrows are in the form of surds, you cannot avoid the roughness that comes of leaving out their fractional parts. Even the principle of multiplying by a large square does not let you keep everything. It only gives you different degrees of exactness. With so many digits and so many repeated operations, the work is heavy and you may make a mistake. To avoid that, you can choose the diameter from the start so that the two arrows are very far apart and do not involve surds. Then the result is very exact and the calculation easy. That is why this rule was given."
 ],
 [
 null,
@@ -5856,7 +5856,7 @@ null,
 9,
 13,
 "s",
-"Here is a drawing to show why. On level ground, draw a circle with compasses. Then, to its east, use a smaller compass opening to draw a second circle with part of it inside the first. Draw an east–west line through both circles, stretch a string through the two points where the circles cross, and draw a line along it. The parts of the two circumferences that lie inside one another are the arcs at the crossing, since the two crossings mark their ends. The north–south line through both crossings is the chord at the crossing: it is the string of those two arcs. The parts of the bite to its east and west are the arrows at the crossing, since they lie between the middle of each arc and its string."
+"Here is a drawing for the proof. On level ground, draw a circle with compasses. Then, to its east, use a smaller compass opening to draw a second circle with part of it inside the first. Draw an east–west line through both circles, stretch a string through the two points where the circles cross, and draw a line along it. The parts of the two circumferences that lie inside one another are the arcs at the crossing, since the two crossings mark their ends. The north–south line through both crossings is the chord at the crossing: it is the string of those two arcs. The parts of the bite to its east and west are the arrows at the crossing, since they lie between the middle of each arc and its string."
 ],
 [
 "G18",
@@ -7396,7 +7396,7 @@ null,
 9,
 13,
 "s",
-"Divide the distance between them by the sum of their motions if they are going in different directions, and by the difference of their motions if they are going in the same direction. What comes out is the interval, in days and smaller units, between the time you chose and the meeting. That too is easy to see, since the motions meant are those in one day. But the planets’ motions do not stay constant for long, so the interval calculated from the distance is accurate only for planets whose meeting is close. That is why it says in the *Mānasa*:"
+"Divide the distance between them by the sum of their motions if they are going in different directions, and by the difference of their motions if they are going in the same direction. What comes out is the interval, in days and smaller units, between the time you chose and the meeting. That too is easy to see, since the motions meant are those in one day. But the planets’ motions do not stay constant for long, so the interval calculated from the distance is the actual one only for planets whose meeting is close. That is why it says in the *Mānasa*:"
 ],
 [
 "G31",
@@ -9727,7 +9727,7 @@ null,
 163,
 163,
 "v",
-"Whoever knows mathematics knows the sphere, and whoever knows the sphere knows how the planets move. How can anyone who knows neither mathematics nor the sphere know how the planets move?"
+"Whoever knows mathematics knows the sphere, and whoever knows the sphere understands the motion of the planets. How can anyone outside mathematics and the sphere know the motion of the planets?"
 ],
 [
 "K10",
@@ -9811,7 +9811,7 @@ null,
 188,
 188,
 "v",
-"Lunar and solar eclipses, the risings and settings of the planets, their meetings, the elevation of the Moon’s horn, and the pattern made by the shadow: these five checks rule out both an Earth with a circumference greater than the one we have given and an Earth without limit."
+"Lunar and solar eclipses, the risings and settings of the planets, their meetings, the elevation of the Moon’s horn, and the pattern made by the shadow: these five checks rule out both an Earth with a circumference greater than the one we have given and an Earth without end."
 ],
 [
 "K10",
@@ -9951,7 +9951,7 @@ null,
 38,
 44,
 "s",
-"Once you have added the intercalary months this way, turn the months into days, add the days elapsed in the current month, and write the result down twice. Multiply one copy by the omitted lunar days in a cycle and divide by the lunar days in a cycle. Subtract the omitted lunar days you get from the other copy. What remains is the number of days elapsed. If on a given day the remainder from finding the omitted lunar days is very small, put in one more elapsed day. For on that day the count of omitted lunar days is one higher than on the previous day. Otherwise, after the subtraction, the number of days elapsed would be the same on both days. That cannot be right: the number of days elapsed has to go up by one every day. To prevent that, put in one more day. That way the month count goes up by one each month and the day count by one each day. Two successive counts neither stay the same nor differ by two."
+"Once you have added the intercalary months this way, turn the months into days, add the days elapsed in the current month, and set the result down in two places. Multiply one copy by the omitted lunar days in a cycle and divide by the lunar days in a cycle. Subtract the omitted lunar days you get from the other copy. What remains is the number of days elapsed. If on a given day the remainder from finding the omitted lunar days is very small, put in one more elapsed day. For on that day the count of omitted lunar days is one higher than on the previous day. Otherwise, after the subtraction, the number of days elapsed would be the same on both days. That cannot be right: the number of days elapsed has to go up by one every day. To prevent that, put in one more day. That way the month count goes up by one each month and the day count by one each day. Two successive counts neither stay the same nor differ by two."
 ],
 [
 "K11",
@@ -10721,7 +10721,7 @@ null,
 374,
 374,
 "v",
-"Divide the square of the Radius by that to get the final hypotenuse without any trouble."
+"Divide the square of the Radius by that. You have the hypotenuse without the trouble of repeating until nothing changes."
 ],
 [
 "K12",
@@ -10938,7 +10938,7 @@ null,
 456,
 456,
 "v",
-"At the ends of the even quadrants, the Sun’s slow circumference is 14 degrees and the Moon’s is 32. At the ends of the odd quadrants, each is 20 minutes less."
+"At the ends of the even quadrants, the Sun’s slow circumference is 14 degrees and the Moon’s is 32. At the ends of the odd quadrants both are 20 minutes smaller."
 ],
 [
 "K12",
@@ -12604,7 +12604,7 @@ null,
 14,
 14,
 "v",
-"The planets and the stars do not turn in the same way for people everywhere on Earth. It is from the sphere that we understand this, so I will explain the sphere."
+"For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the sphere."
 ],
 [
 "L10",
@@ -12681,7 +12681,7 @@ null,
 17,
 17,
 "v",
-"The eclipses of the Moon and Sun, rising and setting, the meetings of the planets, the elevation of the horns of the cool-rayed Moon, and the drawing of the shadow: these five confirmations of the stated circumference rule out both an immense circumference for the Earth and one without end."
+"The eclipses of the Moon and Sun, rising and setting, the meetings of the planets, the elevation of the horns of the cool-rayed Moon, and the drawing of the shadow: these five checks of the stated circumference rule out both a greater circumference for the Earth and one without end."
 ],
 [
 "L11",

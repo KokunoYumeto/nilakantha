@@ -36,6 +36,10 @@ G01.53	text	Once you know this sūtra in ten gīti verses, the motions of the	On
 G01.53	text	you break through the circling of the planets and the	you break through the paths on which the planets and the	margam bhittva (Bhaskara, Parameshvara); reader 3 (newcomer), 29 Dec: one name
 G01.53	text	the planets and the hosts of the stars and reach the highest	the planets and the stars go around and reach the highest	margam bhittva (Bhaskara, Parameshvara); reader 3 (newcomer), 29 Dec: one name
 G01.53	text	and reach the highest Brahman.	and reach the highest brahman.	margam bhittva (Bhaskara, Parameshvara); reader 3 (newcomer), 29 Dec: one name
+G01.62	text	One who knows mathematics knows the	Whoever knows mathematics knows the	Brahmagupta 22.3, in our English of that book
+G01.62	text	knows mathematics knows the sphere. One who knows the sphere knows the motions of the planets. How	knows mathematics knows the sphere, and whoever knows the sphere understands the motion of the planets. How	Brahmagupta 22.3, in our English of that book
+G01.62	text	of the planets. How could anyone without mathematics or the sphere know the	of the planets. How can anyone outside mathematics and the sphere know the	Brahmagupta 22.3, in our English of that book
+G01.62	text	the sphere know the motions of the planets?	the sphere know the motion of the planets?	Brahmagupta 22.3, in our English of that book
 G02.5	text	a hundred, a thousand, an ayuta, a niyuta, a prayuta, a koṭi, an arbuda, a vṛnda: from place to place	a hundred, a thousand, ten thousand, a hundred thousand, a million, ten million, a hundred million, a thousand million: from place to place	names of the places
 G02.8	text	This sūtra, too, is not meant	This verse, too, is not meant	
 G04.1	text	that just multiplication? He hasn’t given a separate operation	that just multiplication? He has not given a separate operation	
@@ -57,12 +61,14 @@ G04.138	text	subtracted on the way forwards is added on the	subtracted on the wa
 G04.152	text	too can be done forwards or backwards. If you put the	too can be done forward or backward. If you put the	
 G04.165	text	the larger and going backwards. The number just below	the larger and going backward. The number just below	
 G04.189	text	The Garga Saṃhitā makes this clear:	The *Gargasaṃhitā* makes this clear:	title
+G04.207	text	that case is a close approximation to the root. For that Bhāskara says:	that case is a root that comes close. For that Bhāskara says:	āsannamūla
 G04.219	text	of those factors. They don’t grow by factors of	of those factors. They do not grow by factors of	
 G04.303	text	a hall at a sacrifice, and his rule gives	a hall at a great offering, and his rule gives	kratu
 G04.310	text	is it rough? The venerable Baudhāyana gave the rule	is it rough? The honored Baudhāyana gave the rule	bhagavan
 G04.427	text	It would no longer cover every case. But a sūtra is meant to cover every case. For the learned define a sūtra as “having few syllables, no ambiguity, substance, and scope for every case.”	It would no longer face every way. But a rule like this has to face every way. For the learned say what such a rule, a sūtra, is: “few syllables, nothing doubtful, full of substance, facing every way.”	sutra
 G05.32	text	the principle of working backwards: “When you work backwards, reversing the operations is	the principle of working backward: “When you work backward, reversing the operations is	
 G05.40	text	So when you work backwards, multiply the divisor by	So when you work backward, multiply the divisor by	
+G05.70	text	digits? Here is why. Write the highest digit three	digits? Here is why. Set down the highest digit three	triṣu sthāneṣu sthāpita
 G05.201	text	into use in the sūtra that teaches the Sines.	into use in the rule that teaches the Sines.	sutra
 G05.201	text	when I explain that sūtra, in the discussion of	when I explain that rule, in the discussion of	sutra
 G06.20	text	This is what the sūtra applies to: “The square	This is what the rule applies to: “The square	sutra
@@ -72,6 +78,10 @@ G06.216	text	the fruit. So the sūtra is meant to show	the fruit. So the verse i
 G06.216	text	same the other way round too. As someone says:	same the other way around too. As someone says:	sutra
 G07.9	text	that way? Just let someone who knows how to draw trace it with the	that way? Just let people skilled in painting trace it with the	citrakarmakuśala: skilled in painting; vartikā: the painter’s brush
 G07.9	text	the tip of a wick smeared with lampblack or the like.	the tip of a brush dipped in lampblack or the like.	citrakarmakuśala: skilled in painting; vartikā: the painter’s brush
+G08.3	text	fixed diagonals or with variable diagonals. In the rectangle, and	fixed diagonals or with diagonals that are not fixed. In the rectangle, and	aniyata: the same sides allow other diagonals; aniyata
+G08.3	text	Only when they are variable are they unequal. But	Only when they are not fixed are they unequal. But	aniyata: the same sides allow other diagonals; aniyata
+G08.3	text	two kinds. The kind with variable diagonals is itself of two	two kinds. The kind whose diagonals are not fixed is itself of two	aniyata: the same sides allow other diagonals; aniyata
+G10.3	text	is given only as an approximation.	is given only as one that comes close.	āsannatayaiva: he explains the word of the verse with the word itself
 G10.19	text	numbers too, since there aren’t so many digits to	numbers too, since there are not so many digits to	
 G10.32	text	way you take it. That’s why they say:	way you take it. That is why they say:	
 G11.1	text	in other units. So it’s the diameter you have	in other units. So it is the diameter you have	
@@ -127,6 +137,10 @@ G12.153	text	a base Sine difference, it’s the Cosine at the	a base Sine differ
 G12.189	text	Here’s why it comes out	Here is why it comes out	
 G12.209	text	The revered master makes the Sine at	The honored teacher makes the Sine at	
 G12.226	text	shadow after 15 1/2 ghaṭikās have passed.” But enough	shadow after 15 1/2 nāḍikās have passed.” But enough	yuga, kalpa, divya, ghatika
+G12.244	text	Write down, with their fractional	Set down, with their fractional	nyas: figures are set down in places on the board
+G12.245	text	Sine by the other, write down as a divisor	Sine by the other, set down as a divisor	nyas
+G12.259	text	Write down somewhere, with their	Set down somewhere, with their	vinyas
+G12.274	text	shortfall or excess and write down the quotient somewhere.	shortfall or excess and set down the quotient somewhere.	vinyas
 G12.347	text	That is what this sūtra shows. Go on in	That is what this rule shows. Go on in	sutra
 G12.368	text	gives you a rectangle. Its diagonal runs from the northwest corner	gives you a rectangle. It also has a diagonal from the northwest corner	reader 3 (newcomer), 29 Dec: ca
 G12.368	text	Do not draw that diagonal: we have no use	Do not draw that one: we have no use	reader 3 (newcomer), 29 Dec: ca
@@ -134,6 +148,9 @@ G12.463	text	is just what the sūtra about falling short “of	is just what the 
 G12.463	text	follows from that very sūtra.	follows from that very rule.	sutra
 G12.467	text	Besides, the very same sūtra lets you find the	Besides, the very same rule lets you find the	sutra
 G12.482	text	the principle of that sūtra, which we will come	the principle of that rule, which we will come	sutra
+G12.510	text	square root: that is very nearly the arc.	square root: that is approximately the arc.	prāyaḥ, as in G17.244, where he discusses the word
+G12.517	text	is easy to get a precise result. In this way	is easy to get an exact result. In this way	sūkṣma: exact
+G12.517	text	very high degree of precision. How? You can start	very high degree of exactness. How? You can start	sūkṣma: exact
 G12.522	text	can work your way round to the end of	can work your way around to the end of	
 G12.863	text	well. For instance, take 10 parārdhas as one chosen quantity.	well. For instance, take 1,000,000,000,000,000,000 as one chosen quantity.	parardha
 G12.871	text	those chosen quantities is 20 parārdhas plus 1. So there is a	those chosen quantities is 2,000,000,000,000,000,001. So there is a	sutra; parardha
@@ -146,6 +163,8 @@ G12.880	text	Why bring in this sūtra again to find them?	Why bring in this rule
 G12.880	text	you are asking, this sūtra is not here merely	you are asking, this rule is not here merely	sutra
 G12.880	text	to light. Since this sūtra is meant to give	to light. Since this rule is meant to give	sutra
 G12.880	text	the reasoning for the sūtra that lists the Sines,	the reasoning for the verse that lists the Sines,	sutra
+G12.895	text	of the minutes in a sign is called the	of the minutes in one sign is called the	the same verse as in G12.35
+G12.895	text	called the first Sine. Add to it itself less the quotient you get by dividing it by itself: that is the second Sine.	called the first Sine. Divide it by itself, take away the quotient, and add what is left to the first Sine: that gives the second.	the same verse as in G12.35
 G12.897	text	is hidden there, and what we do here is bring it out. How then	is hidden there, and this verse brings it out. How then	reader 1, 29 Dec: anena
 G12.897	text	it out. How then does this very principle give you the first and second	it out. How then do you get the first and second	reader 1, 29 Dec: anena
 G12.897	text	the first and second Sines? That too is hinted	the first and second Sines from this same verse? That too is hinted	reader 1, 29 Dec: anena
@@ -155,6 +174,7 @@ G12.1023	text	this rule for working backwards:	this rule for working backward:
 G12.1028	text	unchanged when you work backwards, and the rest is	unchanged when you work backward, and the rest is	
 G12.1029	text	you add 1/3 going forwards, subtract 1/4 going backwards; if you subtract 1/4	you add 1/3 going forward, subtract 1/4 going backward; if you subtract 1/4	
 G12.1029	text	you subtract 1/4 going forwards, add 1/3 going backwards.	you subtract 1/4 going forward, add 1/3 going backward.	
+G12.1066	text	slow to understand will see it. So there is	slow to understand will be sure of it. So there is	pratyaya
 G12.1073	text	is just what this sūtra is about.	is just what this rule is about.	sutra
 G12.1127	text	So this sūtra really does have an unambiguous meaning, as in the description “few in syllables, unambiguous.” That you have to	So this rule really does have one clear meaning, as the old definition asks: “few syllables, nothing doubtful.” That you have to	sutra; reader 3 (newcomer), 29 Dec
 G12.1127	text	reason things out is a virtue in statements meant to	reason things out is rather a merit in statements meant to	sutra; reader 3 (newcomer), 29 Dec
@@ -192,13 +212,21 @@ G16.187	text	So this sūtra is not just meant	So this rule is not just meant	sut
 G16.187	text	and what follows. That sūtra is only for finding	and what follows. That rule is only for finding	sutra
 G16.197	text	the square of the hypotenuse. So whenever you want	the square of the hypotenuse, and take the root in the same way. So whenever you want	sutra; reader 3 (newcomer), 29 Dec
 G16.197	text	for that one. The sūtra is meant to cover	for that one. The rule is meant to cover	sutra; reader 3 (newcomer), 29 Dec
-G17.95	text	even if you take each successive arrow square to be a sixteenth	even if you take the square of each arrow to be a sixteenth	sutra; reader 3 (newcomer), 29 Dec
-G17.95	text	accurate result. This very sūtra, “In a circle, the	accurate result. This very rule, “In a circle, the	sutra; reader 3 (newcomer), 29 Dec
-G17.257	text	That is why this sūtra was given.	That is why this rule was given.	sutra
+G16.230	text	quantities to twice their product. That is how you get the sum	quantities to twice their product, and you get the sum	the same verse as in G06.50
+G16.230	text	sum of their squares. And the product of their	sum of their squares. Now take the product of their	the same verse as in G06.50
+G16.230	text	their sum and their difference	their sum and their difference:	the same verse as in G06.50
+G16.231	text	gives the difference of	that gives the difference of	the same verse as in G06.51
+G16.231	text	difference of their squares. Anyone with understanding should know that this holds everywhere.	difference of their squares. A discerning person should know this in every case.	the same verse as in G06.51
+G17.95	text	even if you take each successive arrow square to be a sixteenth	even if you take the square of each arrow to be a sixteenth	sutra; reader 3 (newcomer), 29 Dec; sūkṣmatā
+G17.95	text	can still get an accurate result. This very sūtra, “In a circle, the	can still get an exact result. This very rule, “In a circle, the	sutra; reader 3 (newcomer), 29 Dec; sūkṣmatā
+G17.257	text	you different degrees of accuracy. With so many digits	you different degrees of exactness. With so many digits	sutra; saukṣmya, against sthaulya, roughness; atisūkṣmatva
+G17.257	text	the result is very accurate and the calculation easy.	the result is very exact and the calculation easy.	sutra; saukṣmya, against sthaulya, roughness; atisūkṣmatva
+G17.257	text	That is why this sūtra was given.	That is why this rule was given.	sutra; saukṣmya, against sthaulya, roughness; atisūkṣmatva
 G17.344	text	the reasoning behind the sūtra that begins “For a	the reasoning behind the rule that begins “For a	sutra; reader 3 (newcomer), 29 Dec: āḍhya; one form of the name
 G17.344	text	for some of the sūtras here and had a	for some of the rules here and had a	sutra; reader 3 (newcomer), 29 Dec: āḍhya; one form of the name
 G17.344	text	here and had a distinguished Kauṣītakin named Nārāyaṇa write out the explanation. That is	here and had a wealthy Kauṣītaki named Nārāyaṇa write the explanation. That is	sutra; reader 3 (newcomer), 29 Dec: āḍhya; one form of the name
 G17.520	text	the half of the sūtra that begins “The square	the half of the verse that begins “The square	sutra
+G18.9	text	Here is a drawing to show why. On level ground, draw	Here is a drawing for the proof. On level ground, draw	vāsanāchedyaka
 G18.18	text	that the wrong way round, the longer arrow for	that the wrong way around, the longer arrow for	
 G18.125	text	will be seized. That won’t do. What the calculation	will be seized. That will not do. What the calculation	
 G18.178	text	The author of the sūtra already hints at all	The author of the verse already hints at all	sutra
@@ -235,6 +263,7 @@ G28.9	text	know how to work backwards from eclipses and the	know how to work bac
 G28.23	text	Whenever any siddhānta agrees in its calculations	Whenever any system of astronomy agrees in its calculations	siddhanta
 G28.24	text	the planets by working backwards from meetings of planets	the planets by working backward from meetings of planets	
 G29.3	text	comes just after working backwards. “Number of terms” here	comes just after working backward. “Number of terms” here	
+G31.9	text	from the distance is accurate only for planets whose	from the distance is the actual one only for planets whose	vāstava: actual, as everywhere else
 G32.4	text	When we explain the sūtra in the treatise that says	When we explain the verse of the treatise that says	sutra
 G32.4	text	number was divided. This sūtra shows how to find	number was divided. This rule shows how to find	sutra
 G32.43	text	thought of and multiply by it. Add the	thought of and multiply that lower number by it. Add the	reader 3 (newcomer), 29 Dec
@@ -451,6 +480,7 @@ K10.110	text	same in the two siddhāntas, so its orbit does	same in the two syst
 K10.121	text	node has 232,226 revolutions backwards, as against a backward	node has 232,226 revolutions backward, as against a backward	
 K10.134	text	the revolutions in a kalpa, it comes to eight	the revolutions in a day of Brahmā, it comes to eight	yuga, kalpa, divya, ghatika
 K10.153	text	are the other way round. In the Sūryasiddhānta, the value at the	are the other way around. In the *Sūryasiddhānta*, the value at the	
+K10.163	text	whoever knows the sphere knows how the planets move. How can anyone who knows neither mathematics nor the sphere know how the planets move?	whoever knows the sphere understands the motion of the planets. How can anyone outside mathematics and the sphere know the motion of the planets?	Brahmagupta 22.3, in our English of that book
 K10.181	text	Brahmā made the circle of the	Brahmā brought forth the circle of the	vidhih sasarja ; Makkibhatta on Siddhantashekhara 1.9, p. 6 of the print of 1932
 K10.181	text	the circle of the stars, mounted on the axle between the two poles and turning forever like a	the circle of the stars that lie between the two poles, turning forever like a	vidhih sasarja ; Makkibhatta on Siddhantashekhara 1.9, p. 6 of the print of 1932
 K10.181	text	turning forever like a waterwheel. He made it together with the planets,	turning forever like a waterwheel, together with the planets,	vidhih sasarja ; Makkibhatta on Siddhantashekhara 1.9, p. 6 of the print of 1932
@@ -458,6 +488,7 @@ K10.181	text	together with the planets, set one above another between	together w
 K10.181	text	one above another between Fire and Pūṣan’s star.	one above another between Pūṣan’s star and that of the Aśvins.	vidhih sasarja ; Makkibhatta on Siddhantashekhara 1.9, p. 6 of the print of 1932
 K10.182	text	the like, and about the lengths of ages of Manus and yugas. They do not disagree	the like, and about how long the times of the Manus and the cycles are. They do not disagree	yuga, kalpa, divya, ghatika
 K10.185	text	Some say that the blessed Earth, bearer of all, is	Some say that the honored Earth, the bearer of all, is	bhagavati; as at L11.14
+K10.188	text	and an Earth without limit.	and an Earth without end.	ananta; the same verse as in L11.17
 K10.192	text	The siddhāntas all show the same	The systems all show the same	siddhanta
 K11.2	text	one before, are the lords of the hours. In	one before, are the rulers of the hours. In	isha, pa
 K11.2	text	of them is the lord of a day, beginning	of them is the ruler of a day, beginning	isha, pa
@@ -480,8 +511,9 @@ K11.23	text	quarters of the 28th four-age yuga that have passed. Multiply	quarte
 K11.23	text	since the start of the kalpa.	since the start of this day of Brahmā.	yuga, kalpa, divya, ghatika
 K11.29	text	intercalary months in a yuga and divide by the	intercalary months in a cycle and divide by the	yuga, kalpa, divya, ghatika
 K11.29	text	solar months in a yuga. Add the intercalary months	solar months in a cycle. Add the intercalary months	yuga, kalpa, divya, ghatika
-K11.38	text	lunar days in a yuga and divide by the	lunar days in a cycle and divide by the	yuga, kalpa, divya, ghatika
-K11.38	text	lunar days in a yuga. Subtract the omitted lunar	lunar days in a cycle. Subtract the omitted lunar	yuga, kalpa, divya, ghatika
+K11.38	text	the current month, and write the result down twice. Multiply one copy by	the current month, and set the result down in two places. Multiply one copy by	yuga, kalpa, divya, ghatika; pṛthag vinyasya
+K11.38	text	lunar days in a yuga and divide by the	lunar days in a cycle and divide by the	yuga, kalpa, divya, ghatika; pṛthag vinyasya
+K11.38	text	lunar days in a yuga. Subtract the omitted lunar	lunar days in a cycle. Subtract the omitted lunar	yuga, kalpa, divya, ghatika; pṛthag vinyasya
 K11.45	text	omitted-day counts for a yuga are rough. In any	omitted-day counts for a cycle are rough. In any	yuga, kalpa, divya, ghatika
 K11.48	text	count the weekdays from Jupiter’s day. But doesn’t he also	count the weekdays from Thursday. But doesn’t he also	yuga, kalpa, divya, ghatika; reader 3 (newcomer), 29 Dec
 K11.48	text	count, you might say. “From the Bhārata war, from Jupiter’s day” puts the end of Dvāpara	count, you might say. The words “the Bhārata Thursday” put the end of Dvāpara	yuga, kalpa, divya, ghatika; reader 3 (newcomer), 29 Dec
@@ -543,10 +575,12 @@ K12.358	text	Here, work backwards from the true orbit	Here, work backward from t
 K12.358	text	radius found by working backwards contains the Radius in	radius found by working backward contains the Radius in	
 K12.365	text	radius found by working backwards and the true orbit	radius found by working backward and the true orbit	
 K12.373	text	the hypotenuse for working backwards.	the hypotenuse for working backward.	
+K12.374	text	of the Radius by that to get the final hypotenuse without any trouble.	of the Radius by that. You have the hypotenuse without the trouble of repeating until nothing changes.	aviśeṣa; the same verse as in K13.70
 K12.375	text	is one way. The learned Kauṣītaki heard me set	is one way. The wealthy Kauṣītaki heard me set	āḍhya, as at G17.348
 K12.407	text	you find by working backwards. The proof is just	you find by working backward. The proof is just	
 K12.436	text	We are just working backwards from the slow correction.	We are just working backward from the slow correction.	
 K12.450	text	Sine. You are going round in a circle. What	Sine. You are going around in a circle. What	
+K12.456	text	ends of the odd quadrants, each is 20 minutes less.	ends of the odd quadrants both are 20 minutes smaller.	the same verse as in K10.148
 K12.464	text	that is slower goes round forwards on the circle. From	that is slower goes around forward on the circle. From	
 K12.464	text	apogee the circles go forwards, from the fast apogee	apogee the circles go forward, from the fast apogee	
 K12.464	text	fast apogee they go backwards.	fast apogee they go backward.	
@@ -613,6 +647,7 @@ L09.7	text	completed in exactly 60 ghaṭikās.	completed in exactly 60 nāḍik
 L10.8	text	It is only at the urging of the Lord that the wind blows, and it is out of fear of the Lord that even the Sun	We also hear in the Veda that the wind blows only because the highest ruler urges it on, that even the Sun	parameshvara, shruyate; reader 3 (newcomer), 29 Dec: one name
 L10.8	text	that even the Sun rises. That and the like are what we hear in the Veda. In the fifth book	that even the Sun rises for fear of the highest ruler, and other things of this kind. In the fifth book	parameshvara, shruyate; reader 3 (newcomer), 29 Dec: one name
 L10.8	text	fifth book of the Śrīmad Bhāgavata, too, we are told	fifth book of the *Bhāgavata*, too, we are told	parameshvara, shruyate; reader 3 (newcomer), 29 Dec: one name
+L10.14	text	The planets and the stars do not turn in the same way for people everywhere on Earth. It is from the sphere that we understand this, so I will explain the	For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the	Brahmagupta 21.1, in our English of that book
 L11.2	text	Meru is only 1 yojana high. It gives light, the	Meru measures only 1 yojana. It gives light, the	reader 2, 29 Dec
 L11.3	text	the heavenly bodies from us from Bhārata on, even if the Earth	the heavenly bodies from us, here in Bhārata already, even if the Earth	reader 3 (newcomer), 29 Dec
 L11.7	text	immense height of the boundary ranges and the like	immense height of the chief mountain ranges and the like	reader 2, 29 Dec
@@ -622,6 +657,8 @@ L11.14	text	Some call the blessed Earth, the bearer of	Some say that the honored
 L11.14	text	the bearer of all, the very twin of a mirror’s	the bearer of all, is the twin of a mirror’s	bhagavati; reader 3 (newcomer), 29 Dec: one verse, one English
 L11.14	text	like a tortoise’s back, and some say she is shaped like	like a tortoise’s back, some that she is shaped like	bhagavati; reader 3 (newcomer), 29 Dec: one verse, one English
 L11.14	text	shaped like a lotus. What we hold is that she is like the head of a kadamba flower clustered with blossoms, thick with living things on every side, things that live in water and on land.	shaped like a lotus. We take her to be like the flower head of a kadamba, thick with blossoms, for all around she is thick with living things, those that live in the water and those that live on land.	bhagavati; reader 3 (newcomer), 29 Dec: one verse, one English
+L11.17	text	the shadow: these five confirmations of the stated circumference	the shadow: these five checks of the stated circumference	pratyaya: check, as in K10.188
+L11.17	text	circumference rule out both an immense circumference for the Earth	circumference rule out both a greater circumference for the Earth	pratyaya: check, as in K10.188
 L11.27	text	of Meru is the bright world above or that the Nandana	of Meru is the world of the gods or that the Nandana	svarga
 L11.33	text	of knowledge, it forms a single statement with an injunction and is not meant	of knowledge, it forms one sentence with an instruction and is not meant	vidhinaikavakyatva; the same
 L11.33	text	is not meant to make a point about the thing itself.	is not meant to say anything about the thing itself.	vidhinaikavakyatva; the same

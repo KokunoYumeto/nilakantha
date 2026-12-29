@@ -99,6 +99,11 @@ def tech():
             R.append(NOW.get(s, (s, e, r)))
         out.append((g, R))
     assert not (set(GONE) | set(NOW)) - used, (set(GONE) | set(NOW)) - used
+    # after the comparison of all Sanskrit books, 29 December 2026, 20:05 UTC: words of exactness and proof that had no row
+    for g, R in out:
+        for i, x in enumerate(R):
+            if x[0] == 'स्थूल, स्थौल्य; सूक्ष्म; आसन्न': R[i] = ('स्थूल, स्थौल्य; सूक्ष्म; आसन्न; प्रायः, प्रायिक; वास्तव', 'rough, roughness; exact; close; approximately, approximate; actual', 'आसन्न is what Āryabhaṭa says of his number for the circle. Nīlakaṇṭha asks why the actual number is left aside and only one that is close is given.')
+            if x[0] == 'उपपत्ति; वासना': R.insert(i + 1, ('प्रत्यय', 'check; being sure', 'What makes one sure: the five checks of the size of the Earth.')); break
     return out
 ABOVE = ['आप्त', 'सम्प्रदाय; संवाद', 'प्रवह', 'नरक; बडवामुख', 'देव; असुर', 'दैवज्ञ; सांवत्सर; नक्षत्रसूचक', 'सोमसुत्वन्', 'द्विज; द्विजाति', 'मङ्गल']      # quotations on these words stand in the first part
 def quotes(): L = terms.quotes(); assert not set(ABOVE) - {w for w, _ in L}; return [(w, R) for w, R in L if w not in ABOVE]
