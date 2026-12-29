@@ -2,7 +2,7 @@
 """Front and back pages of Nilakantha's commentary. Read by make_book.py, which calls build(). The words of these pages stand in words.py.      Claude Opus 5.6 at effort max, 28 December 2026"""
 import collections, json, re, sys, importlib.util as iu; from pathlib import Path
 H = Path(__file__).resolve().parent; TR = H.parent / 'tr'; sys.path[:0] = [str(H), str(TR), str(H.parent.parent / 'tools'), str(H.parent / 'glossary')]
-import iast, older, readings, titles, printed as GL, words as W
+import iast, readings, titles, printed as GL, words as W
 U = {u['id']: u for u in json.load(open(TR / ('units_final.json' if (TR / 'units_final.json').exists() else 'units.json'), encoding='utf-8'))}; VOL = dict(G='I', K='II', L='III'); DN = str.maketrans('0123456789', '०१२३४५६७८९')
 def lat(s):
     if 'ळ' in s and 'ङ' not in s: return iast.lat(s.replace('ळ', 'ङ')).replace('ṅ', 'ḷ')
@@ -105,12 +105,6 @@ def build(SRC, chap, m, both=True):
     R = [l.split('\t') for l in (TR / 'observations.tsv').read_text(encoding='utf-8').split('\n') if l.strip() and l[0] != '#']; P.append(app('sky') + '\n'.join(r'\Full{%s}' % en(x) for x in W.SKY_INTRO))
     P.append(r'{\ENset\fontsize{9}{11.8}\selectfont\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.105\linewidth}>{\raggedright\arraybackslash}p{.185\linewidth}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.325\linewidth}@{}}\toprule Kali day & date & what the text says & what the calculation says\\\midrule\endhead\bottomrule\endfoot')
     P += [r'\Go{pL47}{%s}\newline %s & %s & %s & %s\\' % (n, to(k), en(d), en(a), en(b)) for k, n, d, a, b in R]; P.append(r'\end{longtable}}')
-    # ---- older translations
-    V = {k: e for k, e in json.load(open(TR / 'verses.json', encoding='utf-8'))}; ours = lambda n: ' '.join(V[k] for k in sorted((k for k in V if k.startswith(W.OURS.get(n, 'G%02d' % n) + '.')), key=lambda k: int(k.split('.')[1])))
-    P.append(app('older') + '\n'.join(r'\Full{%s}' % en(x) for x in W.OLDER_INTRO))
-    for x in W.OLDER:
-        if isinstance(x, str): P.append(r'\Full{%s}' % en(x)); continue
-        n, who = x; pg, t = (older.KAYE if who == 'K' else older.RODET)[n]; P.append(r'\Old{%d}{%s}{(%s)}{%s}' % (n, en(re.sub(r'« ?| ?»', lambda z: '“' if '«' in z[0] else '”', t)), en('Kaye 1908, p. %d' % pg if who == 'K' else 'Rodet 1879, p. %d' % pg), en(ours(n))))
     # ---- readings
     if both:
         P.append(r'\ifWithSa\input{sanskrit}' + '\n' + app('readings') + '\n'.join(r'\Full{%s}' % en(x) for x in W.READINGS_INTRO)); R = readings.rows(list(U.values())); R = [r for r in R if r[3] != 'reference']

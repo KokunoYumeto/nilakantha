@@ -1,12 +1,12 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 871 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 575 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 870 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 574 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 
 The English stands first, whole, in one column and without footnotes; Āryabhaṭa's verses stand in it in Sanskrit too. After it come the notes, his rules in today's notation, and the glossary, and then the whole Sanskrit text. A small label beside a paragraph leads to its notes and formulas, and the page numbers of the print, in the left margin, lead from the English to the Sanskrit and back. (Until 29 December 2026 the two languages stood side by side, with notes at the foot of the page. That was hard to read.)
 
-**Earlier translations.** Āryabhaṭa's verses have long been in English: the mathematics since G. R. Kaye (1908), the whole *Āryabhaṭīya* since P. C. Sengupta (1927) and W. E. Clark (1930), and with the old commentators at hand since K. S. Shukla and K. V. Sarma (1976); an English version with Parameśvara's commentary, made by AI from the edition of 1874, stands in [Source Library](https://sourcelibrary.org/book/aryabhatiya-with-the-bhatadipika-commentary-aryabhata). Of Nīlakaṇṭha's commentary we know of no older translation of the whole. Parts have been translated: by K. Ramasubramanian and M. D. Srinivas (2010) from what he says about roots, the circumference, and the endless series; by K. Mahesh, D. G. Sooryanarayan, and K. Ramasubramanian (2021) proofs in which figures are cut apart; by Kim Plofker (2007) a part of the proof for the sum of cubes. When our English was finished, every verse was read beside Clark and beside Shukla and Sarma, and the passages of 2010 beside ours. They agree nearly everywhere; notes in the book say where Nīlakaṇṭha reads or explains a verse differently. The translations of 1927, 2007, and 2021 we could not compare, because we had no readable copy, and that of Source Library we have not compared yet.
+**Earlier translations.** Āryabhaṭa's verses have long been in English: the whole *Āryabhaṭīya* since P. C. Sengupta (1927) and W. E. Clark (1930), and with the old commentators at hand since K. S. Shukla and K. V. Sarma (1976); an English version with Parameśvara's commentary, made by AI from the edition of 1874, stands in [Source Library](https://sourcelibrary.org/book/aryabhatiya-with-the-bhatadipika-commentary-aryabhata). Of Nīlakaṇṭha's commentary we know of no older translation of the whole. Parts have been translated: by K. Ramasubramanian and M. D. Srinivas (2010) from what he says about roots, the circumference, and the endless series; by K. Mahesh, D. G. Sooryanarayan, and K. Ramasubramanian (2021) proofs in which figures are cut apart; by Kim Plofker (2007) a part of the proof for the sum of cubes. When our English was finished, every verse was read beside Clark and beside Shukla and Sarma, and the passages of 2010 beside ours. They agree nearly everywhere; notes in the book say where Nīlakaṇṭha reads or explains a verse differently. The translations of 1927, 2007, and 2021 we could not compare, because we had no readable copy, and that of Source Library we have not compared yet.
 
 Some places to begin with, by the passages of `commentary.jsonl`:
 
@@ -36,6 +36,8 @@ At two places in the first chapter something is lost, in the manuscripts too: at
 
 The translator did not have the earlier translations; what comparing them gave is said at the top of this page and in the book.
 
+**Sources we do not use.** Monier-Williams's Sanskrit dictionary, Max Müller's *Ṛgveda*, the *Sūryasiddhānta* of Burgess and Whitney, and Kaye's writings on Indian mathematics are famous, and they are not used here, nor what later books took over from them. Their authors worked to replace the religion of the people whose texts they translated, or bent the evidence toward a result they wanted. [The reasons, in their own words and with the pages](SOURCES_NOT_USED.md).
+
 ## The files
 
 | File | Content |
@@ -50,7 +52,7 @@ The translator did not have the earlier translations; what comparing them gave i
 | `observations.tsv` | What Parameśvara and Nīlakaṇṭha saw in the sky, beside today’s calculation. The program is `programs/tr/sky.py`. |
 | `madhava-24-sines.tsv` | Mādhava's 24 Sines: the words, the numbers in them, and the exact values. |
 | `readings.tsv` | The readings of the editors and of the manuscripts. |
-| `older-translations.tsv` | Āryabhaṭa's verses on mathematics in the English of G. R. Kaye (1908), and five of them in the French of Léon Rodet (1879). |
+| `SOURCES_NOT_USED.md` | Famous old books on these texts that are not used here, each with the reason and the page. |
 | `text/` | The pages as they stand in the print, line by line. `# ` marks a verse of Āryabhaṭa, `> ` a verse that is quoted, `¶` a new paragraph. In `(X?Y)` the manuscripts have X and the editors propose Y; what stands alone in brackets they supplied. |
 | `reading/` | How the Sanskrit was read. |
 | `translation-20261228/` | How the English was made. |

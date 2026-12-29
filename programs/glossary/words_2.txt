@@ -162,6 +162,5 @@ X "defiles".
 W Nīlakaṇṭha himself ¦ on 4.33, L33.6 ¦ nilakantha ¦ lagnā(da)dha ūrdhvamapi yad vṛttaṃ tad dṛkkṣepasamamaṇḍalasaṃjñam, apamaṇḍalatadvivaraṃ dṛkkṣepākhyam ¦ the circle that goes straight down and up from the rising point is called the prime vertical of the dṛkkṣepa, and the gap between it and the ecliptic is called dṛkkṣepa
 W Āryabhaṭa ¦ 4.34, L34.2 ¦ nilakantha ¦ dṛgdṛkkṣepakṛtiviśeṣitasya mūlaṃ svadṛggatiḥ ¦ the root of the difference of the squares of the zenith distance and the dṛkkṣepa is the dṛggati
 W Sūryadeva ¦ on 4.34 ¦ scan: Sarma 1976, p. 164 ¦ vitribhalagnagrahayorantarālāpamaṇḍalakhaṇḍajyā dṛggatijīvā ¦ the Sine of the piece of the ecliptic between its highest point and the planet: that is the dṛggati
-S E. Burgess and W. D. Whitney (Sūryasiddhānta, Journal of the American Oriental Society 6, 1860, p. 289): "ecliptic zenith-distance" for dṛkkṣepa. They call dṛggati "ecliptic-altitude", which fits only its greatest value.
 E dṛkkṣepa: ecliptic zenith distance; dṛkkṣepamaṇḍala: ecliptic zenith circle; dṛkkṣepalagna: the highest point of the ecliptic; dṛggati: zenith distance in longitude, since it gives the parallax in longitude.
 X both words left in Sanskrit, in 211 sentences.
