@@ -12,6 +12,8 @@ Then came the readings:
 2. Claude Opus 5.6 (effort max) decided each of these places with the Sanskrit, and looked up every slip of the print in the scan. It worked out the formulas and the numbers in letters again, read once more the passages that the README names and the difficult verses on the elements of the planets, and wrote the notes. It did not read the whole English a second time.
 3. The eclipses and the meetings of planets that the text reports were calculated with the ephemerides of today. The calculation corrected the translation in one place and showed wrong words in the print: one of them was then found, as we had read it, in the book from which Nīlakaṇṭha quotes, and another had been put right by Michio Yano in 2019.
 
+**The words, gone through again.** The word list that the translator had was not good enough. For the gods, the worlds, the ages, and the rites it had words of our own that no old commentator supports, and other words had been left in Sanskrit without a reason. On 29 December Claude Opus 5.6 (effort max) made a new glossary from what Nīlakaṇṭha himself and the commentators say, and went through the English again with it: [glossary/](../glossary/) has the quotations and every change. Then three fresh readers, Claude Opus 5.6 at effort high, read the passages that had been changed: one those of the first two chapters (122) and one those of the third (130) beside the Sanskrit, and one all 463 changed pieces with their notes as somebody who knows no Sanskrit. Of the 13 mistakes that had been put into their copies they found all 13. They also named 232 other places, and each was decided at effort max. The third of them found most: a sentence that nobody could follow turned out twice to be a wrong translation. The instruction below still has the old list, because that is what the translator was told.
+
 | File | Content |
 |---|---|
 | `instruction.txt` | What the translator was told. |
@@ -24,6 +26,6 @@ Then came the readings:
 | `test-with-planted-changes.tsv` | The places that had been changed in the reader's copy, and which of them were found. |
 | `findings-of-the-reader.tsv` | What the reader found besides. |
 
-The corrections themselves, with a reason for each, are in `programs/tr/edits.tsv` (English) and `programs/tr/slips.tsv` (Sanskrit).
+The corrections themselves, with a reason for each, are in `programs/tr/edits.tsv` (English) and `programs/tr/slips.tsv` (Sanskrit), and those of the glossary in `glossary/changes.tsv`.
 
 The places are those of `commentary.jsonl`: passage and sentence.

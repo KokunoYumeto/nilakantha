@@ -1,0 +1,97 @@
+# Third part: the sky, the calendar, the quarters, punishments, and other words that came up while the English was gone through.  29 December 2026, Claude Opus 5.6 at effort max.   Form as in words_1.txt
+
+## tithi, nakṣatra | तिथि, नक्षत्र | the lunar day, and the stars along the Moon's path
+W Sūryasiddhānta ¦ 14.12 ¦ sources/sa_sUryasiddhAnta ¦ arkād vinihsṛtah prācīṃ yad yāty aharahah śaśī / tac cāndramānam aṃśais tu jñeyā dvādaśabhis tithih ¦ the Moon comes away from the Sun and goes east, day after day: that is the measure by the Moon, and every twelve degrees of it are a tithi
+W Amara ¦ 1.3 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ nakṣatramṛkṣaṃ bhaṃ tārā ¦ *nakṣatra*, *ṛkṣa*, *bha*, *tārā*: words for a star
+E tithi: lunar day; nakṣatra: asterism, one of the 27 groups of stars along the Moon's path, or one of the 27 equal parts of the path; elsewhere star.
+
+## yojana, muhūrta | योजन, मुहूर्त | the measure for long roads; a thirtieth of a day and night
+W Āryabhaṭa ¦ 1.7, quoted at L18.22 ¦ nilakantha ¦ nṛṣi yojana ¦ a yojana is 8,000 times the height of a man
+W Viṣṇupurāṇa ¦ 1.3.9 ¦ g_viSNupurANa-crit ¦ tāvatsaṃkhyair ahorātraṃ muhūrtair mānuṣaṃ smṛtam ¦ as many muhūrtas, thirty, make a day and night of human beings
+E the names stay, with their size.
+
+## svarbhānu, rāhu, ketu | स्वर्भानु, राहु, केतु | the two places where the Moon crosses the Sun's path
+W Ṛgveda ¦ 5.40.5 ¦ sources/sa_Rgveda-edAufrecht ¦ yat tvā sūrya svarbhānus tamasāvidhyad āsuraḥ ¦ when Svarbhānu, the asura, struck you with darkness, O Sun
+W Bhāgavatapurāṇa ¦ 8.9.24 to 26 ¦ g_bhAgavatapurANa ¦ devaliṅgapraticchannaḥ svarbhānurdevasaṃsadi / praviṣṭaḥ somamapibac candrārkābhyāṃ ca sūcitaḥ / cakreṇa kṣuradhāreṇa jahāra pibataḥ śiraḥ / śirastvamaratāṃ nītamajo grahamacīkḷpat / yastu parvaṇi candrārkāvabhidhāvati vairadhīḥ ¦ hidden in the look of a god, Svarbhānu came into the company of the gods and drank, and the Moon and the Sun gave him away. With his discus, sharp as a razor, Viṣṇu took off his head as he drank. The head could no longer die, and Brahmā made it a planet; on the days of new and full moon it still runs at the Moon and the Sun, full of hate
+W Śabdakalpadruma ¦ ketu ¦ scan: Śabdakalpadruma 2, p. 186 ¦ sa tu rāhoḥ śarīram ¦ Ketu is Rāhu's body
+W Nīlakaṇṭha himself ¦ on 4.3, L03.11 ¦ nilakantha ¦ prathamapātāt svarbhānoruttarataḥ, dvitīyapātāt ketoḥ dakṣiṇata ¦ from the first crossing, Svarbhānu, the Moon goes north, and from the second, Ketu, south
+W Āryabhaṭa ¦ 4.37, L37.3 ¦ nilakantha ¦ chādayati śaśī sūryaṃ, śaśinaṃ mahatī ca bhūcchāyā ¦ the Moon covers the Sun, and the great shadow of the Earth covers the Moon
+W Varāhamihira ¦ Bṛhatsaṃhitā 5.13 ¦ sources/sa_varAhamihira-bRhatsaMhitA ¦ evam uparāga^kāraṇam uktam idaṃ divya^dṛgbhir ācāryaiḥ / rāhur akāraṇam asminn ity uktaḥ śāstra^sadbhāvaḥ ¦ so the teachers who see what others do not have told what causes an eclipse. Rāhu is not the cause of it: this is the truth of the science
+E Svarbhānu, Rāhu, Ketu, names; for the astronomers the ascending and the descending node.
+
+## sparśa, mokṣa; hanubheda | स्पर्श, मोक्ष; हनुभेद | how an eclipse begins and how it ends
+W Varāhamihira ¦ Bṛhatsaṃhitā 5.81 ¦ sources/sa_varAhamihira-bRhatsaMhitA ¦ hanu^kukṣi^pāyu^bhedā dvir dviḥ sañchardanaṃ ca jaraṇaṃ ca / madhya^antayoś ca vidaraṇam iti daśa śaśi^sūryayor mokṣāḥ ¦ a breach at the jaw, at the belly, at the anus, each of them twice, vomiting, digesting, and tearing in the middle and at the ends: these are the ten releases of the Moon and the Sun
+W Bhaṭṭotpala ¦ on Bṛhatsaṃhitā 5.82 ¦ scan: Bṛhatsaṃhitā, Benares 1895, p. 157 ¦ āgneyyāṃ pūrvadakṣiṇasyāṃ diśi yadyapagamanaṃ nivarttanaṃ tamaḥ karoti tadā sa mokṣo dakṣiṇahanubhedasañjñitaḥ ¦ when the darkness goes away in the southeast, that release is called a breach at the right jaw
+E sparśa: the touch; mokṣa: the release; the names of the kinds: a breach at the jaw, at the flank, at the anus.
+X the note that these are named after the place where the disk is first breached: they are names for the end of the eclipse.
+
+## grahayuddha | ग्रहयुद्ध | battles of planets
+W Sūryasiddhānta ¦ 7.1 ¦ sources/sa_sUryasiddhAnta ¦ tārāgrahāṇām anyonyaṃ syātāṃ yuddhasamāgamau ¦ the star-planets have battles and meetings with one another
+W Sūryasiddhānta ¦ 7.21 ¦ sources/sa_sUryasiddhAnta ¦ rūkṣo vivarṇo vidhvasto vijito dakṣiṇāśritah ¦ rough, pale, dim, and in the south: he is beaten
+W Sūryasiddhānta ¦ 7.23 ¦ sources/sa_sUryasiddhAnta ¦ udakṣtho dakṣiṇastho vā bhārgavah prāyaśo jayī ¦ whether he stands in the north or in the south, Venus wins as a rule
+E battles of planets.
+
+## kuhū | कुहू | the day of the new moon when nothing is seen of it
+W Amara ¦ 1.4.268 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ sā dṛṣṭenduḥ sinīvālī sā naṣṭendukalā kuhūḥ ¦ when the Moon is still seen on the day of the new moon, the day is Sinīvālī; when its last digit is gone, Kuhū
+E Kuhū, a name.
+
+## meru, himavat, hemakūṭa, bhārata | मेरु, हिमवत्, हेमकूट, भारत | the land we live on
+W Viṣṇupurāṇa ¦ 2.2.11 ¦ g_viSNupurANa-crit ¦ himavān hemakūṭaś ca niṣadhaś cāsya dakṣiṇe ¦ Himavat, Hemakūṭa, and Niṣadha are the ranges south of Meru
+W Viṣṇupurāṇa ¦ 2.2.13 ¦ g_viSNupurANa-crit ¦ bhārataṃ prathamaṃ varṣaṃ tataḥ kiṃpuruṣaṃ smṛtam / harivarṣaṃ tathaivānyan meror dakṣiṇato dvija ¦ Bhārata is the first land, then comes Kiṃpuruṣa, and then another one, Harivarṣa, all of them south of Meru
+W Nīlakaṇṭha himself ¦ on 4.11, L11.32 ¦ nilakantha ¦ merupṛṣṭhasya svargatvaṃ tatparito nandanavanaṃ ca nāsmābhiḥ nirasyate ¦ that the top of Meru is the world of the gods and that the Nandana grove lies round it, we do not reject
+D In the Purāṇas Meru is 84,000 yojanas high. Āryabhaṭa gives it one yojana, and Nīlakaṇṭha shows why: from India on it would hide stars that we see (L11.3).
+E names.
+
+## the power that holds the Earth | धारणात्मिका शक्तिः | how a globe can stay in the sky
+W Sūryasiddhānta ¦ 12.32, quoted at G13.61 ¦ nilakantha ¦ madhye samantādaṇḍasya bhūgolo vyomni tiṣṭhati / bibhrāṇaḥ paramāṃ śaktiṃ brahmaṇo dhāraṇātmikām ¦ the globe of the Earth stands in the sky, in the very middle of the egg, bearing the highest power of brahman, the one that holds
+W Raṅganātha ¦ on Sūryasiddhānta 12.32 ¦ scan: Sūryasiddhānta, Calcutta 1859, p. 310 ¦ nanvākāśe nirādhāravastuno'vasthānāsambhavāt kathamavasthito bhūmigola ityato bhūgolaviśeṣaṇamāha. brahmaṇaḥ paramāṃ śaktiṃ dhāraṇātmikāṃ nirādhārāvasthānarūpāṃ bibhrāṇo dhārayan ¦ but how can the globe of the Earth stay there, since a thing without support cannot stay in the sky? That is why he adds: bearing the highest power of brahman, the one that holds, which is to stand without support
+W Nīlakaṇṭha himself ¦ on 2.13, G13.56 ¦ nilakantha ¦ yato jagadaṇḍamadhya eva sarveṣāṃ dravyāṇāṃ pipatiṣā tato bhūmyavayavāśca sarve'pyahamahamikayā tatra patantaḥ parasparaṃ pratibaddhatvāt tāmeva golākārāṃ piṇḍīkurvanti ¦ all things want to fall to the middle of the egg of the world and nowhere else. So the parts of the Earth all fall there too, each wanting to be first, and because they hold one another back they pack themselves together into just this Earth, round as a ball
+E the power that holds.
+
+## vyāsa | व्यास | the one who divides the Veda
+W Viṣṇupurāṇa ¦ 3.3.5 ¦ g_viSNupurANa-crit ¦ dvāpare dvāpare viṣṇur vyāsarūpī mahāmune / vedam ekaṃ sa bahudhā kurute jagato hitaḥ / vīryaṃ tejo balaṃ cālpaṃ manuṣyāṇām avekṣya ca ¦ in every Dvāpara, great sage, Viṣṇu takes the form of Vyāsa and makes many Vedas out of the one, for the good of the world, because he sees how small the courage, the fire, and the strength of people have become
+W Viṣṇupurāṇa ¦ 3.3.19 ¦ g_viSNupurANa-crit ¦ jātukarṇo 'bhavan mattaḥ kṛṣṇadvaipāyanas tataḥ / aṣṭāviṃśatir ity ete vedavyāsāḥ purātanāḥ ¦ after me came Jātukarṇa, and then Kṛṣṇa Dvaipāyana: these are the 28 Vyāsas of old
+E Vyāsa, a name.
+
+## gotra, saptarṣi, agastya | गोत्र, सप्तर्षि, अगस्त्य | families, and the seers they come from
+W Baudhāyana, quoted in the Vācaspatya ¦ gotra ¦ scan: Vācaspatya, p. 2696 ¦ saptānāmṛṣīṇāmagastyāṣṭamānāṃ yadapatyaṃ tadgotramiti ¦ what descends from the seven seers, with Agastya as the eighth, is a gotra
+W the commentary on Āpastamba's rules for the house ¦ on the seats laid out for the seers ¦ g_ApastambagRhyasUtra-comm ¦ viśvāmitro jamadagnirbharadvājo gautamo 'trirvasiṣṭhaḥ kaśyapa ityete saptarṣayaḥ ¦ Viśvāmitra, Jamadagni, Bharadvāja, Gautama, Atri, Vasiṣṭha, Kaśyapa: these are the Seven Seers
+W Amara ¦ 1.3.229 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ saptarṣayo marīcyatrimukhāścitraśikhaṇḍinaḥ ¦ the Seven Seers: Marīci, Atri, and the others
+D There are two lists of the seven. The one with Marīci names the sons of Brahmā, the other one the forefathers of the families.
+E line, family; the Seven Seers, in the sky the Big Dipper; Agastya, in the sky Canopus.
+X "Gotra is a lineage reckoned through a Vedic ancestor".
+
+## sāvitrī | सावित्री | the verse to the Sun
+W Yāska ¦ Nirukta 10.31 ¦ g_yAska-nirukta ¦ savitā.sarvasya.prasavitā ¦ Savitṛ: the one who sets everything going
+W Śaṅkara ¦ on Chāndogya 5.2.7 ¦ g_chAndogyopaniSad-comm ¦ savituḥ sarvasya prasavituḥ ¦ of Savitṛ: of the one who sets everything going
+W Manu ¦ 2.170 ¦ g_manusmRti ¦ tatrāsya mātā sāvitrī pitā tv ācārya ucyate ¦ at this birth the Sāvitrī is his mother, and the teacher is called his father
+E Sāvitrī, a name.
+
+## svādhyāya, vedāṅga, rahasya | स्वाध्याय, वेदाङ्ग, रहस्य | what a pupil learns
+W Patañjali ¦ Mahābhāṣya, Paspaśā ¦ g_pataJjali-vyAkaraNamahAbhASya ¦ brāhmaṇena niṣkāraṇaḥ dharmaḥ ṣaḍaṅgaḥ vedaḥ adhyeyaḥ jñeyaḥ iti ¦ a Brahmin has to study and to know the Veda with its six limbs, as what is right, and without asking for a further reason
+W the Śikṣā, quoted in the Vācaspatya ¦ vedāṅga ¦ scan: Vācaspatya, p. 4967 ¦ chandaḥ pādau tu vedasya hastau kalpo'tha paṭhyate / jyotiṣāmayanaṃ cakṣurniruktaṃ śrotramucyate / śikṣā ghrāṇaṃ tu vedasya mukhaṃ vyākaraṇaṃ smṛtam ¦ meter is the feet of the Veda, the books on the rites its hands, the science of the stars its eyes, the explaining of words its ears, phonetics its nose, and grammar its mouth
+W Medhātithi ¦ on Manu 2.140 ¦ scan: Manu with six commentaries, 1886, p. 204 ¦ rahasyamupaniṣadaḥ ¦ "what is taught in private": the Upaniṣads
+W Medhātithi ¦ on Manu 4.98 ¦ scan: Manu with six commentaries, 1886, p. 504 ¦ chandāṃsi mantrabrāhmaṇasamudāyātmakān vedān paṭhet ¦ "the meters": the Vedas, which are made up of the mantras and the Brāhmaṇas
+D "Others explain rahasya as the meaning of the Veda," says Medhātithi at the same place.
+E svādhyāya: studying one's own Veda; vedāṅga: limb of the Veda; rahasya: the Upaniṣads.
+X "secret teaching", "esoteric instruction".
+
+## daṇḍa; bheda | दण्ड; भेद | the four punishments; the four ways to get the better of an enemy
+W King Dyumatsena to his son ¦ Mahābhārata 12.259.19 to 20, quoted at L49.37 ¦ gretil/mbh_12 ¦ purā dhigdaṇḍa evāsīd vāgdaṇḍas tadanantaram / āsīd ādānadaṇḍo 'pi vadhadaṇḍo 'dya vartate ¦ long ago there was only the punishment of a "shame on you"; after it came punishment by words. There was loss of property too, and today there is punishment by death
+W Bṛhaspati ¦ 1.1.91 ¦ g_bRhaspatismRti-vyavahArakANDa ¦ vāgdaṇḍaś caiva dhigdaṇḍo viprādhīnau tu tāūbhau / arthadaṇḍavadhāv uktau rājāyatāv ubhāv api ¦ punishment by words and the "shame on you" both belong to the Brahmins; loss of property and death both belong to the king
+W Vācaspatya ¦ dhigdaṇḍa ¦ scan: Vācaspatya, p. 3890 ¦ dhigiti daṇḍaḥ. nirbhartsanarūpe daṇḍe ¦ the punishment "dhik!": a punishment that is a scolding
+W Śabdakalpadruma ¦ bheda ¦ scan: Śabdakalpadruma 3, p. 542 ¦ śatruvaśīkaraṇopāyacatuṣṭayāntargatatṛtīyopāyaḥ ¦ the third of the four ways to get an enemy into one's power
+W Matsyapurāṇa, quoted there ¦ chapter 222 ¦ scan: Śabdakalpadruma 3, p. 542 ¦ ātmīyāṃ darśayedāśāṃ parasmāddarśayedbhayam / evaṃ hi darśayedbhinnān yathāvadvaśamānayet ¦ one should show them hope on one's own side and fear on the other; when they are divided in this way, one can bring them into one's power
+E daṇḍa: punishment; bheda in L49.1: sowing fear.
+X "penalty"; for bheda "drawing a distinction", which was a mistake.
+
+## āropa | आरोप | reading into a thing what is not there
+W Gauḍapāda ¦ Āgamaśāstra 2.17 ¦ g_gauDapAda-AgamazAstra ¦ aniścitā yathā rajjur andhakāre vikalpitā / sarpadhārādibhir bhāvais ¦ as a rope that is not made out in the dark is taken for a snake, for a trickle of water, and the like
+W Gauḍapāda ¦ Āgamaśāstra 2.18 ¦ g_gauDapAda-AgamazAstra ¦ niścitāyāṃ yathā rajjvāṃ vikalpo vinivartate ¦ and when the rope is made out, the wrong idea goes
+E read into things.
+X "superimposed".
+
+## kusumapura | कुसुमपुर | the City of Flowers
+W Bhāskara I ¦ on 2.1, G01.62 ¦ bhaskara ¦ kusumapuraṃ pāṭaliputraṃ ¦ Kusumapura is Pāṭaliputra
+W Bhāskara I ¦ on 2.1, G01.63 ¦ bhaskara ¦ evamanuśrūyate— ayaṃ kila svāyaṃbhuvasiddhāntaḥ kusumapuranivāsibhiḥ kṛtibhiḥ pūjitaḥ, satsvapi pauliśa-romaka-vāsiṣṭha-sauryeṣu ¦ one hears that it was the system of the one who came to be by himself that the learned people living in Kusumapura held in honor, although there were also those of Pauliśa, Romaka, Vasiṣṭha, and the Sun
+E Kusumapura, a name; today Patna.

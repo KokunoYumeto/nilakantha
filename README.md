@@ -1,6 +1,6 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 465 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 327 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 489 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 351 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 
@@ -16,7 +16,7 @@ Some places to begin with, by the passages of `commentary.jsonl`:
 | L09 | The boat on the river, and whether the Earth turns or the stars. |
 | L47 | How Parameśvara watched the sky for fifty-five years, and why everybody should test the numbers before teaching them. The days of fourteen eclipses and eleven meetings of planets stand there, from 1384 to 1498. We calculated all of them, and they fit: [the table](observations.tsv). (K. Chandra Hari had calculated thirteen of the eclipses in 2003, with the same dates, and Michio Yano in 2019 the four meetings of planets that Nīlakaṇṭha saw himself.) |
 
-Verses 15 to 26 of the first chapter are explained by Nārāyaṇa, his patron, whose commentary Nīlakaṇṭha put into his own.
+Verses 15 to 26 of the first chapter are explained by Nārāyaṇa, the head of the Nambudiri Brahmins. Nīlakaṇṭha had shown him the reasons when he was young, had got him to write them down, and put his commentary into his own.
 
 ## Where the Sanskrit comes from
 
@@ -28,7 +28,7 @@ From the Trivandrum print: *The Āryabhaṭīya of Āryabhaṭācārya with the 
 
 At two places in the first chapter something is lost, in the manuscripts too: at the end of what is said on verse 16, and from the end of verse 18 to the beginning of verse 20.
 
-**The English.** How it was made, with the whole instruction, every change, and the test of the reading: [translation-20261228](translation-20261228/).
+**The English.** How it was made, with the whole instruction, every change, and the tests of the reading: [translation-20261228](translation-20261228/). On 29 December 2026 the words for the gods, the ages, the rites, and the like were chosen anew, after Nīlakaṇṭha himself and the old commentators, and the whole English was gone through again with them: [glossary](glossary/).
 
 We know of no older translation of the whole commentary into any language. Parts have been translated: by K. Ramasubramanian and M. D. Srinivas (2010) from what he says about roots, the circumference, and the endless series; by K. Mahesh, D. G. Sooryanarayan, and K. Ramasubramanian (2021) proofs in which figures are cut apart; by Kim Plofker (2007) a part of the proof for the sum of cubes. The translator did not have them.
 
@@ -39,8 +39,9 @@ We know of no older translation of the whole commentary into any language. Parts
 | `commentary.jsonl` | The whole book in its order, one piece a line: passage, chapter, verses, numbers of the first and the last sentence, kind (verse of Āryabhaṭa, other verse, prose, heading), page of the print, Sanskrit, English, source of a quoted verse, notes. |
 | `passages.tsv` | The 95 passages with their titles and pages. G is the chapter on mathematics, K the reckoning of time, L the sphere. |
 | `verses-of-aryabhata.tsv` | The 108 verses alone, in Sanskrit and English, numbered as in the *Āryabhaṭīya*. |
+| `glossary/` | The words of his world, from brahman to the battles of planets: what he himself and the old commentators say about each, and the English chosen after them. With every quotation, its place, and every change this made in the English. |
 | `glossary.tsv` | The technical words in Devanagari and in Latin letters, with our English and remarks. |
-| `quotations.tsv` | Sentences from old books, and from this one, that say what some of the words mean, in Sanskrit and English. |
+| `quotations.tsv` | Sentences from old books, and from this one, that say what some of the technical words mean, in Sanskrit and English. |
 | `quoted-verses.tsv` | The verses that he quotes or has made himself, and the book each comes from, where it was found. |
 | `observations.tsv` | What Parameśvara and Nīlakaṇṭha saw in the sky, beside today’s calculation. The program is `programs/tr/sky.py`. |
 | `madhava-24-sines.tsv` | Mādhava's 24 Sines: the words, the numbers in them, and the exact values. |
@@ -56,11 +57,11 @@ We know of no older translation of the whole commentary into any language. Parts
 
 Nobody behind this edition is an expert on Sanskrit or on Indian astronomy. It was made by a person who checks whether things make sense, and by AI models that know something about both. If you know these texts and see something that is wrong, a word that should be chosen differently, or a better way to do all this, please tell us in an [issue](https://github.com/KokunoYumeto/nilakantha/issues). A line is enough, and it need not be polite.
 
-The glossary above all can be checked piece by piece: `glossary.tsv` has each word with our English, `quotations.tsv` the old sentences on which the choice of the loaded words rests. It is not a list for this book alone. The same words occur in [Brahmagupta’s two books](https://github.com/KokunoYumeto/brahmagupta), and [this page](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/sanskrit.md) shows them side by side, with the reason where the English differs.
+The glossary above all can be checked piece by piece: [glossary/witnesses.tsv](glossary/witnesses.tsv) has every old sentence on which the choice of a loaded word rests, with the place where one can look it up, and `glossary.tsv` has the technical words. It is not a list for this book alone. The same words occur in [Brahmagupta’s two books](https://github.com/KokunoYumeto/brahmagupta), and [this page](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/sanskrit.md) shows them side by side, with the reason where the English differs.
 
 ## To translate the book into another language
 
-Start from `commentary.jsonl`. Make a glossary in your language from `glossary.tsv` and `quotations.tsv`, put it in place of ours in [the instruction](translation-20261228/instruction.txt), and change the name of the language there. Translate Āryabhaṭa's verses first, with [their own instruction](translation-20261228/instruction-for-the-verses.txt): the commentary takes them apart word by word, and its words have to be the same. Give the translator whole passages, through a batch API if there is one. Then compare every sentence with the Sanskrit.
+Start from `commentary.jsonl`. Make a glossary in your language first, from `glossary/`, `glossary.tsv`, and `quotations.tsv`: go by what the old authors say, and not by our English. Put it in place of the word list in [the instruction](translation-20261228/instruction.txt), and change the name of the language there. Translate Āryabhaṭa's verses first, with [their own instruction](translation-20261228/instruction-for-the-verses.txt): the commentary takes them apart word by word, and its words have to be the same. Give the translator whole passages, through a batch API if there is one. Then compare every sentence with the Sanskrit.
 
 ## Rights
 

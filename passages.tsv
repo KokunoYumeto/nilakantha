@@ -1,5 +1,5 @@
 passage	chapter	verses	title	शीर्षकम्	pages of the print
-G01	Mathematics	1	Homage, and what the chapter is about	मङ्गलम्	I 1–3
+G01	Mathematics	1	Bowing to brahman, and what the chapter is about	मङ्गलम्	I 1–3
 G02	Mathematics	2	The places of the numbers	संख्यास्थानानि	I 3–4
 G03	Mathematics	3	Square and cube	वर्गघनौ	I 4–5
 G04	Mathematics	4	The square root	वर्गमूलम्	I 5–19
@@ -26,7 +26,7 @@ G24	Mathematics	24	Two factors from their product and their difference	गुण
 G25	Mathematics	25	Interest on interest	मूलफलानयनम्	I 150–153
 G26	Mathematics	26	The rule of three	त्रैराशिकम्	I 153–156
 G27	Mathematics	27	Fractions	सवर्णनम्	I 156–158
-G28	Mathematics	28	Working backwards	विपरीतकर्म	I 158–159
+G28	Mathematics	28	Working backward	विपरीतकर्म	I 158–159
 G29	Mathematics	29	Sums with one part missing	गच्छधनानयनम्	I 159–159
 G30	Mathematics	30	Beads and coins	गुलिकामूल्यम्	I 160–160
 G31	Mathematics	31	When two bodies meet	ग्रहयोगकालः	I 160–161
@@ -36,12 +36,12 @@ K02	The Reckoning of Time	3	Meetings and vyatīpātas	योगा व्यत�
 K03	The Reckoning of Time	4	High and low, and the years of Jupiter	उच्चनीचपरिवर्ता गुर्वब्दाश्च	II 3–4
 K04	The Reckoning of Time	5	Years, months, and days	सौरचान्द्रसावननाक्षत्राणि	II 4–5
 K05	The Reckoning of Time	6	Intercalary months and omitted days	अधिमासा अवमदिनानि च	II 5–6
-K06	The Reckoning of Time	7, 8	The years of people, ancestors, and the shining ones	मनुष्यपितृदिव्यवर्षाणि	II 6–8
-K07	The Reckoning of Time	9	The rise and the decline of a yuga	उत्सर्पिण्यवसर्पिणी च	II 8–12
+K06	The Reckoning of Time	7, 8	The years of people, of the ancestors, and of the gods	मनुष्यपितृदिव्यवर्षाणि	II 6–8
+K07	The Reckoning of Time	9	The rise and the decline of a cycle	उत्सर्पिण्यवसर्पिणी च	II 8–12
 K08	The Reckoning of Time	10	When Āryabhaṭa was twenty-three	आर्यभटस्य जन्मकालः	II 12–18
 K09	The Reckoning of Time	11	The beginning of time	कालप्रवृत्तिः	II 18–19
 K10	The Reckoning of Time	12, 13, 14, 15	The orbits and their order	ग्रहकक्ष्याः	II 19–27
-K11	The Reckoning of Time	16	The lords of the hours and of the days	होरेशा दिनपाश्च	II 27–31
+K11	The Reckoning of Time	16	The rulers of the hours and of the days	होरेशा दिनपाश्च	II 27–31
 K12	The Reckoning of Time	17, 18, 19, 20, 21	Eccentric circles and circles of high and low	प्रतिमण्डलोच्चनीचवृत्तानि	II 31–54
 K13	The Reckoning of Time	22, 23, 25	From the mean planet to the true one	स्फुटीकरणम्	II 54–64
 L01	The Sphere	1	The ecliptic	अपमण्डलम्	III 1–3
@@ -76,8 +76,8 @@ L29	The Sphere	29	The base of the gnomon	शङ्क्वग्रम्	III 5
 L30	The Sphere	30	Where the Sun rises and sets	अर्काग्रा	III 58–63
 L31	The Sphere	31	The Sun due east or due west	समशङ्कुः	III 63–67
 L32	The Sphere	32	The Sun at noon	मध्याह्नशङ्कुच्छाये	III 67–72
-L33	The Sphere	33	The dṛkkṣepa	दृक्क्षेपः	III 72–81
-L34	The Sphere	34	The dṛggati, and the shift of sight	दृग्गतिर्लम्बनं च	III 81–86
+L33	The Sphere	33	The ecliptic zenith distance	दृक्क्षेपः	III 72–81
+L34	The Sphere	34	The zenith distance in longitude, and the shift of sight	दृग्गतिर्लम्बनं च	III 81–86
 L35	The Sphere	35	The correction for the latitude of the place	आक्षदृक्कर्म	III 86–89
 L36	The Sphere	36	The correction for the solstices	आयनदृक्कर्म	III 89–95
 L37	The Sphere	37	What covers what	ग्राह्यग्राहकौ	III 95–96

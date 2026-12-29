@@ -1,0 +1,12 @@
+# regular expression | new words | why
+\b([Bb])ackwards\b	\1ackward	American form
+\b([Ff])orwards\b	\1orward	American form
+\b([Gg]o|[Gg]oes|[Gg]oing|way|carried|carries|carry|carrying|once) round\b	\1 around	American form
+\bcarries that point round\b	carries that point around	American form
+\bturning it round and round\b	turning it around and around	American form
+\b(things|stars) round\b(?=[.; ]|$)	\1 around	American form
+\b([Cc])orrection(s?) for visibility\b	\1orrection\2 for the observer	one name for one thing: dṛkkarma, darśanasaṃskāra
+through the ascendants\b	through the ascendant	the circle through the rising and the setting point has one name
+\bsetting ascendant\b	descendant	lagna and astalagna: the ascendant and the descendant
+\brising and setting ascendants\b	ascendant and the descendant	the same
+\b([Tt])he own ecliptic zenith distance\b	\1he meridian point’s own ecliptic zenith distance	svadṛkkṣepa: the zenith distance that belongs to the point of the ecliptic on the meridian

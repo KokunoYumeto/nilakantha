@@ -57,7 +57,7 @@ def body(rows):
             out.append(r'\HeadC{%s}{%s}{%s}{%s}{%s}{%s}' % (key, pdf((vs + '. ' if vs else '') + te), ('Verse ' if len(v) == 1 else 'Verses ') + vs if v else '', en(te), ('आर्या ' if len(v) == 1 else 'आर्याः ') + vs.translate(DN) if v else '', ts)); by = 'G18' <= p <= 'G26'; chap.append((key, en(titles.CHAPTERS[p[0]][0]) + (', ' + ('verse ' if len(v) == 1 else 'verses ') + vs if v else '') + (' (Nārāyaṇa)' if by else ''), titles.CHAPTERS[p[0]][2] + (' ' + vs.translate(DN) if v else '') + (' (नारायणः)' if by else '')))
         X = [x for x in u['items'] if a <= x['n'] <= b]; s = ''; me = ''; e, T = with_notes(e, [q for n in range(a, b + 1) for q in NOTES.get('%s.%d' % (p, n), [])]); e = en(e)
         if k == 'v' and back.source(p, a, b): e += r' \Src{%s}' % en(back.source(p, a, b))
-        if k == 'a' and T: e = re.sub('[\uE200-\uE2FF]', '', e) + r'\footnotemark{}'; LATER = r'\footnotetext{%s}' % ' '.join(T)
+        if k == 'a' and T: e = re.sub('[\uE200-\uE2FF]', '', e) + r'\footnotemark{}'; LATER = r'\footnotetext{%s}' % r'\par '.join(T)
         else: e = re.sub('(?<=[\uE200-\uE2FF])(?=[\uE200-\uE2FF])', r'\\NoteSep{}', e); e = re.sub('[\uE200-\uE2FF]', lambda m: r'\Note{%s}' % T[ord(m[0]) - 0xE200], e); LATER = ''
         for x in X:
             if x['page'] != page[0]: page[0] = x['page']; n = printed(x['page']); s += r'\PrSa{%s}{%d}' % (x['page'], n); me = me or r'\PrEn{%s}{%d}' % (x['page'], n)

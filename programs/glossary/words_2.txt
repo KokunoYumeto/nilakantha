@@ -1,0 +1,164 @@
+# Second part: time, books, ways of knowing, conduct.  29 December 2026, Claude Opus 5.6 at effort max.   Form as in words_1.txt
+
+## yuga | युग | the time after which the planets are together again
+W Nīlakaṇṭha himself ¦ on 3.8, K06.29 ¦ nilakantha ¦ yatra dvayorgrahayorapi yugapad bhagaṇaparipūrtiḥ syāt tat tayoreva yugam ¦ the time in which the revolutions even of two planets are completed together is the yuga of just those two
+W Nīlakaṇṭha himself ¦ on 3.8, K06.34 ¦ nilakantha ¦ sarveṣāṃ sādhāraṇaṃ yugaṃ yat tad dviṣaṭkaguṇaṃ divyaṃ varṣasahasram ¦ the yuga that is common to all of them is a thousand years of the gods, times twelve
+W Bhāskara I ¦ on 3.9, K09.43 ¦ bhaskara ¦ yujyante asmin grahā iti yugam ¦ yuga: that in which the planets are joined
+W Bhāskara I ¦ on 3.9, K09.29 ¦ bhaskara ¦ caitraśuklapratipadyardhodite savitari laṅkāyāṃ mīnameṣasandhau pravṛtto grahaḥ punarmīnameṣasandhau caitraśuklapratipadi saviturardhodaye laṅkāyāṃ yāvatā kālena prāpnoti tāvatkālo yugamiti ¦ a planet sets out where the Fishes and the Ram meet, at Laṅkā, on the first day of the bright half of Caitra, with the Sun half risen: the time it takes until it is there again, with the Sun half risen at Laṅkā on that day, is a yuga
+W Sūryadeva ¦ on 3.8 ¦ scan: Sarma 1976, p. 91 ¦ yasyādāvante ca grahāssarve samaliptībhūtāḥ ¦ the one at whose beginning and end all the planets stand at the same minute
+W Bhāskara I ¦ on 3.8, K08.8-10 ¦ bhaskara ¦ asmākaṃ tu yugapādāḥ sarva eva ca tulyakālāḥ / paurāṇikaistu bhinnakālā vyākhyātāḥ ¦ for us all the four parts of the yuga are of equal length; the people of the Purāṇas give them different lengths
+W Manu ¦ 1.81-82 ¦ g_manusmRti ¦ catuṣpāt sakalo dharmaḥ satyaṃ caiva kṛte yuge / itareṣv āgamād dharmaḥ pādaśas tv avaropitaḥ ¦ in the Kṛta age dharma stood whole, on four feet, and truth too; in the others it was brought down by one foot after another
+E of the planets: cycle, the cycle that all the planets share; of its four parts: age, and Kṛta, Tretā, Dvāpara, Kali are their names; caturyuga: the cycle of the four ages.
+X "yuga" left in Sanskrit with nothing said, so that an exact term of astronomy looked like mysticism.
+
+## kalpa, brāhma divasa, pralaya | कल्प, ब्राह्म दिवस, प्रलय | a day of Brahmā
+W Nīlakaṇṭha himself ¦ Siddhāntadarpaṇa, on verse 2 ¦ scan: Sarma 1976, p. 4 ¦ yugasahasrātmakatvāt kalpākhyasya brahmadivasasya ¦ since the day of Brahmā, which is called kalpa, is made up of a thousand yugas
+W Nīlakaṇṭha himself ¦ on 3.8, K06.37 ¦ nilakantha ¦ tatra divasaśabdenāharevocyate nāhorātraḥ / tena tāvatī rātriśca ¦ the word "day" here means only the daytime, not the day and night; so the night is just as long again
+W Nīlakaṇṭha himself ¦ on 3.8, K06.41 ¦ nilakantha ¦ pralayakālaśca tāvān ¦ and the time of pralaya is just as long
+W Nīlakaṇṭha himself ¦ on 3.8, K06.43 ¦ nilakantha ¦ tasya rātrau grahāṇāmabhāvād ¦ because there are no planets in his night
+W Vācaspatya ¦ kalpa ¦ scan: Vācaspatya, p. 1815 ¦ dinarūpe jagatāṃ ceṣṭāsampādake ca kālabhede ¦ the time that is his day, in which the worlds move
+D In the Purāṇas it is a thousand cycles of the four ages, for Āryabhaṭa 1,008, because 14 Manus of 72 cycles each make just that (Bhāskara I on 3.8).
+E kalpa: a day of Brahmā. In L47.17 it is another word: the books on how to carry out the rites.
+X "kalpa" left in Sanskrit.
+
+## nāḍikā, ghaṭikā; vināḍikā; prāṇa | नाडिका, घटिका; विनाडिका; प्राण | a sixtieth of a day, a sixtieth of that, one breath
+W Āryabhaṭa ¦ 3.1, K01.11 ¦ nilakantha ¦ ṣaṣṭirnāḍyo divasaḥ ṣaṣṭiśca vināḍikā nāḍī ¦ sixty nāḍīs are a day, and sixty vināḍikās a nāḍī
+W Nīlakaṇṭha himself ¦ on 3.2, K01.19 ¦ nilakantha ¦ ārkṣyā vināḍyāḥ ṣaṣṭyaṃśa eva madhyamavṛttyā gurvakṣaroccāraṇakālaḥ ¦ a sixtieth of a vināḍī of the stars is the time it takes to say one long syllable at an even pace
+W Nīlakaṇṭha himself ¦ on 3.2, K01.20 ¦ nilakantha ¦ svasthasya jantorniḥśvāsaśca tasyā eva ṣaḍaṃśaḥ ¦ and one breath of a creature at rest is a sixth of that same vināḍī
+E nāḍikā, ghaṭikā: a sixtieth of a day (24 of our minutes); vināḍikā: a sixtieth of that (24 seconds); prāṇa: a breath (4 seconds).
+
+## Veda, śruti, śākhā | वेद, श्रुति, शाखा | what is heard
+W Manu ¦ 2.10 ¦ g_manusmRti ¦ śrutis tu vedo vijñeyo dharmaśāstraṃ tu vai smṛtiḥ ¦ by "what is heard" is meant the Veda, by "what is remembered" the teaching about dharma
+W Mādhava, brother of Sāyaṇa ¦ Kālanirṇaya, the work Nīlakaṇṭha quotes ¦ scan: Sarma 1977, p. 21, note 2 ¦ pratyakṣaṃ śrotragrāhyo 'kṛtrimo vedākhyo 'kṣararāśiḥ ¦ the body of syllables called Veda, taken in by the ear and not made by anybody
+W Śabdakalpadruma ¦ veda, after the Vedānta ¦ scan: Śabdakalpadruma 4, p. 496 ¦ dharmmabrahmapratipādakamapauruṣeyavākyam ¦ speech that does not come from a person and sets out dharma and brahman
+W Śabdakalpadruma ¦ veda, after the Purāṇas ¦ scan: Śabdakalpadruma 4, p. 496 ¦ brahmamukhanirgatadharmmajñāpakaśāstram ¦ the teaching that came out of Brahmā's mouth and makes dharma known
+W Nīlakaṇṭha himself ¦ on 4.48, L47.35 ¦ nilakantha ¦ nānāśākhāsvāmnātaiḥ vedavākyaireva ¦ by sentences of the Veda handed down in its different branches
+E the Veda, a name; śrūyate: we hear in the Veda.
+
+## smṛti; aitihya; pratyakṣa; anumāna | स्मृति; ऐतिह्य; प्रत्यक्ष; अनुमान | the four ways of knowing the time
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā, on Taittirīyāraṇyaka 1.2.1 ¦ scan: Sarma 1977, p. 22 ¦ atra smṛtiḥ sūryasiddhāntādayaḥ prabandhaviśeṣāḥ ¦ "what is remembered" here is particular works, the Sūryasiddhānta and the others
+W Nīlakaṇṭha himself ¦ the same place ¦ scan: Sarma 1977, p. 22 ¦ pratyakṣaṃ grahaṇagrahanakṣatrayogādidarśanam ¦ perception: seeing eclipses, meetings of planets and stars, and the like
+W Nīlakaṇṭha himself ¦ the same place ¦ scan: Sarma 1977, p. 22 ¦ aitihyaṃ sugurvādidṛṣṭasya grahaṇagrahayogādeḥ upadeśādavagamanam ¦ aitihya: learning, by being taught, of an eclipse, a meeting of planets, and so on, that a good teacher or somebody else has seen
+W Nīlakaṇṭha himself ¦ the same place ¦ scan: Sarma 1977, p. 22 ¦ vyāptigrahaṇasya bhūyodarśanāpekṣatvāt evaṃ vyāptiṃ gṛhītvā grahagatiranumīyate ¦ one grasps what always goes together by seeing it again and again, and from that one infers the motion of the planets
+W Mādhava ¦ Kālanirṇaya ¦ scan: Sarma 1977, p. 21, note 2 ¦ smṛtiranumeyaśrutimūlaṃ manvādiśāstram ¦ what is remembered: the teaching of Manu and others, whose root in the Veda is inferred
+E smṛti: the remembered teachings; aitihya: what has been handed down; pratyakṣa: what one sees; anumāna: inference.
+X "received testimony" for aitihya, which says nothing of the seeing.
+
+## purāṇa, itihāsa | पुराण, इतिहास | the old accounts
+W Yāska ¦ Nirukta 3.19 ¦ g_yAska-nirukta ¦ purānam.kasmāt,.purā.navam.bhavati ¦ why purāṇa? Because it was new long ago
+W Viṣṇupurāṇa ¦ 3.6.24 ¦ g_viSNupurANa-crit ¦ sargaś ca pratisargaś ca vaṃśo manvantarāṇi ca / sarveṣv eteṣu kathyante vaṃśānucaritaṃ ca yat ¦ how the world comes forth, how it comes forth again, the lines of descent, the times of the Manus, and the deeds of those lines: this is told in all of them
+W Nīlakaṇṭha himself ¦ on 4.11, L11.34 ¦ nilakantha ¦ yadyat pramāṇāntaraviruddhaṃ tattadevāsmābhirguṇavādatayā nirasyate, na punaraviruddhamapi ¦ only what goes against another means of knowledge do we set aside, as a figure of speech, and not what does not
+W Nīlakaṇṭha himself ¦ on 4.11, L11.41 ¦ nilakantha ¦ tairucyamāna upāsanādiḥ asmābhirapi nāpahriyata iti ¦ and what they teach, holding a thing in the mind and the like, we do not take away from them
+E the Purāṇas, the name of a class of books, at the first place "the old accounts, the Purāṇas"; itihāsa: accounts of what happened.
+
+## mantra, vidhi, arthavāda | मन्त्र, विधि, अर्थवाद | three kinds of sentences in the Veda
+W Yāska ¦ Nirukta 7.12 ¦ g_yAska-nirukta ¦ mantrā.mananāt ¦ mantra: from thinking
+W Śabara ¦ Mīmāṃsāsūtra 1.1.2 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ codaneti kriyāyāḥ pravartakaṃ vacanam āhuḥ ¦ they call it a command: a sentence that makes one act
+W Jaimini ¦ Mīmāṃsāsūtra 1.2.7 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ vidhinā tv ekavākyatvāt stutyarthena vidhīnāṃ syuḥ ¦ since they form one sentence with a command, they are there to praise what is commanded
+E mantra, a name, with this note; vidhi: a command to do something, a rule; arthavāda: words of praise.
+X "injunction", "Vedic formulas".
+
+## upāsana, sandhyā | उपासन, सन्ध्या | keeping the mind on something; where day and night meet
+W Śaṅkara ¦ on Taittirīya 1.3 ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ upāsanaṃ ca yathāśāstraṃ tulyapratyayasantatir asaṅkīrṇā cātatpratyayaiḥ ¦ upāsana is an unbroken flow of one and the same thought, as the teaching gives it, with no other thought mixed in
+W Śaṅkara ¦ the same place ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ loke gurum upāste, rājānam upāsta iti / yo hi gurvādīn santatam upacarati sa upāsta ity ucyate ¦ in ordinary speech too one says "he does upāsana of his teacher, of the king": it is said of somebody who constantly attends on a teacher or the like
+W Dakṣa, quoted by Nīlakaṇṭha ¦ L47.26 ¦ nilakantha ¦ ahorātrasya yaḥ sandhiḥ sūryanakṣatravarjitaḥ / sā tu sandhyā samākhyātā munibhistattvadarśibhiḥ ¦ where day and night meet, with neither Sun nor stars, is called sandhyā by the sages who see things as they are
+E sandhyā: the meeting of day and night, twilight; sandhyām upās-: to keep the twilight, which he himself describes: standing in the morning and saying the Sāvitrī verse until the Sun is seen; upāsana elsewhere: contemplation.
+X "worship".
+
+## sūtra | सूत्र | a few words that point to much
+W Vācaspatya, an old verse ¦ sūtra ¦ scan: Vācaspatya, p. 5326 ¦ svalpākṣaramasandigdhaṃ sāravadviśvatomukham / astobhamanavadyaṃ ca sūtraṃ sūtravido viduḥ ¦ of few syllables, not doubtful, full of substance, facing every way, with nothing idle, and without fault: that is a sūtra, say those who know sūtras
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā, on Āryabhaṭa ¦ scan: Sarma 1977, p. xxv, from p. 41 ¦ yā kācid kasyacid yuktiḥ karma vā sambhavet, kvacit sarvaṃ sūcitaṃ sūtreṇa sarvayuktinidhinā ¦ whatever reasoning or operation may occur to anybody, somewhere it is all hinted at by the sūtra, the treasury of all reasoning
+W Nīlakaṇṭha himself ¦ on 4.49, L48.30 ¦ nilakantha ¦ yugānurūpeṇālpenaiva prabandhena sūtrarūpeṇa gaṇitanyāyakalāpaḥ kārtsnyena nibaddha ¦ the whole body of principles of mathematics is put into a quite small work, in the form of sūtras, as suits our age
+E rule, or verse where it states no rule; the note at the first place says what a sūtra is.
+X "sūtra" left in Sanskrit.
+
+## śāstra; siddhānta; tantra; karaṇa | शास्त्र; सिद्धान्त; तन्त्र; करण | science; system; treatise; handbook
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā ¦ scan: Sarma 1977, p. 8 ¦ śiṣyāṇāṃ grahagatiparīkṣāsāmarthyāpādanameva śāstraprayojanam ¦ the only purpose of the science is to make the students able to test the motion of the planets
+W Kumārila ¦ Ślokavārttika, Śabda 4 ¦ g_kumArila-mImAMsazlokavArttika-comm ¦ pravṛttirvā nivṛttirvā nityena kṛtakena vā / puṃsāṃ yenopadiśyeta tacchāstramabhidhīyate ¦ that by which people are taught to do something or to refrain from it, whether it has always been there or was made, is called śāstra
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā ¦ scan: Sarma 1977, p. 7 ¦ āryabhaṭaḥ parīkṣāprakāraṃ tadupayogi yuktikalāpaṃ ca pradarśayitumeva siddhāntaṃ cakāra ¦ Āryabhaṭa made his siddhānta only to show how to test, and the reasoning one needs for it
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā ¦ scan: Sarma 1977, p. 6 ¦ yaḥ siddhānto darśanāvisaṃvādī bhavati so'nveṣaṇīyaḥ ¦ one has to look for the siddhānta that does not disagree with what is seen
+W Vātsyāyana ¦ Nyāyabhāṣya 1.1.1 ¦ g_gautama-nyAyasUtra-comm ¦ asty ayam ity anujñāyamāno 'rthaḥ siddhāntaḥ ¦ a matter that is accepted, "so it is", is a siddhānta
+W Bhāskara II ¦ Siddhāntaśiromaṇi, quoted in the Vācaspatya ¦ scan: Vācaspatya, p. 5295 ¦ truṭyādipralayāntakālakalanā mānaprabhedaḥ kramāccāraśca dyusadāṃ dvidhā ca gaṇitaṃ praśnāstathā sottarāḥ / bhūdhiṣṇyagrahasaṃsthiteśca kathanaṃ yantrādi yatrocyate siddhāntaḥ sa udāhṛto'tra gaṇitaskandhaprabandhe budhaiḥ ¦ the reckoning of time from the smallest part to the end of the world, the kinds of measures, the courses of the planets, both kinds of mathematics, questions with their answers, where the Earth, the stars, and the planets stand, and the instruments: a book in which these are told is called a siddhānta
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā ¦ scan: Sarma 1977, p. 8 ¦ karaṇānāmeva hi vyāvahārikatvaṃ sūkṣmatvaṃ ca syāt ¦ only the handbooks are for daily use and exact
+S K. V. Sarma (1977, pp. xvii, xxvi) says system for siddhānta and astronomical manual for karaṇa.
+E śāstra: science, treatise; siddhānta: system of astronomy, or the full treatise on it, and in titles the title stays; tantra: treatise; karaṇa: handbook.
+X "siddhānta" left in Sanskrit.
+
+## āpta, āgama, upadeśa, sampradāya | आप्त, आगम, उपदेश, सम्प्रदाय | teaching handed on by people who have seen
+W Vātsyāyana ¦ Nyāyabhāṣya 1.1.7 ¦ g_gautama-nyAyasUtra-comm ¦ āptaḥ khalu sākṣātkṛtadharmā yathādṛṣṭasyārthasya cikhyāpayiṣayā prayukta upadeṣṭā ¦ somebody who can be relied on: a teacher who has seen the thing for himself and is moved by the wish to make it known just as he saw it
+W Vātsyāyana ¦ the same place ¦ g_gautama-nyAyasUtra-comm ¦ ṛṣyāryamlecchānāṃ samānaṃ lakṣaṇam ¦ the mark is the same for seers, for Āryas, and for foreigners
+W the Ajitā on Kumārila, quoted by Nīlakaṇṭha ¦ G28.8 ¦ nilakantha ¦ tato niścitānvayasya parasmai gaṇitaliṅgopadeśaḥ, tatastasyāptopadeśāvagatānvayasyānumānaṃ saṃvādaḥ parasmai copadeśa iti saṃ(pā? pra)dāyāvicchedāt prāmāṇyam ¦ then the one who has made sure of the connection teaches the calculation, from which one infers, to another. This one has learned the connection from somebody whose word can be relied on; he infers, sees that it agrees, and teaches it to the next. Because the handing on is not broken, it is a means of knowledge
+E a person whose word can be relied on; what has been handed down; teaching; the handing on from teacher to pupil.
+
+## guru, ācārya, śiṣya | गुरु, आचार्य, शिष्य | teacher and pupil
+W Yāska ¦ Nirukta 1.4 ¦ g_yAska-nirukta ¦ ācāryaḥ.kasmād.ācārya.ācāram.grāhayaty.ācinoty.arthān.ācinoti.buddhim.iti.vā ¦ why ācārya? He makes one take up the way of life, or he heaps up meanings, or he builds up the understanding
+W Manu ¦ 2.140 ¦ g_manusmRti ¦ upanīya tu yaḥ śiṣyaṃ vedam adhyāpayed dvijaḥ / sakalpaṃ sarahasyaṃ ca tam ācāryaṃ pracakṣate ¦ the twice-born who takes a pupil in and teaches him the Veda, with its rites and with the Upaniṣads, is called an ācārya
+E teacher; for Āryabhaṭa: the master, the teacher.
+
+## dharma; sukṛta, puṇya; pāpa | धर्म; सुकृत, पुण्य; पाप | what is right and does good; the good and the wrong one has done
+W Śabara ¦ Mīmāṃsāsūtra 1.1.2 ¦ g_jaimini-mImAMsAsUtra-1-7-comm ¦ ya eva śreyaskaraḥ, sa eva dharmaśabdenocyate ¦ just what brings about the better is called by the word dharma
+W Amara ¦ 1.4.24 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ syāddharmamastriyāṃ puṇyaśreyasī sukṛtaṃ vṛṣaḥ ¦ dharma, puṇya, śreyas, sukṛta: one meaning
+W Nīlakaṇṭha himself ¦ on 3.9, K07.6 ¦ nilakantha ¦ tiraścāṃ manuṣyāṇāṃ ca vīryotkarṣo dharmotkarṣaśca utsarpiṇyākhyāvasthā ¦ when the strength and the dharma of animals and of people grow, that state is called the rise
+E dharma: what is right; dharmasūtra: the rules on what is right; sukṛta: the good one has done; puṇya: good, what does good; pāpa: wrong, one who does wrong.
+X "righteous", "merit".
+
+## karman, yajña, kratu, soma | कर्मन्, यज्ञ, क्रतु, सोम | rites and offerings
+W Śaṅkara ¦ on Bṛhadāraṇyaka 1.4.16 ¦ g_bRhadAraNyakopaniSadkANva-recension-comm ¦ yāgo devatāmuddiśya svatvaparityāgaḥ, sa eva parityāgaḥ, sa eva āsecanādhiko homaḥ ¦ an offering is giving up what is one's own, with a god in mind; the same with pouring into the fire is a homa
+W Śabdakalpadruma ¦ yajña ¦ scan: Śabdakalpadruma 4, p. 6 ¦ ijyate havirdīyate'tra ¦ where something is offered
+W Amara ¦ 2.7 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ sutvā tvabhiṣave kṛte ¦ sutvan: one who has done the pressing (of the soma)
+E karman in this sense: rite; yajña, kratu: offering, great offering; somasutvan: who has pressed the soma.
+X "sacrifice", in Christian use the giving of oneself or a slaughter.
+
+## prāyaścitta | प्रायश्चित्त | making good
+W Śabdakalpadruma, an old verse ¦ prāyaścitta ¦ scan: Śabdakalpadruma 3, p. 319 ¦ prāyaḥ pāpaṃ samuddiṣṭaṃ cittaṃ tasya viśodhanam ¦ *prāyas* is said to be the wrong, and *citta* its clearing away
+E putting things right; the rite that does so.
+X "expiation".
+
+## dvija, svādhyāya | द्विज, स्वाध्याय | born a second time when study begins
+W Manu ¦ 2.169 ¦ g_manusmRti ¦ mātur agre 'dhijananaṃ dvitīyaṃ mauñjibandhane ¦ first he is born from his mother, the second time when the girdle is tied on
+W Haradatta ¦ on Gautama 1.10 ¦ g_gautama-dharmasUtra1-3-comm ¦ tat upanayanaṃ dvitīyaṃ janma / tena saṃskṛto dvijo bhavatītyarthaḥ ¦ being taken to the teacher is the second birth: by it he becomes twice-born
+W Nīlakaṇṭha himself ¦ on 4.50, L49.25 ¦ nilakantha ¦ svādhyāyavidhinaiva vihitatvāt sāṅgavedādhyayanasya ¦ because the rule to study one's own Veda already prescribes studying it with its limbs
+E twice-born, with the explanation at the first place; svādhyāya: studying one's own Veda.
+
+## namas, praṇāma, maṅgala, āśis | नमस्, प्रणाम, मङ्गल, आशिस् | bowing, a good beginning, a good wish
+W Vācaspatya ¦ namas ¦ scan: Vācaspatya, p. 3966 ¦ svāpakarṣabodhakavyāpāre ¦ an act by which one shows that one stands lower
+W Bhāskara I ¦ on 1.1, A01.6 ¦ bhaskara ¦ prakarṣeṇa nipatya praṇipatya, praṇāmaṃ kṛtvetyarthaḥ ¦ bending all the way down: that is, having bowed
+W Bhāskara I ¦ on 2.1, G01.45 ¦ bhaskara ¦ iṣṭadevatāpraṇāmo hi bhaktyā prayuktaḥ svābhilaṣiteṣṭakāryavighātino vighnān vinihanti ¦ for bowing with devotion to the god one holds dear removes the hindrances to the work one wants to do
+W Patañjali ¦ Mahābhāṣya, Paspaśā ¦ g_pataJjali-vyAkaraNamahAbhASya ¦ maṅgalādīni hi śāstrāṇi prathante vīrapuruṣakāṇi ca bhavanti āyuṣmatpuruṣakāṇi ca ¦ treatises that begin with something of good promise spread widely, and their people become strong and live long
+W Śabdakalpadruma ¦ maṅgala ¦ scan: Śabdakalpadruma 3, p. 564 ¦ abhipretārthasiddhiḥ ¦ that what one has in mind succeeds
+W Śabdakalpadruma ¦ āśis ¦ scan: Śabdakalpadruma 1, p. 194 ¦ hitaprārthanaṃ, abhīṣṭavṛddhiprārthanam ¦ asking for somebody's good, asking that what he wishes for may grow
+E to bow; maṅgala: good promise, a good beginning; āśis: a good wish.
+X "homage", "auspicious", "invocation", "blessing".
+
+## tapas, vrata, śraddhā, bhakti, virakti | तपस्, व्रत, श्रद्धा, भक्ति, विरक्ति | what people do with themselves
+W Vyāsa ¦ on Yogasūtra 2.1 ¦ g_pataJjali-yogasUtra-with-bhASya ¦ tac ca cittaprasādanam abādhamānam anenāsevyam iti manyate ¦ and tapas, which clears the mind, is to be practiced as long as it does no harm
+W Vācaspatya ¦ tapas ¦ scan: Vācaspatya, p. 3231 ¦ kṣutpipāsāśītoṣṇādidvandvasahane ¦ bearing hunger and thirst, cold and heat, and the like
+W Vācaspatya ¦ vrata ¦ scan: Vācaspatya, p. 4995 ¦ samyaksaṅkalpajanitānuṣṭheyakriyāviśeṣarūpam ¦ something one carries out because one has firmly resolved on it
+W Vyāsa ¦ on Yogasūtra 1.20 ¦ g_pataJjali-yogasUtra-with-bhASya ¦ śraddhā cetasaḥ saṃprasādaḥ. sā hi jananīva kalyāṇī yoginaṃ pāti ¦ śraddhā is a clear and quiet mind; like a good mother it protects him
+W Sūryadeva ¦ on 2.1 ¦ scan: Sarma 1976, p. 33 ¦ śraddheyatvapradarśanamanyeṣāmapi śraddhotpādanārtham ¦ to show that people who know mathematics trust it, so that others may come to trust it too
+E tapas: hard discipline; vrata: resolve; śraddhā: trust; virakti: losing the taste for it.
+X "austerities", "vow", "faith", "detachment".
+
+## pravaha, āvaha | प्रवह, आवह | two of the seven winds
+W Nīlakaṇṭha himself ¦ on 3.9, K07.45 ¦ nilakantha ¦ avāgāvahatītyāvaha ucyate ¦ it is called Āvaha because it brings things down
+W Nīlakaṇṭha himself ¦ on 3.9, K07.50 ¦ nilakantha ¦ kadācidapi (na) viśrāntiriti tadvahanasya prakarṣāt pravahaśabdavācyatvam ¦ since the things in it are carried around and never rest, its carrying is the strongest, and so it is called Pravaha
+E the names stay, with his own explanation: Pravaha, "the one that carries on"; Āvaha, "the one that brings down".
+
+## vyatīpāta, vaidhṛta, gaṇḍānta | व्यतीपात, वैधृत, गण्डान्त | three moments in the course of Sun and Moon
+W Nīlakaṇṭha himself ¦ on 3.3, K02.19 ¦ nilakantha ¦ ekasmiṃścandrārkayogaparyaye'tra trayo vyatīpātāḥ cakravyatīpātaścakrārdhavyatīpātaḥ sārpamastakaśca ¦ while Sun and Moon together go around once there are three of them: at the full circle, at the half circle, and the one called the head of the Serpent
+W Parameśvara ¦ on 3.3 ¦ scan: Kern 1874, p. 53 ¦ raviśaśinoryoge cakrārdhe ekā vyatīpātassyāt. punastayoryoge cakre dvitīyo vyatīpātassyāt ¦ when Sun and Moon added together make half a circle there is one, and when they make a whole circle the second
+E the names stay, with what they are: moments when the places of Sun and Moon add up to half a circle or a whole one, held to be dangerous for beginnings.
+
+## daivajña, sāṃvatsara; nakṣatrasūcaka; paṅktidūṣaka | दैवज्ञ, सांवत्सर; नक्षत्रसूचक; पङ्क्तिदूषक | the astronomer, and the one who only pretends
+W Amara ¦ 2.8 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ sāṃvatsaro jyautiṣiko daivajñagaṇakāvapi ¦ the man of the year, the man of the stars, the knower of what is to come, the calculator: one meaning
+W Garga, quoted by Nīlakaṇṭha ¦ L48.27 ¦ nilakantha ¦ aviditvaiva yaḥ śāstraṃ daivajñatvaṃ prapadyate / sa paṅktidūṣakaḥ pāpo jñeyo nakṣatrasūcakaḥ ¦ who sets up as one who knows, without having learned the science, is to be known as one who only points at the stars, a wrongdoer who spoils the row at the meal
+E astronomer; one who only points at the stars.
+X "defiles".
+
+## dṛkkṣepa; dṛggati | दृक्क्षेप; दृग्गति | how far the ecliptic passes from the zenith; the part along the ecliptic
+W Nīlakaṇṭha himself ¦ on 4.33, L33.6 ¦ nilakantha ¦ lagnā(da)dha ūrdhvamapi yad vṛttaṃ tad dṛkkṣepasamamaṇḍalasaṃjñam, apamaṇḍalatadvivaraṃ dṛkkṣepākhyam ¦ the circle that goes straight down and up from the rising point is called the prime vertical of the dṛkkṣepa, and the gap between it and the ecliptic is called dṛkkṣepa
+W Āryabhaṭa ¦ 4.34, L34.2 ¦ nilakantha ¦ dṛgdṛkkṣepakṛtiviśeṣitasya mūlaṃ svadṛggatiḥ ¦ the root of the difference of the squares of the zenith distance and the dṛkkṣepa is the dṛggati
+W Sūryadeva ¦ on 4.34 ¦ scan: Sarma 1976, p. 164 ¦ vitribhalagnagrahayorantarālāpamaṇḍalakhaṇḍajyā dṛggatijīvā ¦ the Sine of the piece of the ecliptic between its highest point and the planet: that is the dṛggati
+S E. Burgess and W. D. Whitney (Sūryasiddhānta, Journal of the American Oriental Society 6, 1860, p. 289): "ecliptic zenith-distance" for dṛkkṣepa. They call dṛggati "ecliptic-altitude", which fits only its greatest value.
+E dṛkkṣepa: ecliptic zenith distance; dṛkkṣepamaṇḍala: ecliptic zenith circle; dṛkkṣepalagna: the highest point of the ecliptic; dṛggati: zenith distance in longitude, since it gives the parallax in longitude.
+X both words left in Sanskrit, in 211 sentences.

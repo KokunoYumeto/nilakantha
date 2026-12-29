@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Front and back pages of Nilakantha's commentary. Read by make_book.py, which calls build(). The words of these pages stand in words.py.      Claude Opus 5.6 at effort max, 28 December 2026"""
 import collections, json, re, sys, importlib.util as iu; from pathlib import Path
-H = Path(__file__).resolve().parent; TR = H.parent / 'tr'; sys.path[:0] = [str(H), str(TR), str(H.parent.parent / 'tools')]
-import iast, older, readings, titles, terms, words as W
+H = Path(__file__).resolve().parent; TR = H.parent / 'tr'; sys.path[:0] = [str(H), str(TR), str(H.parent.parent / 'tools'), str(H.parent / 'glossary')]
+import iast, older, readings, titles, printed as GL, words as W
 U = {u['id']: u for u in json.load(open(TR / ('units_final.json' if (TR / 'units_final.json').exists() else 'units.json'), encoding='utf-8'))}; VOL = dict(G='I', K='II', L='III'); DN = str.maketrans('0123456789', '०१२३४५६७८९')
 def lat(s):
     if 'ळ' in s and 'ङ' not in s: return iast.lat(s.replace('ळ', 'ङ')).replace('ṅ', 'ḷ')
@@ -56,15 +56,23 @@ def build(SRC, chap, m, both=True):
     F.append(r'\clearpage')
     N = iter(range(1, 20)); app = lambda k: (lambda n: title(k, 'APPENDIX\\quad /\\quad ' + (r'\ifBoth %d\else %d\fi' % (n, n - 1) if k in W.LAST[W.LAST.index('readings') + 1:] else str(n)), 'परिशिष्टम् %s' % str(n).translate(DN)))(next(N))
     # ---- glossary
-    P.append(app('words') + r'\Full{%s}' % en(W.WORDS_INTRO)); rows = 0
-    for g, R in terms.TERMS:
+    P.append(app('words') + '\n'.join(r'\Full{%s}' % en(x) for x in W.WORDS_INTRO)); rows = nw = 0; last = None
+    for x in GL.words():      # the words of his world, with what the old authors say
+        if x['sect'] != last: last = x['sect']; P.append(r'\GGroup{%s}' % en(GL.SECT[last]))
+        P.append(r'\Wd{%s}{%s}{%s}{%s}' % (sa(x['deva']), breaks(en0(x['lat'].replace(', the four-faced one', ''))), en(x['en']), en(x['what'])))
+        for w in x['W']: nw += 1; P.append(r'\Quo{%s}{}{%s}{%s}' % (sa(GL.deva(w[3])), en(GL.said(w[4], x)), en('(%s)' % GL.source(w))))
+        for k in 'DS':
+            for d in x[k]: P.append(r'\Wnote{%s}' % en(GL.ital(GL.curl(d), x)))
+    P.append(r'\GPart{The technical words}\Full{%s}' % en(W.TECH_INTRO))
+    for g, R in GL.tech():
         P.append(r'\GGroup{%s}' % en(g))
         for s, e, r in R: rows += 1; P.append(r'\GRow{%s}{%s}{%s}{%s}' % (sa(s), breaks(en0(lat(s))), en(re.sub(r'(?<=[.?!]);', '', e)), en(re.sub('([\u0900-\u097F]+(?:[ ,]+[\u0900-\u097F]+)*)', r'!\1!', W.REMARK.get(s, r)))))
     P.append(r'\GGroup{%s}\Full{%s}' % (en('What the old books say about some of these words'), en(W.QUOTES_INTRO))); miss = []
-    for w, L in terms.quotes():
+    for w, L in GL.quotes():
         P.append(r'\par\addvspace{5pt}\needspace{4\baselineskip}\noindent{\SAset\color{Ink}%s}\enspace{\ENset\emph{%s}}\par\nobreak\vskip 2pt' % (sa(w), en0(lat(w))))
         for i, (q, src) in enumerate(L):
             k = re.search(r'\w\d\d\.\d+$', src); e, s = W.QUOTES_EN.get(k[0] if k else (w.split(';')[0], i), ('', '')); miss += [] if e else [k[0] if k else (w.split(';')[0], i)]; P.append(r'\Quo{%s}{(%s)}{%s}{%s}' % (sa(q.rstrip(' ।')), sa(re.sub(r', \w\d\d\.\d+$', '', src).translate(DN)), en(e), en('(Nīlakaṇṭha, {{%s}}%s)' % (k[0], ', ' + s if s else '') if k else '(%s)' % s)))
+    print('words of his world', len(GL.words()), 'with', nw, 'quotations')
     print('glossary', rows, 'rows; quotations without English:', miss)
     # ---- the books he quotes
     B = json.load(open(TR / 'books.json', encoding='utf-8')); D = collections.OrderedDict()

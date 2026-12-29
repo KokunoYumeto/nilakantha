@@ -1,0 +1,161 @@
+# Nilakantha: the words of his culture, each from the explanations of the people who wrote and commented in Sanskrit.  Written 29 December 2026, Claude Opus 5.6 at effort max.
+# ## word | Devanagari | short description
+# W who ¦ place ¦ source ¦ Sanskrit ¦ in English        source = file in lit/commentaries/norm (checked by check_words.py) or scan: book, page (read from the picture)
+# D where they differ      S today's scholars of Sanskrit      E the English of this book      X what stood there before and why it goes
+
+## brahman, paraṃ brahma | ब्रह्मन्, परं ब्रह्म | the cause of the world
+W Nīlakaṇṭha himself ¦ on 2.1, G01.22 ¦ nilakantha ¦ jagatkāraṇabhūtaṃ brahma kāryajātaṃ ca namaskriyate ¦ he bows to brahman, which is the cause of the world, and to everything that has come of it as its effect
+W Nīlakaṇṭha himself ¦ on 2.1, G01.27 ¦ nilakantha ¦ brahmaśabdena paraṃ brahma caturmukhaśca vivakṣyate ¦ by the word brahman both the highest brahman and the four-faced one are meant
+W Parameśvara, the father of his teacher ¦ on 1.1 ¦ scan: Kern 1874, pp. 1-2 ¦ paraṃ brahma jagato mūlakāraṇaṃ trimūrtyatītaṃ sarvavyāptam ¦ the highest brahman: the root cause of the world, beyond the three forms, pervading everything
+W Sūryadeva ¦ on 1.1 ¦ scan: Sarma 1976, p. 8 ¦ paraṃ brahma jagato mūlakāraṇam ¦ the highest brahman: the root cause of the world
+W Bhāskara I ¦ on 1.1, A01.49 ¦ bhaskara ¦ prakṛṣṭaṃ brahma paraṃ brahma, yatsarvairapi muktivādibhiḥ prārthyate, mokṣadaḥ paramātmetyarthaḥ ¦ the highest brahman, which all who teach release long for: that is, the highest self, which gives release
+W Bhāskara I, a verse he quotes ¦ on 1.1, A01.53 ¦ bhaskara ¦ dve brahmaṇī veditavye śabdabrahma paraṃ ca yat ¦ two brahmans are to be known: the brahman that is word, and the highest one
+W Śaṅkara ¦ on Brahmasūtra 1.1.1 ¦ g_bAdarAyaNa-brahmasUtra-comm ¦ brahmaśabdasya hi vyutpādyamānasya nityaśuddhatvādayor'thāḥ pratīyante, bṛhaterdhātorarthānugamāt ¦ when the word brahman is taken apart, meanings such as "always pure" come out, because the sense of the root bṛh, to be great, goes with it
+W Śaṅkara ¦ on Taittirīya 2.1 ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ bṛhattamatvād brahma ¦ brahman, because it is the greatest
+W Viṣṇupurāṇa ¦ 1.12.57 ¦ g_viSNupurANa-crit ¦ bṛhattvād bṛṃhaṇatvāc ca yad rūpaṃ brahmasaṃjñitam ¦ the form that is called brahman because it is great and because it makes great
+W Kullūka ¦ on Manu 1.5 ¦ scan: Manu with six commentaries, 1886, p. 11 ¦ jagatkāraṇatvaṃ ca brahmalakṣaṇam ¦ to be the cause of the world is what defines brahman
+W Śaṅkara ¦ on Gītā 3.15 ¦ g_bhagavadgItA-comm ¦ brahma vedaḥ ¦ brahman there is the Veda
+S K. S. Shukla and K. V. Sarma (Āryabhaṭīya, New Delhi 1976, p. 2) keep the word and explain it, after Sūryadeva, as the root cause of the world.
+E brahman: the cause of the world; paraṃ brahma: the highest brahman, the root cause of the world. Where the commentary speaks about the word, the word itself stands there, and its meaning beside it. In the verse of Vṛddhagarga (G01.35) it is the Veda.
+X "sacred knowledge"; the note "the ultimate reality, distinguished from Brahmā as creator"; the note "the creator Brahmā".
+
+## Brahmā, the four-faced one | ब्रह्मन्, चतुर्मुख, विधि, प्रजापति | the first one to come to be
+W Śaṅkara ¦ on Muṇḍaka 1.1.1 ¦ scan: Wikisource text ¦ brahmā parivṛḍho mahān dharmajñānavairāgyaiśvaryaiḥ sarvān anyān atiśete ¦ Brahmā: the great one, who surpasses all others in dharma, knowledge, freedom from longing, and mastery
+W Śaṅkara ¦ on Muṇḍaka 1.1.1 ¦ scan: Wikisource text ¦ viśvasya sarvasya jagataḥ kartotpādayitā ¦ the maker of everything: the one who makes the whole world arise
+W Śaṅkara ¦ on Bṛhadāraṇyaka 1.4.1 ¦ g_bRhadAraNyakopaniSadkANva-recension-comm ¦ prajāpatiḥ prathamo 'ṇḍajaḥ śarīryabhidhīyate ¦ Prajāpati, the first one with a body, born from the egg
+W Medhātithi ¦ on Manu 1.9 ¦ scan: Manu with six commentaries, 1886, p. 17 ¦ brahmā hiraṇyagarbha eva ¦ Brahmā is the golden embryo
+W Medhātithi ¦ on Manu 1.10 ¦ scan: Manu with six commentaries, 1886, p. 18 ¦ brahmā nārāyaṇo maheśvara ityeka evārthaḥ ¦ Brahmā, Nārāyaṇa, Maheśvara: it is one and the same
+W Bhāskara I ¦ on 2.1, G01.46 ¦ bhaskara ¦ sarvāsāṃ devatānāṃ pradhānatamo brahmā ¦ Brahmā is the first in rank of all the gods
+W Sūryadeva ¦ on 2.1 ¦ scan: Sarma 1976, p. 33 ¦ brahmā śāstrasya kartopadeṣṭā ca ¦ Brahmā is the one who made this science and taught it
+W Śaṅkara ¦ on Gītā 8.17 ¦ g_bhagavadgItA-comm ¦ brahmaṇaḥ prajāpater virājo ¦ of Brahmā: of Prajāpati, Virāj
+E Brahmā, a name; "the four-faced one" where the text says so; vidhi: "the one who arranges" (Sūryadeva on 3.8, p. 91, uses it for Brahmā).
+X "the creator"; "the Ordainer"; "lord of creatures".
+
+## svayambhū, svāyambhuva | स्वयम्भू, स्वायम्भुव | he comes to be by himself
+W Medhātithi ¦ on Manu 1.6 ¦ scan: Manu with six commentaries, 1886, p. 13 ¦ tasyā mahārātryā anantaraṃ svayaṃ bhavatīti svayaṃbhūḥ svecchayā kṛtaśarīraparigraho na saṃsāryātmavat karmaparatantraṃ śarīragrahaṇam asya ¦ after that great night he comes to be by himself, and so he is called svayambhū: he takes on a body by his own wish; it does not depend on what he did before, as it does for a self in the round of births
+W Kullūka ¦ on Manu 1.6 ¦ scan: Manu with six commentaries, 1886, p. 13 ¦ svayaṃ bhavati svecchayā śarīraparigrahaṃ karoti na tvitarajīvavat karmāyattadehaḥ ¦ he comes to be by himself, he takes on a body by his own wish; his body does not hang on deeds as that of other living beings does
+W Rāghavānanda ¦ on Manu 1.6 ¦ scan: Manu with six commentaries, 1886, p. 13 ¦ svayaṃbhūḥ svabhavane 'nyānapekṣo 'nādiḥ ¦ svayambhū: he needs no other in order to be; he is without beginning
+W Nandana ¦ on Manu 1.6 ¦ scan: Manu with six commentaries, 1886, p. 13 ¦ svayam eva sarvadā bhavatīti svayaṃbhūḥ ¦ he always is by himself alone
+W Śaṅkara ¦ on Muṇḍaka 1.1.1 ¦ scan: Wikisource text ¦ abhivyaktaḥ samyak svātantryeṇetyabhiprāyaḥ na tathā yathā dharmādharmavaśāt saṃsāriṇo 'nye jāyante ¦ he appeared wholly by his own freedom, not as others in the round of births are born, by force of the right and wrong they have done
+W Nīlakaṇṭha himself ¦ on 4.50, L49.4 ¦ nilakantha ¦ yadetacchāstraṃ pūrvaṃ jagatsṛṣṭau brahmamukhavinissṛtatvāt nāmnā svāyambhuvamāsīt ¦ this science was called svāyambhuva before, when the world came forth, because it had come out of Brahmā's mouth
+W Sūryadeva ¦ on 4.50 ¦ scan: Sarma 1976, p. 184 ¦ svayambhuvā vedāduddhṛtya svagranthena loke prakāśitatvāt svāyambhuvam ¦ svāyambhuva, because the one who came to be by himself took it out of the Veda and made it known in the world by a book of his own
+E svayambhū: the one who came to be by himself; svāyambhuva: what comes from him.
+X "the Self-born".
+
+## ka, aja | क, अज | two names of Brahmā
+W Nīlakaṇṭha himself ¦ on 2.1, G01.27 ¦ nilakantha ¦ kaṃ brahmāṇaṃ praṇipatyeti ¦ "having bowed to Ka", that is, to Brahmā
+W Bhāskara I ¦ on 1.1, A01.12 ¦ bhaskara ¦ ka iti prajāpaterākhyānam ¦ Ka is a name of Prajāpati
+W Parameśvara ¦ on 1.5 ¦ scan: Kern 1874, p. 7 ¦ kasya brahmaṇaḥ ¦ of Ka: of Brahmā
+W Sāyaṇa ¦ on Ṛgveda 10.121.1 ¦ scan: Wikisource text ¦ atra kiṃśabdo 'nirjñātasvarūpatvāt prajāpatau vartate ¦ here the word "who?" is used of Prajāpati, because what he is in himself is not known for certain
+W Yāska ¦ Nirukta 10.22 ¦ g_yAska-nirukta ¦ kaḥ.kamano.vā.kramano.vā.sukho.vā ¦ Ka: the one who wishes, or the one who strides, or the happy one
+W Kṛṣṇa, of himself ¦ Mahābhārata 12.330.9 ¦ scan: Vācaspatya, p. 86 ¦ na hi jāto na jāye 'haṃ na janiṣye kadācana / kṣetrajñaḥ sarvabhūtānāṃ tasmādahamajaḥ smṛtaḥ ¦ I was not born, I am not born, and I shall never be born. I am the one in all beings who knows the body; so I am called aja
+D Sāyaṇa gives three more explanations of ka: he wished to bring forth; ka is happiness; and the story of the Aitareyabrāhmaṇa (3.21), where he asks "who would I be then?" and is told "just that".
+E Ka, a name, with this note; aja: the one who is never born.
+X "Ka", with no word on what it says; "an epithet of the creator Brahmā".
+
+## satyā devatā | सत्या देवता | the only one who is truly a god
+W Bhāskara I ¦ on 1.1, A01.25 ¦ bhaskara ¦ deva eva devatā, satyā ca devatā ca ¦ devatā is nothing but deva; true, and a god
+W Sūryadeva ¦ on 1.1 ¦ scan: Sarma 1976, p. 8 ¦ satyaḥ pāramārthikaḥ. svayambhūreva pāramārthiko devaḥ. anye devāstatsṛjyatvena apāramārthikāḥ ¦ true: in the full sense. Only the one who came to be by himself is a god in the full sense; the other gods are not, since they are brought forth by him
+W Parameśvara ¦ on 1.1 ¦ scan: Kern 1874, pp. 1-2 ¦ svayambhūreva pāramārthiko deva anye tena sṛṣṭā ityapāramārthikāḥ ¦ only the one who came to be by himself is a god in the full sense; the others were brought forth by him and so are not
+W Bhāskara I ¦ on 1.1, A01.60 ¦ bhaskara ¦ atastāṃ paramātmanaḥ kāraṇaśaktiṃ satyāṃ devatām ¦ or: the true deity is the power of the highest self to be a cause
+E the only true god.
+X "the truest divinity".
+
+## prasāda, devatāprasāda | प्रसाद, देवताप्रसाद | a clear mind, and kindness
+W Nīlakaṇṭha himself ¦ Jyotirmīmāṃsā, on 4.49 ¦ scan: Sarma 1977, p. 2 ¦ devatāprasādo mativaimalyahetureva. na ca punaḥ brahmā ādityo vā svayamevāgatya upadiśet ¦ the prasāda of the god is only the cause of the clearness of the mind. Nor would Brahmā or the Sun come himself and teach
+W Nīlakaṇṭha himself ¦ on 2.1, G01.29 ¦ nilakantha ¦ itarathā tatprasādamantareṇa tadarthāpratīteḥ ¦ for without his prasāda its meaning would not become clear
+W Nīlakaṇṭha himself ¦ Siddhāntadarpaṇa 1 ¦ scan: Sarma 1976, p. 1 ¦ tatprasādānmayā labdhaṃ jyotiścaritamucyate ¦ what I got by their kindness (of his teachers Dāmodara and Ravi), the movement of the lights, is told here
+W Sūryadeva ¦ on 4.49 ¦ scan: Sarma 1976, p. 184 ¦ svayambhūpadiṣṭārthaprakāśanameva mayā kṛtamityarthaḥ ¦ that is, I have only made known what the one who came to be by himself taught
+W Parameśvara ¦ on 4.49 ¦ scan: Kern 1874, p. 100 ¦ devatāyāssvayaṃbhuvaḥ prasādena samyaguddhṛtam ¦ well brought up, by the kindness of the god, of the one who came to be by himself
+W Amara and the Śabdakalpadruma ¦ prasāda ¦ scan: Śabdakalpadruma 3, p. 300 ¦ prasannatā. nairmalyam. anugrahaḥ ¦ clearness, being free of dirt; favor
+D Sūryadeva and Parameśvara: the god taught it, Āryabhaṭa made it known. Nīlakaṇṭha: nobody came and taught; the god's kindness is that the mind becomes clear, and the numbers are to be tested.
+S K. V. Sarma (Jyotirmīmāṃsā, 1977, p. xvi) stresses the same: no direct teaching is meant, only that the understanding is cleared.
+E kindness; and the note at 4.49 gives his own explanation.
+X "the kindness of a divinity", with the note that Āryabhaṭa names no divinity.
+
+## deva, devatā, sura, amara, divya | देव, देवता, सुर, अमर, दिव्य | gods
+W Yāska ¦ Nirukta 7.15 ¦ g_yAska-nirukta ¦ devo.dānād.vā.pīpanād.vā.dyotanād.vā.dyu.sthāno.bhavati.iti.vā / yo.devaḥ.sā.devatā ¦ deva: from giving, or from kindling, or from shining, or because his place is the bright sky. What is a deva is a devatā
+W Sāyaṇa ¦ on Ṛgveda 1.1.1 ¦ scan: Śabdakalpadruma 2, p. 741 ¦ devaśabdo dānadīpanadyotanānāmanyatamamarthamācaṣṭe ¦ the word deva says one of these: giving, kindling, shining
+W Śaṅkara ¦ on Muṇḍaka 1.1.1 ¦ scan: Wikisource text ¦ devānāṃ dyotanavatāmindrādīnām ¦ of the gods, the shining ones, Indra and the others
+W Nīlakaṇṭha himself ¦ on 4.12, L12.6 ¦ nilakantha ¦ svaḥsthāḥ surā narakasthā asurāśca parasparamadha eva sthitāḥ ¦ the gods, who are in svar, and the asuras, who are in naraka, are below each other
+W Nīlakaṇṭha himself ¦ on 4.16, L16.4 ¦ nilakantha ¦ teṣāṃ merusthatvād dhruvasya ca samoparigatatvād ¦ because they are on Meru and the pole is right above them
+W Parameśvara ¦ on 4.12 ¦ scan: Kern 1874, p. 77 ¦ amarāssvargavāsinaḥ ¦ the undying ones: those who live in svarga
+W Vācaspatya ¦ amara ¦ scan: Vācaspatya, p. 319 ¦ bahukālasthāyitayā mṛtyuhīne deve ¦ a god, free of death because he lasts so long
+W Nīlakaṇṭha himself ¦ Siddhāntadarpaṇa, on verse 2 ¦ scan: Sarma 1976, p. 4 ¦ evaṃ ravibhagaṇasya divyāhorātratvād ravibhagaṇānāṃ ṣaṣṭyuttaraśatatrayameva divyaṃ varṣam ¦ so, since one revolution of the Sun is a day and night of the gods, just 360 revolutions of the Sun are a year of the gods
+W Sūryadeva ¦ on 3.8 ¦ scan: Sarma 1976, p. 91 ¦ divyaṃ devakālabhavamityarthaḥ ¦ divya: that is, belonging to the time of the gods
+S Shukla and Sarma (pp. 92, 122, 127) say gods, and so do all the Sanskrit scholars we have read.
+E gods, god; amara where it stands beside mara: those who do not die; divya: of the gods.
+X "the shining ones", "divinity", "divine year". Shining is one of four explanations of where the word comes from, and it belongs in a note.
+
+## asura, preta, naraka, baḍavāmukha | असुर, प्रेत, नरक, बडवामुख | those who live at the other pole
+W Nīlakaṇṭha himself ¦ on 4.12, L12.6 ¦ nilakantha ¦ narakasthā asurāśca ¦ the asuras, who are in naraka
+W Parameśvara ¦ on 4.12 ¦ scan: Kern 1874, p. 77 ¦ marā narakavāsinaḥ ¦ those who die: those who live in naraka
+W Parameśvara ¦ on 4.16 ¦ scan: Kern 1874, p. 80 ¦ dakṣiṇabhāgagatavaḍavāmukhe sthitāḥ pretā narakavāsinaḥ ¦ the departed, who are at the Mare's Mouth in the south: those who live in naraka
+W Sūryadeva ¦ on 4.16 ¦ scan: Sarma 1976, p. 120 ¦ atasteṣāṃ meṣādiṣaṭkaṃ divasaḥ, tulādiṣaṭkaṃ rātriḥ. asurāṇāṃ viparītam ¦ so for the gods the six signs from the Ram are day and the six from the Scales night; for the asuras the other way round
+W Yāska ¦ Nirukta 3.8 ¦ g_yAska-nirukta ¦ asurā.asuratā.sthānesv,.astā.sthāna5bhya.iti.vā ¦ asuras: not at ease in their places, or thrown out of their places
+W Amara ¦ 1.1.12 ¦ g_amarasiMha-nAmaliGgAnuzAsana ¦ ditisutāḥ pūrvadevāḥ suradviṣaḥ ¦ sons of Diti, the former gods, those who hate the gods
+W Yāska ¦ Nirukta 1.11 ¦ g_yAska-nirukta ¦ narakam.nyarakam.nīcair.gamanam ¦ naraka: going down
+W Vācaspatya ¦ naraka ¦ scan: Vācaspatya, p. 3970 ¦ pāpabhogasthāne ¦ the place where one undergoes what one's wrong deeds bring
+S Shukla and Sarma (pp. 122, 127) say demons. No commentator on these verses says anything bad of them.
+E the asuras, a name for the rivals of the gods, with this note; preta: the departed; naraka: the world below, where wrong deeds are paid for.
+X "the elder ones".
+
+## svarga, svar, div | स्वर्ग, स्वर्, दिव् | the world of the gods
+W Parameśvara ¦ on 4.12 ¦ scan: Kern 1874, p. 77 ¦ sthalamadhye merussvargaśca bhavati ¦ in the middle of the land are Meru and svarga
+W Nīlakaṇṭha himself ¦ on 4.11, L11.32 ¦ nilakantha ¦ merupṛṣṭhasya svargatvaṃ tatparito nandanavanaṃ ca nāsmābhiḥ nirasyate ¦ that the top of Meru is svarga and that the Nandana grove lies round it, we do not reject
+W Vācaspatya ¦ svarga ¦ scan: Vācaspatya, p. 5383 ¦ duḥkhāsambhinne sukhe. devānāmāvāsasthāne ¦ happiness with no pain mixed in; the place where the gods live
+E the world of the gods.
+X "the bright world above".
+
+## pitṛ, pitrya | पितृ, पित्र्य | the ancestors
+W Nīlakaṇṭha himself ¦ on 3.7, K06.6 ¦ nilakantha ¦ pitṝṇāṃ śaśimaṇḍalagatatvādamāvāsyāyāṃ ca śaśinaḥ samopariṣṭāt sūryāvasthitestadaiva teṣāṃ madhyāhnaḥ ¦ the ancestors are on the disk of the Moon, and at new moon the Sun stands straight above it: so that is noon for them
+W Bhāskara I ¦ on 3.7, K07.11 ¦ bhaskara ¦ yasmāt pitryaṃ varṣaṃ māso devānām ¦ for a year of the ancestors is a month of the gods
+S Shukla and Sarma (p. 92) say Manes, as the Romans called their dead.
+E the ancestors.
+
+## Manu, manvantara | मनु, मन्वन्तर | fourteen Manus in one day of Brahmā
+W Nīlakaṇṭha himself ¦ on 3.8, K06.47 ¦ nilakantha ¦ dvāsaptatiyugaṃ manvantaraṃ, manavaścaikasminnahani caturdaśa ¦ the time of a Manu is 72 yugas, and there are 14 Manus in one day
+W Śabdakalpadruma, after Amara ¦ manu ¦ scan: Śabdakalpadruma 3, p. 611 ¦ brahmaṇaḥ puttraḥ. sa ca prajāpatirdharmmaśāstravaktā ca ¦ a son of Brahmā; a father of living beings, who also taught the rules of dharma
+W Vācaspatya ¦ manvantara ¦ scan: Vācaspatya, p. 4736 ¦ manūnāmantaramavakāśastadupalakṣitakālo vā ¦ the span of the Manus, or the time marked by it
+E Manu, a name; manvantara: the time of a Manu.
+X "the age of a Manu", which mixes it up with the four ages.
+
+## ṛṣi, muni | ऋषि, मुनि | those who see, those who think
+W Yāska ¦ Nirukta 2.11 ¦ g_yAska-nirukta ¦ ṛṣir.darśanāt ¦ ṛṣi: from seeing
+W Yāska ¦ Nirukta 1.20 ¦ g_yAska-nirukta ¦ sākṣāt.kṛta.dharmāṇa.ṛṣayo.babhūvuḥ ¦ the ṛṣis were people who saw dharma for themselves
+W Śaṅkara ¦ on Gītā 2.56 ¦ g_bhagavadgItA-comm ¦ sthita-dhīḥ sthita-prajño muniḥ saṃnyāsī tadā ucyate ¦ a muni: one whose thought stands firm, who has given everything up
+W Dakṣa, quoted by Nīlakaṇṭha ¦ L47.26 ¦ nilakantha ¦ munibhistattvadarśibhiḥ ¦ by the munis, who see things as they are
+E ṛṣi: seer; muni: sage.
+X "sage" for both.
+
+## bhagavat, śrīmat | भगवत्, श्रीमत् | words of respect
+W Viṣṇupurāṇa ¦ 6.5.78 ¦ g_viSNupurANa-crit ¦ utpattiṃ pralayaṃ caiva bhūtānām āgatiṃ gatim vetti vidyām avidyāṃ ca sa vācyo bhagavān iti ¦ who knows how beings arise and pass away, how they come and go, what is knowledge and what is not, is to be called bhagavat
+W Viṣṇupurāṇa ¦ 6.5.77 ¦ g_viSNupurANa-crit ¦ tatra pūjyapadārthoktiparibhāṣāsamanvitaḥ śabdo 'yaṃ nopacāreṇa anyatra hy upacārataḥ ¦ of the highest it is said in the full sense, of others by transfer, to name somebody who is to be honored
+W Kullūka ¦ on Manu 1.6 ¦ scan: Manu with six commentaries, 1886, p. 13 ¦ bhagavānaiśvaryādisaṃpannaḥ ¦ bhagavat: who has mastery and the other powers
+W Nīlakaṇṭha himself ¦ Siddhāntadarpaṇa 1, of his teacher Ravi ¦ scan: Sarma 1976, p. 1 ¦ bhagavantaṃ raviṃ tathā ¦ and to the honored Ravi
+E of people: honored, revered; śrīmat before a name: the same respect, said once.
+X "blessed", "venerable", "illustrious".
+
+## īśvara, parameśvara | ईश्वर, परमेश्वर | the highest ruler
+W Taittirīya Upaniṣad ¦ 2.8.1, which Nīlakaṇṭha has in mind at L10.9 ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ bhīṣāsmādvātaḥ pavate / bhīṣodeti sūryaḥ ¦ from fear of him the wind blows, from fear the Sun rises
+W Śaṅkara ¦ on Taittirīya 2.8 ¦ g_taittirIyopaniSad-zaMkarabhASya ¦ tasmād asti bhayakāraṇaṃ teṣāṃ praśāstṛ brahma / yatas te bhṛtyā iva rājño 'smād brahmaṇo bhayena pravartante ¦ so there is something they fear, brahman, which commands them. For out of fear of this brahman they go about their work, like servants before a king
+W Patañjali ¦ Yogasūtra 1.24 ¦ g_pataJjali-yogasUtra-with-bhASya ¦ kleśakarmavipākāśayair aparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ ¦ the ruler is a person of a special kind, whom pain, deeds, their ripening, and what they leave behind do not touch
+E parameśvara: the highest ruler; as the name of the astronomer: Parameśvara.
+X "the Lord", "the supreme Lord".
+
+## sṛj, sṛṣṭi, sarga; pralaya, saṃhāra | सृज्, सृष्टि, सर्ग; प्रलय, संहार | coming forth and sinking back
+W Medhātithi ¦ on Manu 1.8 ¦ scan: Manu with six commentaries, 1886, p. 15 ¦ apaḥ udakamādau prathamaṃ sasarjotpāditavān. śarīrātsvāt. kiṃ bhautikena vyāpāreṇa kuddālakhananādinā sasarja. netyāha. kathaṃ tarhi. abhidhyāya, āpa utpadyantām, evamicchāmātreṇa ¦ first he "brought forth", that is, made arise, the waters, out of his own body. Did he do it by bodily work, such as digging with a spade? No. How then? By thinking "let the waters arise", by nothing but the wish
+W Śaṅkara ¦ on Bṛhadāraṇyaka 1.4.5 ¦ g_bRhadAraNyakopaniSadkANva-recension-comm ¦ yanmayāsṛṣṭaṃ jaganmadabhedatvādahamevāsmi na matto vyatiricyate ¦ the world I have brought forth is not other than I: it is I myself, and nothing apart from me
+W Śaṅkara ¦ on Muṇḍaka 1.1.7 ¦ scan: Wikisource text ¦ svayameva sṛjate svaśarīrāvyatiriktāneva tantūnbahiḥ prasārayati punastāneva gṛhṇāti ¦ the spider "brings forth" by itself: it spreads out threads that are nothing other than its own body, and takes them back
+W Viṣṇupurāṇa ¦ 1.4.51 ¦ g_viSNupurANa-crit ¦ nimittamātram evāsau sṛjyānāṃ sargakarmaṇi / pradhānakāraṇībhūtā yato vai sṛjyaśaktayaḥ ¦ he is only the occasion when things are brought forth; the powers in the things are the main cause
+W Śaṅkara ¦ on Gītā 8.18 ¦ g_bhagavadgItA-comm ¦ rātry-āgame brahmaṇaḥ svāpa-kāle pralīyante sarvā vyaktayas ¦ when night comes, when Brahmā sleeps, everything that had shown itself sinks back
+W Viṣṇupurāṇa ¦ 1.7.38 ¦ g_viSNupurANa-crit ¦ prayāti prākṛte caiva brahmāṇḍaṃ prakṛtau layam ¦ in the other one the egg of the world goes back into the stuff it came from
+E sṛj: to bring forth; sṛṣṭi: the coming forth of the world; pralaya: the time when the world has sunk back.
+X "create, creator, creation": in English that is making out of nothing by somebody apart from the world, and these texts say the opposite; "dissolution".
+
+## brahmāṇḍa, jagadaṇḍa, kaṭāha | ब्रह्माण्ड, जगदण्ड, कटाह | the egg of the world
+W Manu ¦ 1.9 ¦ g_manusmRti ¦ tad aṇḍam abhavad dhaimaṃ sahasrāṃśusamaprabham / tasmiñ jajñe svayaṃ brahmā sarvalokapitāmahaḥ ¦ it became an egg of gold, bright as the Sun, and in it Brahmā himself was born, the grandfather of all the world
+W Vācaspatya ¦ brahmāṇḍa ¦ scan: Vācaspatya, p. 4603 ¦ brahmaṇa utpādake aṇḍākāre bhuvanakoṣe ¦ the case of the worlds, in the shape of an egg, in which Brahmā arose
+W Parameśvara ¦ on 4.6 ¦ scan: Kern 1874, p. 75 ¦ brahmāṇḍakaṭāhāvacchinnasyākāśasya madhyagataḥ ¦ in the middle of the space that the shell of Brahmā's egg closes off
+E the egg of the world; Brahmā's egg; its shell.
+X "the cosmic egg", "cosmic shell".

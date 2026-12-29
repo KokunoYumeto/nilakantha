@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Titles of the chapters and of the 95 passages, in English and Sanskrit. They are ours; the print has none.      Claude Opus 5.6 at effort max, 28 December 2026"""
 CHAPTERS = {'G': ('Mathematics', 'The second chapter of the *Āryabhaṭīya*', 'गणितपादः', 'आर्यभटीयस्य द्वितीयः पादः'), 'K': ('The Reckoning of Time', 'The third chapter of the *Āryabhaṭīya*', 'कालक्रियापादः', 'आर्यभटीयस्य तृतीयः पादः'), 'L': ('The Sphere', 'The fourth chapter of the *Āryabhaṭīya*', 'गोलपादः', 'आर्यभटीयस्य चतुर्थः पादः')}
-T = {l.split('|')[0]: tuple(l.split('|')[1:]) for l in """G01|Homage, and what the chapter is about|मङ्गलम्
+T = {l.split('|')[0]: tuple(l.split('|')[1:]) for l in """G01|Bowing to brahman, and what the chapter is about|मङ्गलम्
 G02|The places of the numbers|संख्यास्थानानि
 G03|Square and cube|वर्गघनौ
 G04|The square root|वर्गमूलम्
@@ -28,7 +28,7 @@ G24|Two factors from their product and their difference|गुणकारद्
 G25|Interest on interest|मूलफलानयनम्
 G26|The rule of three|त्रैराशिकम्
 G27|Fractions|सवर्णनम्
-G28|Working backwards|विपरीतकर्म
+G28|Working backward|विपरीतकर्म
 G29|Sums with one part missing|गच्छधनानयनम्
 G30|Beads and coins|गुलिकामूल्यम्
 G31|When two bodies meet|ग्रहयोगकालः
@@ -38,12 +38,12 @@ K02|Meetings and vyatīpātas|योगा व्यतीपाताश्च
 K03|High and low, and the years of Jupiter|उच्चनीचपरिवर्ता गुर्वब्दाश्च
 K04|Years, months, and days|सौरचान्द्रसावननाक्षत्राणि
 K05|Intercalary months and omitted days|अधिमासा अवमदिनानि च
-K06|The years of people, ancestors, and the shining ones|मनुष्यपितृदिव्यवर्षाणि
-K07|The rise and the decline of a yuga|उत्सर्पिण्यवसर्पिणी च
+K06|The years of people, of the ancestors, and of the gods|मनुष्यपितृदिव्यवर्षाणि
+K07|The rise and the decline of a cycle|उत्सर्पिण्यवसर्पिणी च
 K08|When Āryabhaṭa was twenty-three|आर्यभटस्य जन्मकालः
 K09|The beginning of time|कालप्रवृत्तिः
 K10|The orbits and their order|ग्रहकक्ष्याः
-K11|The lords of the hours and of the days|होरेशा दिनपाश्च
+K11|The rulers of the hours and of the days|होरेशा दिनपाश्च
 K12|Eccentric circles and circles of high and low|प्रतिमण्डलोच्चनीचवृत्तानि
 K13|From the mean planet to the true one|स्फुटीकरणम्
 L01|The ecliptic|अपमण्डलम्
@@ -78,8 +78,8 @@ L29|The base of the gnomon|शङ्क्वग्रम्
 L30|Where the Sun rises and sets|अर्काग्रा
 L31|The Sun due east or due west|समशङ्कुः
 L32|The Sun at noon|मध्याह्नशङ्कुच्छाये
-L33|The dṛkkṣepa|दृक्क्षेपः
-L34|The dṛggati, and the shift of sight|दृग्गतिर्लम्बनं च
+L33|The ecliptic zenith distance|दृक्क्षेपः
+L34|The zenith distance in longitude, and the shift of sight|दृग्गतिर्लम्बनं च
 L35|The correction for the latitude of the place|आक्षदृक्कर्म
 L36|The correction for the solstices|आयनदृक्कर्म
 L37|What covers what|ग्राह्यग्राहकौ
