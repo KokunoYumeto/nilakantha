@@ -14,7 +14,7 @@ Some places to begin with, by the passages of `commentary.jsonl`:
 | G21, G22 | Piles of numbers, squares, and cubes, laid together like bricks until one sees their sum. |
 | G13 | Why down is where heavy things fall, and why the Earth is round. |
 | L09 | The boat on the river, and whether the Earth turns or the stars. |
-| L47 | How Parameśvara watched the sky for fifty-five years, and why everybody should test the numbers before teaching them. The days of fourteen eclipses and eleven meetings of planets stand there, from 1384 to 1498. We calculated all of them, and they fit: [the table](observations.tsv). (Thirteen of the eclipses had been calculated by K. Chandra Hari in 2003, with the same dates.) |
+| L47 | How Parameśvara watched the sky for fifty-five years, and why everybody should test the numbers before teaching them. The days of fourteen eclipses and eleven meetings of planets stand there, from 1384 to 1498. We calculated all of them, and they fit: [the table](observations.tsv). (K. Chandra Hari had calculated thirteen of the eclipses in 2003, with the same dates, and Michio Yano in 2019 the four meetings of planets that Nīlakaṇṭha saw himself.) |
 
 Verses 15 to 26 of the first chapter are explained by Nārāyaṇa, his patron, whose commentary Nīlakaṇṭha put into his own.
 

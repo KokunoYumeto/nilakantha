@@ -369,21 +369,21 @@
   "date": "2 January 1492",
   "weekday": "Monday"
  },
- "1678281": {
+ "1673851": {
   "pair": [
    "venus",
    "saturn"
   ],
-  "at": "18:14",
-  "alt_second": 37.8,
-  "longitude": -0.13,
-  "least_at": "21:00",
-  "apart": 0.17,
-  "least": 0.12,
-  "least_day": 1678280,
-  "alt": 37.7,
-  "date": "6 January 1494",
-  "weekday": "Monday"
+  "at": "4:48",
+  "alt_second": 19.4,
+  "longitude": 0.08,
+  "least_at": "3:00",
+  "apart": 0.12,
+  "least": 0.08,
+  "least_day": 1673851,
+  "alt": 19.4,
+  "date": "20 November 1481",
+  "weekday": "Tuesday"
  },
  "1680002": {
   "pair": [

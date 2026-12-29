@@ -10,7 +10,7 @@ Then came the readings:
 
 1. Claude Opus 5.6 (effort medium) read the English beside the Sanskrit from beginning to end on 29 December, in ten shares, each with a fresh start. To see how closely it reads, 90 places had been changed in its copy. It found 84. It also named 192 other places.
 2. Claude Opus 5.6 (effort max) decided each of these places with the Sanskrit, and looked up every slip of the print in the scan. It worked out the formulas and the numbers in letters again, read once more the passages that the README names and the difficult verses on the elements of the planets, and wrote the notes. It did not read the whole English a second time.
-3. The eclipses and the meetings of planets that the text reports were calculated with the ephemerides of today. The calculation corrected the translation in one place and showed four wrong words in the print; one of them was then found, as we had read it, in the book from which Nīlakaṇṭha quotes.
+3. The eclipses and the meetings of planets that the text reports were calculated with the ephemerides of today. The calculation corrected the translation in one place and showed wrong words in the print: one of them was then found, as we had read it, in the book from which Nīlakaṇṭha quotes, and another had been put right by Michio Yano in 2019.
 
 | File | Content |
 |---|---|

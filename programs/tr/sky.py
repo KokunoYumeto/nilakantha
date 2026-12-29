@@ -34,8 +34,8 @@ if __name__ == '__main__':
     O = {}
     for n in (1643524, 1647156, 1648722, 1652000, 1653387, 1655130, 1655484, 1655662, 1668478): O[n] = dict(solar(n), gokarna=solar(n, GOK))
     for n in (1652694, 1653403, 1654614, 1655293, 1655647): O[n] = lunar(n)
-    # planets: the days are counted to the end of the night, so an evening meeting stands under the day that begins with the next sunrise; two days are read otherwise than they are printed (1,652,783 for 1,657,783; 1,678,281 for 1,678,851), and at 1,657,771 it is Mars that stands with the Moon
+    # planets: the days are counted to the end of the night, so an evening meeting stands under the day that begins with the next sunrise; two days are read otherwise than they are printed (1,652,783 for 1,657,783; 1,673,851 for 1,678,851, so Michio Yano 2019), and at 1,657,771 it is Mars that stands with the Moon
     for a, b, n, f in (('sun', 'mercury', 1638204, .24), ('moon', 'jupiter', 1652783, .22), ('moon', 'saturn', 1653168, .24), ('mercury', 'venus', 1654143, .26), ('moon', 'mars', 1655380, .22), ('mars', 'saturn', 1657023, -.2), ('moon', 'mars', 1657771, .2), ('moon', 'saturn', 1657771.0, .2),
-                       ('venus', 'jupiter', 1667324, -.2), ('mars', 'saturn', 1677546, -.2), ('venus', 'saturn', 1678281, -.24), ('moon', 'jupiter', 1680002, -.2)): O[n if (a, b) != ('moon', 'saturn') or n < 1657000 else 16577710] = dict(pair=[a, b], **pair(a, b, int(n), f))
+                       ('venus', 'jupiter', 1667324, -.2), ('mars', 'saturn', 1677546, -.2), ('venus', 'saturn', 1673851, .2), ('moon', 'jupiter', 1680002, -.2)): O[n if (a, b) != ('moon', 'saturn') or n < 1657000 else 16577710] = dict(pair=[a, b], **pair(a, b, int(n), f))
     for n, r in sorted(O.items()): r['date'], r['weekday'] = jul(n if n < 9999999 else n // 10), WD[(n if n < 9999999 else n // 10) % 7]; print(n, r['weekday'], r['date'], {k: v for k, v in r.items() if k not in ('date', 'weekday')})
     json.dump(O, open(pathlib.Path(__file__).with_name('sky.json'), 'w'), indent=1)
