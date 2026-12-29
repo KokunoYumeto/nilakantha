@@ -6700,5 +6700,41 @@
 "the maker of the commentary too",
 "*bhāṣyakṛt*: If this verse is Nīlakaṇṭha’s own, he bows to an older commentator. It can also be the verse of somebody who copied the book."
 ]
+],
+"G12.4": [
+[
+"by a certain number",
+"*yaiḥ*: Nīlakaṇṭha takes the verse as a rule of three and explains it below: divide a Sine by the first Sine, multiply by the difference between the first two Sine differences, and you have what the next difference falls short of the last. W. E. Clark (1930, p. 29) and K. S. Shukla with K. V. Sarma (1976, pp. 51–52) follow other commentators: divide all the preceding Sines by the first and take the quotients away from the first Sine. When the first two differences lie 1 apart, both rules give the same numbers."
+]
+],
+"K04.2": [
+[
+"the turns of the stars",
+"*bhāvartāḥ*: K. S. Shukla and K. V. Sarma (1976, p. 91) print *kvāvartāḥ*, “the turns of the Earth,” a reading that Bhāskara I and Raghunātharāja mention, and hold it to be Āryabhaṭa’s own word. Nīlakaṇṭha says below that the number is the same ({{K04.25}})."
+]
+],
+"L05.4": [
+[
+"each according to what it is made of",
+"*yathāsāram*: K. S. Shukla and K. V. Sarma (1976, p. 117) translate “in proportion to their sizes,” and W. E. Clark (1930, p. 64) also thinks of the size. Nīlakaṇṭha explains the word by the matter of which each globe is made ({{L05.10}})."
+]
+],
+"L09.2": [
+[
+"see what does not move",
+"W. E. Clark (1930, pp. 64–67) and K. S. Shukla with K. V. Sarma (1976, pp. 119–120) translate the other way around: just so the stars, which do not move, are seen at Laṅkā going due west. Then it is the Earth that turns. Shukla and Sarma hold that Āryabhaṭa meant this, that Varāhamihira and Brahmagupta blamed him for it, and that his followers, unable to refute them, gave the verse the opposite sense. Nīlakaṇṭha knows this understanding ({{L09.3}}) and rejects it; our English says what he understands."
+]
+],
+"L14.7": [
+[
+"at a fifteenth",
+"*pañcadaśāṃśe*: a fifteenth of the way around the Earth is 24 degrees. W. E. Clark (1930, p. 68) and K. S. Shukla with K. V. Sarma (1976, pp. 123–126) have the other reading, “at a quarter of that,” which Nīlakaṇṭha discusses below ({{L14.14}}); they take it as a quarter of the quarter circle from Laṅkā to the pole, 22½ degrees. Shukla and Sarma think that commentators changed the word to agree with Brahmagupta."
+]
+],
+"G17.166": [
+[
+"not merely because the shortfall keeps getting exceedingly small",
+"*na kevalam*: K. Ramasubramanian and M. D. Srinivas translate the sentence differently (“Development of Calculus in India,” 2010, p. 39 of the version online): because the process never ends and a very small difference remains, the sum cannot simply be taken to be a third. The conclusion is the same in both: with the whole endless row of parts taken together, the third is filled."
+]
 ]
 }
