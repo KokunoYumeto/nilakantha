@@ -20,7 +20,8 @@ for u in U:
         if g and g[0] == u['id'] and g[2] == x['n'] - 1 and (f[0] if f else None) == g[3]: g[2] = x['n']; g[4].append(f[1] if f else ''); continue
         G.append([u['id'], x['n'], x['n'], f[0] if f else None, [f[1] if f else '']])
 # typed by hand from the words before each verse: passage.sentence | work | place | how known: named (he names author or book), own (his own verses or books), seen (recognized, place looked up in the edition given), said (only "it is said", "someone")
-HAND = {l.split('|')[0]: l.split('|')[1:] for l in """G01.8|N||own
+HAND = {'G01.25': ('BrB', ['12'], 'found'), 'K07.71': ('Prabhākara', '', 'named'),
+    l.split('|')[0]: l.split('|')[1:] for l in """G01.8|N||own
 G01.35|Vṛddhagarga||named
 G01.40|||said
 G03.1|N||own

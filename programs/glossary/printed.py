@@ -5,8 +5,8 @@ import glob, os, re, sys
 R = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [R + '/../tr', R + '/../../tools']
 import iast, terms
 # the English of the book for each group ; the sections
-P = {'brahman, paraṃ brahma': ('A', 'brahman; the highest brahman'), 'Brahmā, the four-faced one': ('A', 'Brahmā; the four-faced one'), 'svayambhū, svāyambhuva': ('A', 'the one who came to be by himself'), 'ka, aja': ('A', 'Ka; the one who is never born'),
- 'satyā devatā': ('A', 'the only true god'), 'prasāda, devatāprasāda': ('A', 'kindness'), 'deva, devatā, sura, amara, divya': ('A', 'gods; those who do not die; of the gods'), 'asura, preta, naraka, baḍavāmukha': ('A', 'asuras; the departed; the world below; the Mare’s Mouth'),
+P = {'brahman, paraṃ brahma': ('A', 'brahman; the highest brahman'), 'Brahmā, the four-faced one': ('A', 'Brahmā; the four-faced one'), 'svayambhū, svāyambhuva': ('A', 'the Self-existent'), 'ka, aja': ('A', 'Ka; the Unborn'),
+ 'satyā devatā': ('A', 'the deity that is real'), 'prasāda, devatāprasāda': ('A', 'kindness'), 'deva, devatā, sura, amara, divya': ('A', 'gods; those who do not die; of the gods'), 'asura, preta, naraka, baḍavāmukha': ('A', 'asuras; the departed; the world below; the Mare’s Mouth'),
  'pitṛ, pitrya': ('A', 'the ancestors'), 'Manu, manvantara': ('A', 'Manu; the time of a Manu'), 'ṛṣi, muni': ('A', 'seer; sage'), 'vyāsa': ('A', 'Vyāsa'), 'īśvara, parameśvara': ('A', 'the highest ruler'), 'bhagavat, śrīmat': ('A', 'honored'),
  'sṛj, sṛṣṭi, sarga; pralaya, saṃhāra': ('B', 'to bring forth; the time when everything has sunk back'), 'brahmāṇḍa, jagadaṇḍa, kaṭāha': ('B', 'the egg of the world; Brahmā’s egg; its shell'), 'the power that holds the Earth': ('B', 'the power that holds'), 'svarga, svar, div': ('B', 'the world of the gods'),
  'meru, himavat, hemakūṭa, bhārata': ('B', 'Meru; Himavat; Hemakūṭa; Bhārata'), 'kusumapura': ('B', 'Kusumapura'),

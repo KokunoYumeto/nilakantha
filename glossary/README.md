@@ -9,14 +9,16 @@ A translation can have every number right and still tell its readers something f
 
 Where they differ, all of them stand here. The English contradicts none of them. A word stays in Sanskrit only when it is a name or a measure, and a measure has its size beside it.
 
+On the evening of 29 December the words were also held against each other, as one does with definitions in mathematics, because a reader had found a note that contradicted the word it explained: “the one who is never born” was said to have “come to be by himself.” Two questions were asked of every word. Does its explanation contradict another one? Does each sentence still hold when the explanation is put in place of the word? Six contradictions came to light. In each of them an old author says how the two go together, and his words stand in `witnesses.tsv` now: Brahmā, born in the egg and never born; his life of a hundred years, and that he always is; the Veda, made by nobody and brought forth by Brahmā; brahman, that out of which the world comes and not a maker outside it; a day of Brahmā with 1,000 cycles or with 1,008; and the world below, home of the asuras and of the departed.
+
 | File | Content |
 |---|---|
 | `words.tsv` | The 53 groups of words: what each is about, the English of this edition, where the old authors differ, what scholars of today say, and which English words are not used, with the reason. |
-| `witnesses.tsv` | The 210 quotations: who says it and where, the text or the page of the print in which one can look it up, the Sanskrit, and our English. |
+| `witnesses.tsv` | The 227 quotations: who says it and where, the text or the page of the print in which one can look it up, the Sanskrit, and our English. |
 | `changes.tsv` | What was changed in the English with this glossary, before and now. |
 | `findings-of-the-readers.tsv` | What the three readers of the changed text said, 245 lines with the 13 mistakes that had been planted in their copies, and what was done with each. Readers 1 and 2 had the Sanskrit beside the English, reader 3 only the English. |
 
-Of the quotations, 128 were found letter for letter in the text by a program, and 82 were read on the page of a print. The digital texts are those of the Göttingen Register of Electronic Texts in Indian Languages (GRETIL), of the Sanskrit Wikisource, and of the Cologne Digital Sanskrit Dictionaries.
+Of the quotations, 140 were found letter for letter in the text by a program, and 87 were read on the page of a print. The digital texts are those of the Göttingen Register of Electronic Texts in Indian Languages (GRETIL), of the Sanskrit Wikisource, and of the Cologne Digital Sanskrit Dictionaries.
 
 This list was made after the translation, on 29 December 2026, and not before it, as it should have been. For one day the book stood here with words of our own, such as "the shining ones" for the gods and "the elder ones" for the asuras. No commentator supports them. `changes.tsv` shows where they stood.
 

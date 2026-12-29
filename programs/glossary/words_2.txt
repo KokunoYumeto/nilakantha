@@ -17,7 +17,7 @@ W Nīlakaṇṭha himself ¦ on 3.8, K06.37 ¦ nilakantha ¦ tatra divasaśabden
 W Nīlakaṇṭha himself ¦ on 3.8, K06.41 ¦ nilakantha ¦ pralayakālaśca tāvān ¦ and the time of pralaya is just as long
 W Nīlakaṇṭha himself ¦ on 3.8, K06.43 ¦ nilakantha ¦ tasya rātrau grahāṇāmabhāvād ¦ because there are no planets in his night
 W Vācaspatya ¦ kalpa ¦ scan: Vācaspatya, p. 1815 ¦ dinarūpe jagatāṃ ceṣṭāsampādake ca kālabhede ¦ the time that is his day, in which the worlds move
-D In the Purāṇas it is a thousand cycles of the four ages, for Āryabhaṭa 1,008, because 14 Manus of 72 cycles each make just that (Bhāskara I on 3.8).
+D In the Purāṇas it is a thousand cycles of the four ages, and Nīlakaṇṭha has a thousand in his Siddhāntadarpaṇa too. For Āryabhaṭa, whom he explains here, it is 1,008, because 14 Manus of 72 cycles each make just that (Bhāskara I on 3.8).
 E kalpa: a day of Brahmā. In L47.17 it is another word: the books on how to carry out the rites.
 X "kalpa" left in Sanskrit.
 
@@ -33,6 +33,9 @@ W Mādhava, brother of Sāyaṇa ¦ Kālanirṇaya, the work Nīlakaṇṭha quo
 W Śabdakalpadruma ¦ veda, after the Vedānta ¦ scan: Śabdakalpadruma 4, p. 496 ¦ dharmmabrahmapratipādakamapauruṣeyavākyam ¦ speech that does not come from a person and sets out dharma and brahman
 W Śabdakalpadruma ¦ veda, after the Purāṇas ¦ scan: Śabdakalpadruma 4, p. 496 ¦ brahmamukhanirgatadharmmajñāpakaśāstram ¦ the teaching that came out of Brahmā's mouth and makes dharma known
 W Nīlakaṇṭha himself ¦ on 4.48, L47.35 ¦ nilakantha ¦ nānāśākhāsvāmnātaiḥ vedavākyaireva ¦ by sentences of the Veda handed down in its different branches
+W Kullūka ¦ on Manu 1.23 ¦ scan: Manu with six commentaries, 1886, p. 32 ¦ vedāpauruṣeyatvapakṣa eva manorabhimataḥ. pūrvakalpe ye vedāsta eva paramātmamūrterbrahmaṇaḥ sarvajñasya smṛtyārūḍhāḥ. tāneva kalpādau agnivāyuravibhya ācakarṣa ¦ Manu too holds that the Veda does not come from a person. The Vedas that were there in the day of Brahmā before came back to the memory of Brahmā, who is the highest self in a body and knows everything; and these same Vedas he drew out of fire, wind, and Sun at the beginning of the new day
+W Rāghavānanda ¦ on Manu 1.23 ¦ scan: Manu with six commentaries, 1886, p. 32 ¦ suptaprabuddhasyevāvirbhāvācca ¦ and because it comes to light again as to one who has slept and wakes up
+D Not made by anybody, and yet brought forth by Brahmā: Kullūka says how the two go together. He called the Veda to mind and brought it out again.
 E the Veda, a name; śrūyate: we hear in the Veda.
 
 ## smṛti; aitihya; pratyakṣa; anumāna | स्मृति; ऐतिह्य; प्रत्यक्ष; अनुमान | the four ways of knowing the time

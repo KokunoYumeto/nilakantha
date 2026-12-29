@@ -1,6 +1,6 @@
 # आर्यभटीयभाष्यम् · Nīlakaṇṭha's commentary on the *Āryabhaṭīya* (early sixteenth century)
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 868 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 572 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 871 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 575 pages
 
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 
