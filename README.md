@@ -2,7 +2,7 @@
 
 > **How the English was checked.** GPT-6.2 Sol translated the book in December 2026, and Claude Opus 5.6 read the whole of it beside the Sanskrit. On 29 December 2026 the words for gods, rites, and the world were revised; every passage changed in this was read against the Sanskrit once more, and so were 22 passages drawn at random, about 2,300 words, in which one small inaccuracy was found and corrected. It has not yet been fully reviewed by a person who reads Sanskrit. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/nilakantha/issues).
 
-[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 780 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 500 pages
+[PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 780 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 500 pages · on Hexagon: [2612.11696](https://hexagonmath.org/abs/2612.11696)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Nilakantha_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Nilakantha_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
