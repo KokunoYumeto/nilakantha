@@ -16,7 +16,7 @@ The book	गोलविद्; युक्तिविद्; न्याय�
 The book	मीमांसा; विद्यास्थान	mīmāṃsā; vidyāsthāna	Mīmāṃsā; branch of knowledge	मीमांसा finds out by argument what the Veda tells one to do.
 The book	योजन; हस्त; अङ्गुल	yojana; hasta; aṅgula	yojana; cubit; fingerbreadth	A yojana is 8,000 times the height of a man, a cubit is 24 fingerbreadths.
 Reasoning	युक्ति	yukti	reason, reasoning	Why a rule is right.
-Reasoning	उपपत्ति; वासना	upapatti; vāsanā	proof	
+Reasoning	उपपत्ति; वासना	upapatti; vāsanā	proof	Two words for the same thing: what shows why a rule is right. वासना is literally what stays behind in the mind, like a scent. It is mostly the word of Nārāyaṇa, who explains verses 15 to 26 ({{G20.6}}).
 Reasoning	प्रत्यय	pratyaya	check; being sure	What makes one sure: the five checks of the size of the Earth.
 Reasoning	न्याय	nyāya	principle	त्रैराशिकन्याय the principle of the rule of three, भुजाकोटिकर्णन्याय the principle of base, upright and hypotenuse.
 Reasoning	प्रमाण; प्रत्यक्ष; अनुमान; आप्त	pramāṇa; pratyakṣa; anumāna; āpta	means of knowledge; perception, what one sees; inference; a person whose word can be relied on	In the rule of three प्रमाण is the measure.
@@ -43,7 +43,7 @@ Numbers	विपरीतकर्म; परिकर्म	viparītakarma; pa
 Numbers	मूल; मूलफल; फल	mūla; mūlaphala; phala	capital; interest on the capital; interest	Only where he speaks of money.
 Figures	क्षेत्र; फल, क्षेत्रफल; घन; घनफल	kṣetra; phala, kṣetraphala; ghana; ghanaphala	figure; area; solid; volume	क्षेत्र beside काल, time, is space.
 Figures	समवृत्त	samavṛtta	evenly round circle	
-Figures	त्र्यश्र; जात्यत्र्यश्र; समचतुरश्र; आयतचतुरश्र; चतुरश्र	tryaśra; jātyatryaśra; samacaturaśra; āyatacaturaśra; caturaśra	triangle; right triangle; square; rectangle; quadrilateral	चतुरश्र alone is often a square or a rectangle, as the place shows.
+Figures	त्र्यश्र; जात्यत्र्यश्र; समचतुरश्र; आयतचतुरश्र; विषमचतुरश्र; चतुरश्र	tryaśra; jātyatryaśra; samacaturaśra; āyatacaturaśra; viṣamacaturaśra; caturaśra	triangle; right triangle; square; rectangle; irregular quadrilateral; quadrilateral	The names speak of the sides only: equal, long, unequal. That the angles are right is said by the diagonals ({{G08.3}}). चतुरश्र alone is often a square or a rectangle, as the place shows.
 Figures	षडश्रि; द्वादशाश्रि	ṣaḍaśri; dvādaśāśri	pyramid with six edges; solid with twelve edges	
 Figures	भूमि, भू; मुख; बाहु, भुजा; पार्श्व	bhūmi, bhū; mukha; bāhu, bhujā; pārśva	ground; face; side; side	A triangle or a quadrilateral stands on its ground; the face is the side opposite.
 Figures	भुजा, दोः; कोटि; कर्ण, श्रुति	bhujā, doḥ; koṭi; karṇa, śruti	base; upright; hypotenuse	Of a right triangle: base and upright are the two sides at the right angle, however they lie. कर्ण in a quadrilateral is the diagonal.
@@ -84,7 +84,7 @@ The sphere	स्वस्तिक	svastika	cross	The point where great circles
 The sphere	खमध्य; ध्रुव; राशिकूट	khamadhya; dhruva; rāśikūṭa	zenith; pole; pole of the ecliptic	At the राशिकूट the twelve signs come together.
 The sphere	राशि; भाग, अंश; कला, लिप्ता; विकला; तत्परा	rāśi; bhāga, aṃśa; kalā, liptā; vikalā; tatparā	sign; degree; minute; second; third	With numbers राशि is a number or a quantity.
 The sphere	अपक्रम, क्रान्ति; विक्षेप; अक्ष; लम्बक	apakrama, krānti; vikṣepa; akṣa; lambaka	declination; latitude; geographical latitude; colatitude	
-The sphere	द्युज्या; क्षितिज्या; चर; अर्काग्रा	dyujyā; kṣitijyā; cara; arkāgrā	day radius; Earth Sine; ascensional difference; Sine of the amplitude	The day radius is the radius of the day circle. The ascensional difference is the time that a body needs from the horizon to the six o'clock circle, and the Earth Sine is its Sine on the day circle. The amplitude is how far from due east a body rises.
+The sphere	द्युज्या; क्षितिज्या; चर, चरदल; अर्काग्रा	dyujyā; kṣitijyā; cara, caradala; arkāgrā	day radius; Earth Sine; ascensional difference; Sine of the amplitude	The day radius is the radius of the day circle. The ascensional difference is the time that a body needs from the horizon to the six o'clock circle, and the Earth Sine is its Sine on the day circle. The amplitude is how far from due east a body rises.
 The sphere	शङ्कु; छाया; दृग्ज्या; शङ्क्वग्र	śaṅku; chāyā; dṛgjyā; śaṅkvagra	gnomon, Sine of the altitude; shadow; Sine of the zenith distance; base of the gnomon	The gnomon is a stick, and also the perpendicular from a body in the sky down to the plane of the horizon. Its shadow is then the Sine of the zenith distance.
 The sphere	लग्न; अस्तलग्न; मध्यलग्न; दृक्क्षेपलग्न	lagna; astalagna; madhyalagna; dṛkkṣepalagna	ascendant; descendant; the point of the ecliptic on the meridian; the highest point of the ecliptic	The ascendant is the point of the ecliptic that is rising, the descendant the one that is setting.
 The sphere	दृक्क्षेप; दृक्क्षेपमण्डल; दृग्गति	dṛkkṣepa; dṛkkṣepamaṇḍala; dṛggati	ecliptic zenith distance; ecliptic zenith circle; zenith distance in longitude	How far the ecliptic passes from the zenith; the circle on which that is measured; the part of a planet’s zenith distance that lies along the ecliptic.

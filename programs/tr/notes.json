@@ -342,7 +342,7 @@
 "G04.390": [
 [
 "figures for the series",
-"*śreḍhīkṣetra*: Each row of the figure is one term of the series."
+"*śreḍhīkṣetra*: Each row of the figure is one term of the series. The figure is older than Nīlakaṇṭha: Pṛthūdaka names it about 860 in his commentary on Brahmagupta 12.17."
 ],
 [
 "",
@@ -522,7 +522,7 @@
 "G08.5": [
 [
 "not fixed",
-"*niyatam; aniyatam*: The distinction is whether the side lengths fix the diagonals. The variable-diagonal “square” and “rectangle” include what are now called a rhombus and an oblique parallelogram, respectively."
+"*niyatam; aniyatam*: Whether the lengths of the sides fix the diagonals. The names of the three kinds, *samacaturaśra*, *āyatacaturaśra*, *viṣamacaturaśra*, speak of the sides only. With fixed diagonals the first two are the square and the rectangle; with diagonals that are not fixed they are what is now called a rhombus and an oblique parallelogram."
 ]
 ],
 "G08.8": [
@@ -1160,7 +1160,7 @@
 "G12.1141": [
 [
 "",
-"In today’s notation: \\(2S(h/2)=\\sqrt{S(h)^2+s^2},\\quad s=R-C(h)\\). The full chord of \\(h\\) from its base Sine and arrow; \\(h\\) is half the arc subtended by that Sine taken as a half chord."
+"In today’s notation: \\(2S(h/2)=\\sqrt{S(h)^2+s^2},\\quad s=R-C(h)\\). The full chord of \\(h\\) from its base Sine and arrow; \\(h\\) is half the arc subtended by that Sine taken as a half-chord."
 ]
 ],
 "G12.1146": [
@@ -1195,8 +1195,8 @@
 ],
 "G13.12": [
 [
-"oblique quadrilateral",
-"*viṣamacaturaśra*: Here the opposite sides are equal but the angles are not right angles."
+"irregular quadrilateral",
+"*viṣamacaturaśra*: Here the opposite sides are equal but the angles are not right angles. At {{G08.3}} such a figure still goes by the name of its sides."
 ]
 ],
 "G13.30": [
@@ -1526,7 +1526,7 @@
 "G18.155": [
 [
 "",
-"In today’s notation: \\(J_i=Rh/r_i,\\qquad a_i=(r_i/R)\\operatorname{arc}_R(J_i)\\). Scale the common half chord \\(h\\) to the Radius, then scale the corresponding half arc back to the disk of radius \\(r_i\\)."
+"In today’s notation: \\(J_i=Rh/r_i,\\qquad a_i=(r_i/R)\\operatorname{arc}_R(J_i)\\). Scale the common half-chord \\(h\\) to the Radius, then scale the corresponding half arc back to the disk of radius \\(r_i\\)."
 ]
 ],
 "G18.185": [
@@ -1544,7 +1544,7 @@
 "G18.222": [
 [
 "",
-"In today’s notation: \\(A_{\\mathrm{seized}}=\\sum_{i=1}^{2}\\bigl[r_i a_i-h(r_i-s_i)\\bigr]\\). The sum of the two segment areas, with half arcs \\(a_i\\), common half chord \\(h\\), and signed distances \\(r_i-s_i\\)."
+"In today’s notation: \\(A_{\\mathrm{seized}}=\\sum_{i=1}^{2}\\bigl[r_i a_i-h(r_i-s_i)\\bigr]\\). The sum of the two segment areas, with half arcs \\(a_i\\), common half-chord \\(h\\), and signed distances \\(r_i-s_i\\)."
 ]
 ],
 "G18.228": [
@@ -3823,6 +3823,10 @@
 [
 "The first and the last quarter of the circle",
 "The Sanskrit adds a little word, *hi*, “for.” {{L27.73}} takes it as a hint at the proof."
+],
+[
+"the ascensional difference",
+"*caradala*, literally half of the *cara*: the time between rising at the horizon and rising at the six o’clock circle, as he says himself at {{L27.78}}. That is what astronomers now call the ascensional difference. The whole day is longer or shorter by twice as much."
 ]
 ],
 "L27.22": [
@@ -6753,6 +6757,18 @@
 [
 "This is the very work I am now setting out to write",
 "*kriyamāṇakam*: The opening of the *Bṛhatsaṃhitā* (1.5). Varāhamihira goes on: “… in brief; hence my effort.”"
+]
+],
+"G04.310": [
+[
+"with a square of side 12 in mind",
+"George Thibaut asked in 1875 how this value had been found, and “supposed” the same: 12 × 12 × 2 = 288 is one less than 17 × 17, so 1/34 has to go from the 17 (*On the Śulvasūtras*, pp. 239–241). Nīlakaṇṭha’s answer, more than three hundred years older, was printed in 1930."
+]
+],
+"L44.4": [
+[
+"the Sine counted from noon",
+"Nīlakaṇṭha reads *madhyāhnāt krama-*, the Sine. Govindasvāmin (ninth century) and Someśvara (eleventh century) have *madhyāhnotkrama-*, the reversed Sine, and Bhāskara I gives the rule with it in his two own books. Michio Yano (1978) takes this for what Āryabhaṭa wrote."
 ]
 ]
 }

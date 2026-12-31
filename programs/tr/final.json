@@ -2216,7 +2216,7 @@ null,
 3,
 8,
 "s",
-"There are three kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral. Each in turn is of two kinds, with fixed diagonals or with diagonals that are not fixed. In the rectangle, and in the square as well, the two diagonals are equal when they are fixed. Only when they are not fixed are they unequal. But in an irregular quadrilateral with fixed diagonals, the two can be unequal even though they are fixed. That is what sets it apart from the other two kinds. The kind whose diagonals are not fixed is itself of two kinds, with equal perpendiculars or with unequal perpendiculars."
+"There are three kinds of quadrilateral: the one with equal sides, the long one, and the irregular one. Each in turn is of two kinds, with fixed diagonals or with diagonals that are not fixed. In the long one, and in the one with equal sides as well, the two diagonals are equal when they are fixed. Only when they are not fixed are they unequal. But in an irregular quadrilateral with fixed diagonals, the two can be unequal even though they are fixed. That is what sets it apart from the other two kinds. The kind whose diagonals are not fixed is itself of two kinds, with equal perpendiculars or with unequal perpendiculars."
 ],
 [
 "G08",
@@ -2419,7 +2419,7 @@ null,
 3,
 5,
 "s",
-"Here in the calculation of the planets we use only the half chords. He will say later:"
+"Here in the calculation of the planets we use only the half-chords. He will say later:"
 ],
 [
 "G11",
@@ -3343,7 +3343,7 @@ null,
 481,
 481,
 "v",
-"In a circle, the product of the arrows of the two arcs is the square of the half chord."
+"In a circle, the product of the arrows of the two arcs is the square of the half-chord."
 ],
 [
 "G12",
@@ -3357,14 +3357,14 @@ null,
 488,
 495,
 "s",
-"Draw a diameter across the whole circle in line with the arrow through the middle of the smaller piece. The cut divides the diameter in two: the shorter piece is the arrow of the smaller arc, and the other is the arrow of the larger arc. Their product is the square of the half chord the two arcs share. That is, it is the square of half the line of the cut. The word *khalu*, “as everyone knows,” hints at the proof by telling us that all who know the subject already accept this. It follows straightaway, since multiplying the sum of two quantities by their difference gives the difference of their squares. I have already shown why that product equals the difference of squares."
+"Draw a diameter across the whole circle in line with the arrow through the middle of the smaller piece. The cut divides the diameter in two: the shorter piece is the arrow of the smaller arc, and the other is the arrow of the larger arc. Their product is the square of the half-chord the two arcs share. That is, it is the square of half the line of the cut. The word *khalu*, “as everyone knows,” hints at the proof by telling us that all who know the subject already accept this. It follows straightaway, since multiplying the sum of two quantities by their difference gives the difference of their squares. I have already shown why that product equals the difference of squares."
 ],
 [
 "G12",
 496,
 501,
 "s",
-"But the product of the arrows is the difference of the squares of which two lengths? What two lengths add up to the greater arrow, and what two differ by the smaller one? The hypotenuse and upright belonging to that half chord, I say. You see, the part of the greater arrow equal to the radius is equal to the hypotenuse. Everywhere in a circle, when the base and upright are Sines, the radius is their hypotenuse. The other part is equal to the upright. Since the upright is the radius less the arrow, the sum of those two lengths is the greater arrow."
+"But the product of the arrows is the difference of the squares of which two lengths? What two lengths add up to the greater arrow, and what two differ by the smaller one? The hypotenuse and upright belonging to that half-chord, I say. You see, the part of the greater arrow equal to the radius is equal to the hypotenuse. Everywhere in a circle, when the base and upright are Sines, the radius is their hypotenuse. The other part is equal to the upright. Since the upright is the radius less the arrow, the sum of those two lengths is the greater arrow."
 ],
 [
 "G12",
@@ -3385,7 +3385,7 @@ null,
 508,
 509,
 "s",
-"So when you know the square of the half chord of a very small part of the circumference, increase the square of its arrow by a third and add that to the square of the half chord. The square root gives half the arc. I gave the rule in my *Golasāra*:"
+"So when you know the square of the half-chord of a very small part of the circumference, increase the square of its arrow by a third and add that to the square of the half-chord. The square root gives half the arc. I gave the rule in my *Golasāra*:"
 ],
 [
 "G12",
@@ -4309,7 +4309,7 @@ null,
 10,
 12,
 "s",
-"In just the same way, with a rectangle or a square, it is the two diagonals that tell you whether the width and length make a base and upright. Their equality is what settles it, since opposite sides are already equal. If the diagonals are unequal, you have an oblique quadrilateral."
+"In just the same way, with a long quadrilateral or one with equal sides, it is the two diagonals that tell you whether the width and length make a base and upright. Their equality is what settles it, since opposite sides are already equal. If the diagonals are unequal, you have an irregular quadrilateral."
 ],
 [
 "G13",
@@ -4631,7 +4631,7 @@ null,
 60,
 64,
 "s",
-"But those two pieces do not cover the whole inner triangle. There is still another piece left, a rectangle with the gnomon as its base. The triangle with the gnomon as its base makes up the other piece, as against the upper piece, only if you include that rectangle with it. The cut runs straight across from the top of the gnomon. That divides the figure into just two pieces. So the two pieces are not of the same shape: the upper one is a triangle, and the other is an oblique quadrilateral."
+"But those two pieces do not cover the whole inner triangle. There is still another piece left, a rectangle with the gnomon as its base. The triangle with the gnomon as its base makes up the other piece, as against the upper piece, only if you include that rectangle with it. The cut runs straight across from the top of the gnomon. That divides the figure into just two pieces. So the two pieces are not of the same shape: the upper one is a triangle, and the other is an irregular quadrilateral."
 ],
 [
 "G16",
@@ -4967,7 +4967,7 @@ null,
 9,
 9,
 "a",
-"In a circle, the product of the arrows of the two arcs is the square of the half chord."
+"In a circle, the product of the arrows of the two arcs is the square of the half-chord."
 ],
 [
 "G17",
@@ -5030,7 +5030,7 @@ null,
 29,
 36,
 "s",
-"But before you said to multiply the arrow by the diameter, and here you say to multiply it by the Sine of a sign. Aren’t the two accounts at odds? There is nothing wrong with that. There we said to multiply by the diameter to get the full chord of half the arc belonging to that arrow. Here we want half that chord. The square of that half chord is just a quarter of the product of the arrows plus the square of the arrow. What we are finding here is the Sine of half the arc whose Sine is the square root of the product of the arrows. Its square is exactly a quarter of the square of its full chord. So to get that quarter, multiply by the Sine of a sign, which is a quarter of the diameter."
+"But before you said to multiply the arrow by the diameter, and here you say to multiply it by the Sine of a sign. Aren’t the two accounts at odds? There is nothing wrong with that. There we said to multiply by the diameter to get the full chord of half the arc belonging to that arrow. Here we want half that chord. The square of that half-chord is just a quarter of the product of the arrows plus the square of the arrow. What we are finding here is the Sine of half the arc whose Sine is the square root of the product of the arrows. Its square is exactly a quarter of the square of its full chord. So to get that quarter, multiply by the Sine of a sign, which is a quarter of the diameter."
 ],
 [
 "G17",
@@ -5779,7 +5779,7 @@ null,
 570,
 570,
 "a",
-"In a circle, the product of the arrows of the two arcs is the square of the half chord."
+"In a circle, the product of the arrows of the two arcs is the square of the half-chord."
 ],
 [
 "G17",
@@ -5793,7 +5793,7 @@ null,
 580,
 588,
 "s",
-"With the figure laid out like this, here is the proof. The half chord is the base. The part of the east–west line lying between the center of the circle and the chord is the upright. The line from the end of the chord to the center is the hypotenuse. So the figure is a half-rectangle. Subtract the square of the upright from the square of the hypotenuse. What is left is the square of the half chord, which is the base. For the first half of the verse showed that the square of the hypotenuse is exactly the sum of the squares of the base and the upright. So the difference between the squares of the hypotenuse and the upright is the square of the base. The distance from the center to the circumference is everywhere equal to the radius, so the hypotenuse here is as long as the radius. The square of the base is therefore the difference between the squares of the radius and the upright."
+"With the figure laid out like this, here is the proof. The half-chord is the base. The part of the east–west line lying between the center of the circle and the chord is the upright. The line from the end of the chord to the center is the hypotenuse. So the figure is a half-rectangle. Subtract the square of the upright from the square of the hypotenuse. What is left is the square of the half-chord, which is the base. For the first half of the verse showed that the square of the hypotenuse is exactly the sum of the squares of the base and the upright. So the difference between the squares of the hypotenuse and the upright is the square of the base. The distance from the center to the circumference is everywhere equal to the radius, so the hypotenuse here is as long as the radius. The square of the base is therefore the difference between the squares of the radius and the upright."
 ],
 [
 null,
@@ -5891,7 +5891,7 @@ null,
 29,
 35,
 "s",
-"For multiplying the smaller diameter less its arrow by the longer arrow gives the same result as multiplying the larger diameter less its arrow by the shorter arrow. Now the longer arrow and the smaller diameter less its arrow are themselves the two arrows of the smaller circle for the chord at the crossing. Likewise, the shorter arrow and the larger diameter less its arrow are the two arrows of the larger circle. We showed earlier that the product of the two arrows is exactly the square of the half chord. Here the chord at the crossing is the chord in both circles. So the product of the longer arrow and the smaller diameter less its arrow, and the product of the shorter arrow and the larger diameter less its arrow, are both the square of half that very chord. So the results really are equal."
+"For multiplying the smaller diameter less its arrow by the longer arrow gives the same result as multiplying the larger diameter less its arrow by the shorter arrow. Now the longer arrow and the smaller diameter less its arrow are themselves the two arrows of the smaller circle for the chord at the crossing. Likewise, the shorter arrow and the larger diameter less its arrow are the two arrows of the larger circle. We showed earlier that the product of the two arrows is exactly the square of the half-chord. Here the chord at the crossing is the chord in both circles. So the product of the longer arrow and the smaller diameter less its arrow, and the product of the shorter arrow and the larger diameter less its arrow, are both the square of half that very chord. So the results really are equal."
 ],
 [
 "G18",
@@ -6038,21 +6038,21 @@ null,
 139,
 143,
 "s",
-"How do you find out, then? Here is how. Half the sum of the diameters with the latitude subtracted is exactly the bite of the two overlapping disks. So use it and the diameters of the two disks to find the arrows at the crossing by the principle given above. Then use either arrow to find the chord at the crossing by the principle stated in “In a circle, the product of the arrows,” since we have shown that the chord at the crossing is just such a chord. Now multiply the Radius by that half chord. Divide one copy of the product by the radius of the disk being covered and the other by the radius of the covering disk."
+"How do you find out, then? Here is how. Half the sum of the diameters with the latitude subtracted is exactly the bite of the two overlapping disks. So use it and the diameters of the two disks to find the arrows at the crossing by the principle given above. Then use either arrow to find the chord at the crossing by the principle stated in “In a circle, the product of the arrows,” since we have shown that the chord at the crossing is just such a chord. Now multiply the Radius by that half-chord. Divide one copy of the product by the radius of the disk being covered and the other by the radius of the covering disk."
 ],
 [
 "G18",
 144,
 152,
 "s",
-"But what does this rule of three do? It transfers the half chord we found earlier to the circle of the Radius. How? If the half chord is this much when the radius is that of the disk, how much is it when the radius is the Radius? But what is the point of transferring it to the circle of the Radius? It makes it easier to turn a Sine into its arc. Only the Sines of the circle of the Radius are commonly known, so it is easy to turn a Sine into its arc using those Sines. Otherwise you would have to work out the Sines as well. So the calculation would not be as easy."
+"But what does this rule of three do? It transfers the half-chord we found earlier to the circle of the Radius. How? If the half-chord is this much when the radius is that of the disk, how much is it when the radius is the Radius? But what is the point of transferring it to the circle of the Radius? It makes it easier to turn a Sine into its arc. Only the Sines of the circle of the Radius are commonly known, so it is easy to turn a Sine into its arc using those Sines. Otherwise you would have to work out the Sines as well. So the calculation would not be as easy."
 ],
 [
 "G18",
 153,
 155,
 "s",
-"Now turn both Sines into their arcs. Multiply the arc for the one you previously divided by the radius of the disk being covered by that same radius, and the arc for the one you divided by the radius of the covering disk by that disk’s radius. Divide each by the Radius to transfer the two arcs to the circles of their respective disks. These are then the half arcs corresponding to the half chord at the crossing, each on the circle of its own disk. Here is the rule of three: if the half arc is this much on the circle of the Radius, how much is it on the circle of the disk?"
+"Now turn both Sines into their arcs. Multiply the arc for the one you previously divided by the radius of the disk being covered by that same radius, and the arc for the one you divided by the radius of the covering disk by that disk’s radius. Divide each by the Radius to transfer the two arcs to the circles of their respective disks. These are then the half arcs corresponding to the half-chord at the crossing, each on the circle of its own disk. Here is the rule of three: if the half arc is this much on the circle of the Radius, how much is it on the circle of the disk?"
 ],
 [
 null,
@@ -6108,7 +6108,7 @@ null,
 191,
 200,
 "s",
-"Even among these areas, the only ones we need are those between the arcs and the chord. So the other areas, between the chord and the centers, have to be subtracted from these, since we have no use for them. You get those by multiplying the half chord by the radius of each disk less its own arrow. How? Here is why. What we have is an isosceles triangle. In the part of the figure just described between the chord and the center, the two sides are as long as the radius, the ground is the chord at the crossing itself, and the line from the center to the middle of the chord is the perpendicular. That perpendicular, together with the arrow, which is the distance from the chord to the middle of the arc, makes up the radius. So subtract the arrow from the radius and what is left is the perpendicular. Multiply half the ground by this and you have the area of the figure."
+"Even among these areas, the only ones we need are those between the arcs and the chord. So the other areas, between the chord and the centers, have to be subtracted from these, since we have no use for them. You get those by multiplying the half-chord by the radius of each disk less its own arrow. How? Here is why. What we have is an isosceles triangle. In the part of the figure just described between the chord and the center, the two sides are as long as the radius, the ground is the chord at the crossing itself, and the line from the center to the middle of the chord is the perpendicular. That perpendicular, together with the arrow, which is the distance from the chord to the middle of the arc, makes up the radius. So subtract the arrow from the radius and what is left is the perpendicular. Multiply half the ground by this and you have the area of the figure."
 ],
 [
 "G18",
@@ -10588,7 +10588,7 @@ null,
 300,
 306,
 "s",
-"First you need to understand this principle about circles. The arc between the tips of the two radii, the one that forms the hypotenuse and the one that follows the arrow, is the arc of that half chord. Even if you swap those two radii, exchanging the midpoint and the end of the arc, the base and upright stay the same. How do you swap them? Make the point where the tip of the old Sine touches the circumference the midpoint of the arc, and put the tip of the new Sine where the old arrow touches. Then the radius that used to follow the arrow becomes the hypotenuse, and the old hypotenuse now follows the arrow. The part of the radius left after subtracting the arrow is the upright. So the triangle has exactly the same shape in both constructions."
+"First you need to understand this principle about circles. The arc between the tips of the two radii, the one that forms the hypotenuse and the one that follows the arrow, is the arc of that half-chord. Even if you swap those two radii, exchanging the midpoint and the end of the arc, the base and upright stay the same. How do you swap them? Make the point where the tip of the old Sine touches the circumference the midpoint of the arc, and put the tip of the new Sine where the old arrow touches. Then the radius that used to follow the arrow becomes the hypotenuse, and the old hypotenuse now follows the arrow. The part of the radius left after subtracting the arrow is the upright. So the triangle has exactly the same shape in both constructions."
 ],
 [
 "K12",
@@ -13038,7 +13038,7 @@ null,
 21,
 26,
 "s",
-"In this circle too, find the Sine by the rule that “the product of the arrows of the two arcs is the square of the half chord.” We are told that “a yojana is 8,000 man-heights.” So multiply the yojanas by 8,000 to express them in man-heights. Multiplying those parts by the arrow makes the number only slightly smaller, because the part of the man’s height below the eyes is only slightly less than his full height. The square root of that product is the Sine. In the triangle with that stretch of string for its hypotenuse, the base, too, is just short of twice a man’s height."
+"In this circle too, find the Sine by the rule that “the product of the arrows of the two arcs is the square of the half-chord.” We are told that “a yojana is 8,000 man-heights.” So multiply the yojanas by 8,000 to express them in man-heights. Multiplying those parts by the arrow makes the number only slightly smaller, because the part of the man’s height below the eyes is only slightly less than his full height. The square root of that product is the Sine. In the triangle with that stretch of string for its hypotenuse, the base, too, is just short of twice a man’s height."
 ],
 [
 "L18",
@@ -13661,21 +13661,21 @@ null,
 2,
 2,
 "a",
-"The first and the last quarter of the circle rise in a quarter of a day less half the ascensional difference, the other two in a quarter of a day plus as much, in order and in reverse order."
+"The first and the last quarter of the circle rise in a quarter of a day less the ascensional difference, the other two in a quarter of a day plus as much, in order and in reverse order."
 ],
 [
 "L27",
 3,
 7,
 "s",
-"I have said that equal parts of a quarter of the circle take longer and longer to turn as you go from the equinox to the solstice. Still, the whole quarter takes exactly a quarter of a day to turn, so at a place without latitude a quarter of the circle turns in just a quarter of a day. At a place with latitude the first and last quarters turn in a quarter of a full day less half the ascensional difference. The two quarters from Cancer on take a quarter of a day plus half the ascensional difference. He also means to tell you what order to take them in."
+"I have said that equal parts of a quarter of the circle take longer and longer to turn as you go from the equinox to the solstice. Still, the whole quarter takes exactly a quarter of a day to turn, so at a place without latitude a quarter of the circle turns in just a quarter of a day. At a place with latitude the first and last quarters turn in a quarter of a full day less the ascensional difference. The two quarters from Cancer on take a quarter of a day plus the ascensional difference. He also means to tell you what order to take them in."
 ],
 [
 "L27",
 8,
 12,
 "s",
-"The four minutes of arc flanking the two equinoxes all take exactly the same time to turn at a place without latitude. They take less time than the second minute and those after it. Their time is also less than one breath, by a fraction whose denominator is the radius and whose numerator is the difference between that radius and the day radius at the solstice. Correct that time by the ascensional difference belonging to each minute of arc, and you have the times of turning at your own place. In just this way, take the breaths of rising at Laṅkā for each point, and subtract the corresponding breaths of half the ascensional difference in the half starting with Capricorn or add them in the half starting with Cancer. The results are the local rising times in breaths for the corresponding base arcs reckoned from the equinoxes. That is what it means."
+"The four minutes of arc flanking the two equinoxes all take exactly the same time to turn at a place without latitude. They take less time than the second minute and those after it. Their time is also less than one breath, by a fraction whose denominator is the radius and whose numerator is the difference between that radius and the day radius at the solstice. Correct that time by the ascensional difference belonging to each minute of arc, and you have the times of turning at your own place. In just this way, take the breaths of rising at Laṅkā for each point, and subtract the corresponding breaths of the ascensional difference in the half starting with Capricorn or add them in the half starting with Cancer. The results are the local rising times in breaths for the corresponding base arcs reckoned from the equinoxes. That is what it means."
 ],
 [
 null,
@@ -13724,7 +13724,7 @@ null,
 34,
 36,
 "s",
-"Find the time for the true Sun’s base arc by the method already given. Add the shift of the solstices to the true Sun, take the Sine of its base arc, set that Sine down separately, and find the declination and the day circle. Use “Multiply the day radius at the solstice by the Sine you want” and the rest of that rule to get the total in breaths. Then use the very same Sine of the declination to find the breaths of half the ascensional difference. In the half starting with Capricorn, subtract them from the total in breaths; in the half starting with Cancer, add them to the total for the base arc. This total in breaths is now the time between the rising of the Sun and the rising of the equinox from which its base arc starts."
+"Find the time for the true Sun’s base arc by the method already given. Add the shift of the solstices to the true Sun, take the Sine of its base arc, set that Sine down separately, and find the declination and the day circle. Use “Multiply the day radius at the solstice by the Sine you want” and the rest of that rule to get the total in breaths. Then use the very same Sine of the declination to find the breaths of the ascensional difference. In the half starting with Capricorn, subtract them from the total in breaths; in the half starting with Cancer, add them to the total for the base arc. This total in breaths is now the time between the rising of the Sun and the rising of the equinox from which its base arc starts."
 ],
 [
 "L27",
@@ -13780,21 +13780,21 @@ null,
 71,
 76,
 "s",
-"Besides, the same verse hints at how to find the ascendant and the like at a time of your choosing. For it has shown why the rising time differs for each part of the ecliptic, depending on how it rises. How? “For” hints that there is a proof here. The first quadrant rises in just the order in which you work it out. For its first degree, the time you found as the Laṅkā rising time is the time it takes to rise at the six o’clock circle. At your own place it rises in that time less half the ascensional difference, since the equinox at the start of the degree rises at the six o’clock circle and at the horizon at exactly the same instant."
+"Besides, the same verse hints at how to find the ascendant and the like at a time of your choosing. For it has shown why the rising time differs for each part of the ecliptic, depending on how it rises. How? “For” hints that there is a proof here. The first quadrant rises in just the order in which you work it out. For its first degree, the time you found as the Laṅkā rising time is the time it takes to rise at the six o’clock circle. At your own place it rises in that time less the ascensional difference, since the equinox at the start of the degree rises at the six o’clock circle and at the horizon at exactly the same instant."
 ],
 [
 "L27",
 77,
 83,
 "s",
-"The far end of the degree, though, rises at the horizon before it rises at the six o’clock circle, since north of the equator the northern half of the horizon lies below the six o’clock circle. The time between rising at the horizon and rising at the six o’clock circle is called half the ascensional difference. So the rising starts at the same instant at places with and without latitude but ends sooner where there is latitude. That makes the local rising time shorter than the rising time where there is no latitude. Similarly, in the last quadrant the last degree finishes rising at the same time in both places but starts at different times. Here the horizon lies higher, so the degree starts rising at the horizon only after it starts rising at the six o’clock circle. Since it starts later and finishes at the same time, the rising takes less time at a place with latitude. For all the parts in the northward half of the year the time is shorter in just this way: they start rising higher up and finish farther down. The farther the parts are from the equinox, the longer their rising times become, step by step."
+"The far end of the degree, though, rises at the horizon before it rises at the six o’clock circle, since north of the equator the northern half of the horizon lies below the six o’clock circle. The time between rising at the horizon and rising at the six o’clock circle is called the ascensional difference. So the rising starts at the same instant at places with and without latitude but ends sooner where there is latitude. That makes the local rising time shorter than the rising time where there is no latitude. Similarly, in the last quadrant the last degree finishes rising at the same time in both places but starts at different times. Here the horizon lies higher, so the degree starts rising at the horizon only after it starts rising at the six o’clock circle. Since it starts later and finishes at the same time, the rising takes less time at a place with latitude. For all the parts on the northward course the time is shorter in just this way: they start rising higher up and finish farther down. The farther the parts are from the equinox, the longer their rising times become, step by step."
 ],
 [
 "L27",
 84,
 92,
 "s",
-"For the risings at Laṅkā that increase makes sense: the multiplicand stays the same, but the divisors, the radii of the respective day circles, keep getting smaller, and the full tabular Sine is the multiplier. All of this follows from the calculation. In the local risings too, once you apply the correction for the ascensional difference, each interval is greater than the one before it, precisely because the portions of the ascensional difference you subtract keep getting smaller. For parts in the southward half of the year, the rising ends south of the point on the horizon where it began. The point where it ends lies higher than the other on the sphere of the wind, so you must add the corresponding portions of half the ascensional difference. In the three signs starting with Cancer those portions grow in order, and in the three starting with Libra they grow in reverse order. The correction makes up for the shortfall in the Laṅkā rising times, since here the ascensional difference is added. For the northward equinox it is subtracted, so there is a great disparity there between time and space. That is what he means by “in order and in reverse order.” In an odd quadrant the base arc rises in order. In an even quadrant it is again the base arc that rises, but in reverse order. It is not the signs and smaller divisions that rise in reverse order: it is the base arc that has its head pointing the other way there."
+"For the risings at Laṅkā that increase makes sense: the multiplicand stays the same, but the divisors, the radii of the respective day circles, keep getting smaller, and the full tabular Sine is the multiplier. All of this follows from the calculation. In the local risings too, once you apply the correction for the ascensional difference, each interval is greater than the one before it, precisely because the portions of the ascensional difference you subtract keep getting smaller. For parts on the southward course, the rising ends south of the point on the horizon where it began. The point where it ends lies higher than the other on the sphere of the wind, so you must add the corresponding portions of the ascensional difference. In the three signs starting with Cancer those portions grow in order, and in the three starting with Libra they grow in reverse order. The correction makes up for the shortfall in the Laṅkā rising times, since here the ascensional difference is added. For the northward equinox it is subtracted, so there is a great disparity there between time and space. That is what he means by “in order and in reverse order.” In an odd quadrant the base arc rises in order. In an even quadrant it is again the base arc that rises, but in reverse order. It is not the signs and smaller divisions that rise in reverse order: it is the base arc that has its head pointing the other way there."
 ],
 [
 null,
@@ -13850,28 +13850,28 @@ null,
 9,
 14,
 "s",
-"What this says is that the chord between the point on the day circle occupied by the center of the Sun’s solid disk at the time you want and the point level with the horizon would not be a half chord. You see, a chord starting at the side of the day circle would run straight up and down at a place without latitude. At a place with latitude it would slant only in the north–south direction, not east–west. But the horizon is not at the side of the day circle. It is the six o’clock circle that passes through the side points of the day circles."
+"What this says is that the chord between the point on the day circle occupied by the center of the Sun’s solid disk at the time you want and the point level with the horizon would not be a half-chord. You see, a chord starting at the side of the day circle would run straight up and down at a place without latitude. At a place with latitude it would slant only in the north–south direction, not east–west. But the horizon is not at the side of the day circle. It is the six o’clock circle that passes through the side points of the day circles."
 ],
 [
 "L28",
 15,
 20,
 "s",
-"So in the northern half of the sphere, where the horizon is below the six o’clock circle, a half chord of the day circle starting at the horizon would tilt back a little. Its upper end would be east of its lower end. In the southern half, on the other hand, the tip is tilted down, and its upper end would be farther west. On the western half of the sphere the directions are reversed. Either way the chord would slant. To avoid that, take the Sine from the six o’clock circle itself."
+"So in the northern half of the sphere, where the horizon is below the six o’clock circle, a half-chord of the day circle starting at the horizon would tilt back a little. Its upper end would be east of its lower end. In the southern half, on the other hand, the tip is tilted down, and its upper end would be farther west. On the western half of the sphere the directions are reversed. Either way the chord would slant. To avoid that, take the Sine from the six o’clock circle itself."
 ],
 [
 "L28",
 21,
 28,
 "s",
-"So in the northern half subtract the breaths of the ascensional difference from the breaths elapsed in the day and take the Sine of the remainder alone. In the southern half take the Sine after adding them. This is indeed a half chord. But in the northern half, if you take it as the hypotenuse, the corresponding upright gives you only a piece of the gnomon. It does not give you the whole gnomon, because the Sine serving as its hypotenuse starts at the six o’clock circle, above the Earth’s side. In the southern half the Sine running upward from the six o’clock circle is a half chord too. But only that Sine less the Earth Sine is the hypotenuse of the triangle whose upright is the gnomon. So that hypotenuse is not a half chord either. It is a Sine difference."
+"So in the northern half subtract the breaths of the ascensional difference from the breaths elapsed in the day and take the Sine of the remainder alone. In the southern half take the Sine after adding them. This is indeed a half-chord. But in the northern half, if you take it as the hypotenuse, the corresponding upright gives you only a piece of the gnomon. It does not give you the whole gnomon, because the Sine serving as its hypotenuse starts at the six o’clock circle, above the Earth’s side. In the southern half the Sine running upward from the six o’clock circle is a half-chord too. But only that Sine less the Earth Sine is the hypotenuse of the triangle whose upright is the gnomon. So that hypotenuse is not a half-chord either. It is a Sine difference."
 ],
 [
 "L28",
 29,
 34,
 "s",
-"The gnomon, though, taken in the circle corresponding to the vertical circle, is the half chord from the crossing of the horizon and the vertical circle to the center of the planet’s solid disk. It is the upright here. That is what we have to find, since the shadow depends on it. So the hypotenuse corresponding to that upright is what you must take as the wish. And it starts at the horizon itself. That is why he says “taken from the horizon.”"
+"The gnomon, though, taken in the circle corresponding to the vertical circle, is the half-chord from the crossing of the horizon and the vertical circle to the center of the planet’s solid disk. It is the upright here. That is what we have to find, since the shadow depends on it. So the hypotenuse corresponding to that upright is what you must take as the wish. And it starts at the horizon itself. That is why he says “taken from the horizon.”"
 ],
 [
 null,
@@ -13885,7 +13885,7 @@ null,
 35,
 43,
 "s",
-"How, then, do you find that hypotenuse? To the Sine starting at the six o’clock circle add the Sine of the ascensional difference that lies in the gap between the horizon and that circle. That gives the whole hypotenuse in the north. In the south, subtract it. The resulting chord is neither a full chord nor a half chord. Here is the shape of the figure. In the northern half the part cut off by the arc is more than a semicircle. In the southern half it is less. What is it, then? It is just a Sine difference."
+"How, then, do you find that hypotenuse? To the Sine starting at the six o’clock circle add the Sine of the ascensional difference that lies in the gap between the horizon and that circle. That gives the whole hypotenuse in the north. In the south, subtract it. The resulting chord is neither a full chord nor a half-chord. Here is the shape of the figure. In the northern half the part cut off by the arc is more than a semicircle. In the southern half it is less. What is it, then? It is just a Sine difference."
 ],
 [
 "L28",
@@ -14200,7 +14200,7 @@ null,
 18,
 22,
 "s",
-"Of the three, the large triangle has the Sine of the amplitude for its base, the gnomon on the prime vertical for its upright, and the desired Sine on the day circle for its hypotenuse. In the lower piece the desired Sine of declination is the upright, the Earth Sine is the base, and the Sine of the amplitude is the hypotenuse. In the upper piece the gnomon on the prime vertical is the hypotenuse, the desired Sine of declination is the base, and the upright is the desired half chord on the day circle above the six o’clock circle. Those are the three triangles. Given any one of the base, upright, and hypotenuse, you can find the others in just the same way by the rule of three, using the Sines of the latitude and colatitude and the radius."
+"Of the three, the large triangle has the Sine of the amplitude for its base, the gnomon on the prime vertical for its upright, and the desired Sine on the day circle for its hypotenuse. In the lower piece the desired Sine of declination is the upright, the Earth Sine is the base, and the Sine of the amplitude is the hypotenuse. In the upper piece the gnomon on the prime vertical is the hypotenuse, the desired Sine of declination is the base, and the upright is the desired half-chord on the day circle above the six o’clock circle. Those are the three triangles. Given any one of the base, upright, and hypotenuse, you can find the others in just the same way by the rule of three, using the Sines of the latitude and colatitude and the radius."
 ],
 [
 "L31",
@@ -14648,7 +14648,7 @@ null,
 21,
 24,
 "s",
-"Here, though, take it as starting at the ecliptic zenith circle and ending at the meridian cross. For the half chord we need runs from the highest point of the ecliptic, which stands above all its other parts, to the crossing of the ecliptic with the meridian. We need it as the base of the triangle whose upright is the meridian point’s ecliptic zenith distance and whose hypotenuse is the middle Sine. For the Sine of the distance between the highest point of the ecliptic and the meridian point is that base. The fruit of the measure has to be the same kind of thing as the fruit of the wish, so on the horizon too we take the meridian as the far end. The Sine of the space between the two circles is equal either way, so you can take it whichever way suits the result you need. This too was shown as a principle about the space between circles."
+"Here, though, take it as starting at the ecliptic zenith circle and ending at the meridian cross. For the half-chord we need runs from the highest point of the ecliptic, which stands above all its other parts, to the crossing of the ecliptic with the meridian. We need it as the base of the triangle whose upright is the meridian point’s ecliptic zenith distance and whose hypotenuse is the middle Sine. For the Sine of the distance between the highest point of the ecliptic and the meridian point is that base. The fruit of the measure has to be the same kind of thing as the fruit of the wish, so on the horizon too we take the meridian as the far end. The Sine of the space between the two circles is equal either way, so you can take it whichever way suits the result you need. This too was shown as a principle about the space between circles."
 ],
 [
 null,
@@ -14662,7 +14662,7 @@ null,
 25,
 33,
 "s",
-"Here you should also set up an upright circle. The Sine of the meridian point’s ecliptic zenith distance that serves as an upright lies in it. It passes through the meridian point of the ecliptic and is everywhere the same distance from the ecliptic zenith circle. That distance here is the product of the middle Sine and the rising Sine divided by half the diameter. It is just the Sine of the distance between the two points of the ecliptic. To show it, tie one end of a string at the meridian point, and tie the other on the ecliptic at the same distance on the far side of the ecliptic zenith circle. The half that touches the meridian point is the base of the triangle whose hypotenuse is the middle Sine. On the horizon mark a point toward the north or south cross, at a distance from the crossing with the ecliptic zenith circle equal to the arc between the meridian point and the highest point. In the other half of the horizon, mark a point just as far from the corresponding crossing, on the side away from the north or south cross. Fasten a circle going down and up through the two marks. It meets the vertical circle through the ascendant at that same distance from the zenith. Then find as the upright the half chord ending at the meridian point, the Sine of that point’s ecliptic zenith distance."
+"Here you should also set up an upright circle. The Sine of the meridian point’s ecliptic zenith distance that serves as an upright lies in it. It passes through the meridian point of the ecliptic and is everywhere the same distance from the ecliptic zenith circle. That distance here is the product of the middle Sine and the rising Sine divided by half the diameter. It is just the Sine of the distance between the two points of the ecliptic. To show it, tie one end of a string at the meridian point, and tie the other on the ecliptic at the same distance on the far side of the ecliptic zenith circle. The half that touches the meridian point is the base of the triangle whose hypotenuse is the middle Sine. On the horizon mark a point toward the north or south cross, at a distance from the crossing with the ecliptic zenith circle equal to the arc between the meridian point and the highest point. In the other half of the horizon, mark a point just as far from the corresponding crossing, on the side away from the north or south cross. Fasten a circle going down and up through the two marks. It meets the vertical circle through the ascendant at that same distance from the zenith. Then find as the upright the half-chord ending at the meridian point, the Sine of that point’s ecliptic zenith distance."
 ],
 [
 "L33",
@@ -15222,7 +15222,7 @@ null,
 2,
 2,
 "a",
-"Multiply the reversed Sine by the latitude and by the declination and divide by the square of half the diameter. When the Moon stands in the north, this is subtracted in the northward half of the year and added in the southward half. When it stands in the south, it is added in the first and subtracted in the second."
+"Multiply the reversed Sine by the latitude and by the declination and divide by the square of half the diameter. When the Moon stands in the north, this is subtracted on its northward course and added on its southward course. When it stands in the south, it is added on the first and subtracted on the second."
 ],
 [
 "L36",
@@ -15292,7 +15292,7 @@ null,
 61,
 64,
 "s",
-"For a planet in the northward half of the year, subtract the result for a north latitude and add it for a south latitude. In the southward half, add for a north latitude and subtract for a south latitude. When the latitude and the half of the year have the same direction, the planet is west of the ascendant. So subtract the result from the ascendant to get the ascendant at the planet’s rising. When the directions are opposite, the planet is east of the ascendant. So add the difference to the planet’s true longitude to get the ascendant at its rising. Maya gives the same thing in his short rule:"
+"For a planet on its northward course, subtract the result for a north latitude and add it for a south latitude. On its southward course, add for a north latitude and subtract for a south latitude. When the latitude and the course have the same direction, the planet is west of the ascendant. So subtract the result from the ascendant to get the ascendant at the planet’s rising. When the directions are opposite, the planet is east of the ascendant. So add the difference to the planet’s true longitude to get the ascendant at its rising. Maya gives the same thing in his short rule:"
 ],
 [
 "L36",
@@ -15488,14 +15488,14 @@ null,
 3,
 3,
 "a",
-"When the Moon, close to a node, enters the Sun at the true end of a lunar month, or the shadow of the Earth at the end of the half month, the middle of the eclipse comes later or earlier."
+"When the Moon, close to a node, enters the Sun at the end of a true lunar month, or the shadow of the Earth at the end of the half month, the middle of the eclipse comes later or earlier."
 ],
 [
 "L38",
 4,
 10,
 "s",
-"When the Moon, close to a node, enters the Sun at the true end of a lunar month, and when it enters the Earth’s shadow at the end of the half month, the middle of the solar or lunar eclipse, respectively, “comes later or earlier.” The middle of the eclipse shifts to a point after or before that time. The Sun’s eclipse shifts because of parallax in longitude, the Moon’s because of its latitude. Parallax grows to as much as 4 nāḍikās at the horizon, so if the new moon falls in the first or last watch of the day, the middle of the solar eclipse can even come at night. For the body that covers the Sun has gone very far off. And it does not happen everywhere, any more than the covering of the Sun by a cloud does. So too in the *Sūryasiddhānta*:"
+"When the Moon, close to a node, enters the Sun at the end of a true lunar month, and when it enters the Earth’s shadow at the end of the half month, the middle of the solar or lunar eclipse, respectively, “comes later or earlier.” The middle of the eclipse shifts to a point after or before that time. The Sun’s eclipse shifts because of parallax in longitude, the Moon’s because of its latitude. Parallax grows to as much as 4 nāḍikās at the horizon, so if the new moon falls in the first or last watch of the day, the middle of the solar eclipse can even come at night. For the body that covers the Sun has gone very far off. And it does not happen everywhere, any more than the covering of the Sun by a cloud does. So too in the *Sūryasiddhānta*:"
 ],
 [
 "L38",
@@ -15649,7 +15649,7 @@ null,
 2,
 2,
 "a",
-"Subtract the radius of the Moon from the radius of the darkness, and this from the latitude. What is left is the part of the Moon that the shadow of the Earth does not seize."
+"Subtract the radius of the Moon from the radius of the darkness, and this from the latitude. What is left is the part of the Moon that is not seized."
 ],
 [
 "L42",
@@ -15852,7 +15852,7 @@ null,
 45,
 54,
 "s",
-"At the top of the disk, the deflection from geographical latitude is toward the south. That is because the geographical latitude always lies to the south. For the direction of the deflection from the solstices, he says “at the touch” and “from the solstice.” Since it is the Moon that is under discussion, at its touch the deflection from the solstices is north if the planet is in the northward half of the year. In the southward half it is south. This is for the eastern half of the disk. For the Moon is seen to touch with its eastern half. Moving faster itself, it enters the western side of the Earth’s shadow with the eastern side of its own disk. So in both cases, on the eastern half, the direction agrees with the half of the year. That is precisely why it is reversed on the western half. That gives the direction of the deflection from the solstices. For the deflection from geographical latitude too, the direction on the eastern half is north."
+"At the top of the disk, the deflection from geographical latitude is toward the south. That is because the geographical latitude always lies to the south. For the direction of the deflection from the solstices, he says “at the touch” and “from the solstice.” Since it is the Moon that is under discussion, at its touch the deflection from the solstices is north if the planet is on its northward course. On the southward course it is south. This is for the eastern half of the disk. For the Moon is seen to touch with its eastern half. Moving faster itself, it enters the western side of the Earth’s shadow with the eastern side of its own disk. So in both cases, on the eastern half, the direction agrees with the course. That is precisely why it is reversed on the western half. That gives the direction of the deflection from the solstices. For the deflection from geographical latitude too, the direction on the eastern half is north."
 ],
 [
 "L44",
@@ -15873,7 +15873,7 @@ null,
 63,
 70,
 "s",
-"In the northward half of the year, face the rim of the disk. Starting from the direction line, lay the deflection off on your left, either on the rim of the disk that is eclipsed, the Sun’s or the Moon’s, or on the circle whose radius is half the sum of the diameters. Use the rule of three to get it from the arc of deflection. In the southward half, though, that deflection from geographical latitude is on the right. At mid-eclipse, lay off the latitude or the true parallax in latitude along the deflected line, just to the left of that direction, and draw the Moon’s disk at its tip. Draw the Sun’s disk or the disk of the Earth’s shadow at the center of the deflection circle. In the *Sūryasiddhānta*, by contrast, the two deflections are scaled from the circle of the Radius to a circle with 1/70 of that radius. Bhāskara scales them to the circle of half the sum of the diameters. In the *Mānasa* they are scaled to the tooth circle. The verse leaves that unspecified so you can take whichever choice you like. A rule like this faces every way."
+"On the northward course, face the rim of the disk. Starting from the direction line, lay the deflection off on your left, either on the rim of the disk that is eclipsed, the Sun’s or the Moon’s, or on the circle whose radius is half the sum of the diameters. Use the rule of three to get it from the arc of deflection. On the southward course, though, that deflection from geographical latitude is on the right. At mid-eclipse, lay off the latitude or the true parallax in latitude along the deflected line, just to the left of that direction, and draw the Moon’s disk at its tip. Draw the Sun’s disk or the disk of the Earth’s shadow at the center of the deflection circle. In the *Sūryasiddhānta*, by contrast, the two deflections are scaled from the circle of the Radius to a circle with 1/70 of that radius. Bhāskara scales them to the circle of half the sum of the diameters. In the *Mānasa* they are scaled to the tooth circle. The verse leaves that unspecified so you can take whichever choice you like. A rule like this faces every way."
 ],
 [
 "L44",
@@ -18463,7 +18463,7 @@ null,
 270,
 270,
 "v",
-"When either the Sun or the Moon has its full base and the other has no base, test the circle of the one with the full base in both halves of the year."
+"When either the Sun or the Moon has its full base and the other has no base, test the circle of the one with the full base on both of its courses, northward and southward."
 ],
 [
 "L47",

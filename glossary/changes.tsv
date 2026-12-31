@@ -78,14 +78,15 @@ G06.216	text	the fruit. So the sūtra is meant to show	the fruit. So the verse i
 G06.216	text	same the other way round too. As someone says:	same the other way around too. As someone says:	sutra
 G07.9	text	that way? Just let someone who knows how to draw trace it with the	that way? Just let people skilled in painting trace it with the	citrakarmakuśala: skilled in painting; vartikā: the painter’s brush
 G07.9	text	the tip of a wick smeared with lampblack or the like.	the tip of a brush dipped in lampblack or the like.	citrakarmakuśala: skilled in painting; vartikā: the painter’s brush
-G08.3	text	fixed diagonals or with variable diagonals. In the rectangle, and	fixed diagonals or with diagonals that are not fixed. In the rectangle, and	aniyata: the same sides allow other diagonals; aniyata
-G08.3	text	Only when they are variable are they unequal. But	Only when they are not fixed are they unequal. But	aniyata: the same sides allow other diagonals; aniyata
-G08.3	text	two kinds. The kind with variable diagonals is itself of two	two kinds. The kind whose diagonals are not fixed is itself of two	aniyata: the same sides allow other diagonals; aniyata
+G08.3	text	kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral. Each in turn is	kinds of quadrilateral: the one with equal sides, the long one, and the irregular one. Each in turn is	aniyata: the same sides allow other diagonals; aniyata; the names speak of the sides only; a square whose diagonals are not fixed is no square; the same
+G08.3	text	fixed diagonals or with variable diagonals. In the rectangle, and in the square as well, the two	fixed diagonals or with diagonals that are not fixed. In the long one, and in the one with equal sides as well, the two	aniyata: the same sides allow other diagonals; aniyata; the names speak of the sides only; a square whose diagonals are not fixed is no square; the same
+G08.3	text	Only when they are variable are they unequal. But	Only when they are not fixed are they unequal. But	aniyata: the same sides allow other diagonals; aniyata; the names speak of the sides only; a square whose diagonals are not fixed is no square; the same
+G08.3	text	two kinds. The kind with variable diagonals is itself of two	two kinds. The kind whose diagonals are not fixed is itself of two	aniyata: the same sides allow other diagonals; aniyata; the names speak of the sides only; a square whose diagonals are not fixed is no square; the same
 G10.3	text	is given only as an approximation.	is given only as one that comes close.	āsannatayaiva: he explains the word of the verse with the word itself
 G10.19	text	numbers too, since there aren’t so many digits to	numbers too, since there are not so many digits to	
 G10.32	text	way you take it. That’s why they say:	way you take it. That is why they say:	
 G11.1	text	in other units. So it’s the diameter you have	in other units. So it is the diameter you have	
-G11.3	text	only the half chords. He’ll say later:	only the half chords. He will say later:	
+G11.3	text	we use only the half chords. He’ll say later:	we use only the half-chords. He will say later:	
 G11.7	text	So it’s these alone that we	So it is these alone that we	sutra
 G11.7	text	positions and the like. That’s why the sūtra in the gītikā chapter	positions and the like. That is why the verse in the gītikā chapter	sutra
 G11.7	text	that principle that this sūtra is meant to show.	that principle that this rule is meant to show.	sutra
@@ -147,7 +148,12 @@ G12.368	text	Do not draw that diagonal: we have no use	Do not draw that one: we 
 G12.463	text	is just what the sūtra about falling short “of	is just what the rule about falling short “of	sutra
 G12.463	text	follows from that very sūtra.	follows from that very rule.	sutra
 G12.467	text	Besides, the very same sūtra lets you find the	Besides, the very same rule lets you find the	sutra
+G12.481	text	the square of the half chord.	the square of the half-chord.	
 G12.482	text	the principle of that sūtra, which we will come	the principle of that rule, which we will come	sutra
+G12.488	text	the square of the half chord the two arcs share.	the square of the half-chord the two arcs share.	
+G12.496	text	upright belonging to that half chord, I say. You see,	upright belonging to that half-chord, I say. You see,	
+G12.508	text	the square of the half chord of a very small	the square of the half-chord of a very small	
+G12.508	text	the square of the half chord. The square root gives	the square of the half-chord. The square root gives	
 G12.510	text	square root: that is very nearly the arc.	square root: that is approximately the arc.	prāyaḥ, as in G17.244, where he discusses the word
 G12.517	text	is easy to get a precise result. In this way	is easy to get an exact result. In this way	sūkṣma: exact
 G12.517	text	very high degree of precision. How? You can start	very high degree of exactness. How? You can start	sūkṣma: exact
@@ -181,6 +187,8 @@ G12.1127	text	reason things out is a virtue in statements meant to	reason things
 G12.1127	text	a rule is right. If it were all stated	a rule is right. And the merit is this: if it were all stated	sutra; reader 3 (newcomer), 29 Dec
 G12.1127	text	not see the reasoning. That is the virtue here.	not see the reasoning.	sutra; reader 3 (newcomer), 29 Dec
 G12.1142	text	it is this very sūtra that Mādhava too has	it is this very rule that Mādhava too has	sutra
+G13.10	text	same way, with a rectangle or a square, it is the two	same way, with a long quadrilateral or one with equal sides, it is the two	the diagonals have yet to show that it is a rectangle or a square; viṣamacaturaśra, one word for one thing
+G13.10	text	unequal, you have an oblique quadrilateral.	unequal, you have an irregular quadrilateral.	the diagonals have yet to show that it is a rectangle or a square; viṣamacaturaśra, one word for one thing
 G13.30	text	the center of the cosmic egg, the Earth comes to	the center of the egg of the world, the Earth comes to	jagadanda
 G13.33	text	the turning of the celestial lights that divides it up.	the turning of the lights in the sky that divides it up.	jyotis
 G13.33	text	very center of the cosmic egg, the shell of Brahmā’s	very center of the egg of the world, of the shell of Brahmā’s	jyotis
@@ -201,6 +209,7 @@ G16.14	text	with that. The earlier sūtra is about the radius	with that. The ear
 G16.39	text	ratio to what the sūtra calls “the difference” in	ratio to what the verse calls “the difference” in	sutra
 G16.46	text	That is what this sūtra is here to show.	That is what this verse is here to show.	sutra
 G16.46	text	it follows that the sūtra is not meant to	it follows that the verse is not meant to	sutra
+G16.60	text	the other is an oblique quadrilateral.	the other is an irregular quadrilateral.	the same
 G16.78	text	is. That is what the verse summing up the siddhānta in the discussion of how to establish an invariable connection hints at, beginning “Whatever is fixed in a given way.” The same relation holds	is. That is what is hinted at in the verse that sums up the settled view on how an invariable connection is established, the one beginning “If a thing of a given kind.” The same relation holds	siddhantasankshepa ; G12.225
 G16.82	text	the author of the sūtra means us to state	the author of the verse means us to state	sutra
 G16.104	text	Those are the two sūtras. How do they explain	Those are the two rules. How do they explain	sutra
@@ -217,6 +226,8 @@ G16.230	text	sum of their squares. And the product of their	sum of their squares
 G16.230	text	their sum and their difference	their sum and their difference:	the same verse as in G06.50
 G16.231	text	gives the difference of	that gives the difference of	the same verse as in G06.51
 G16.231	text	difference of their squares. Anyone with understanding should know that this holds everywhere.	difference of their squares. A discerning person should know this in every case.	the same verse as in G06.51
+G17.9	text	the square of the half chord.	the square of the half-chord.	
+G17.29	text	The square of that half chord is just a quarter	The square of that half-chord is just a quarter	
 G17.95	text	even if you take each successive arrow square to be a sixteenth	even if you take the square of each arrow to be a sixteenth	sutra; reader 3 (newcomer), 29 Dec; sūkṣmatā
 G17.95	text	can still get an accurate result. This very sūtra, “In a circle, the	can still get an exact result. This very rule, “In a circle, the	sutra; reader 3 (newcomer), 29 Dec; sūkṣmatā
 G17.257	text	you different degrees of accuracy. With so many digits	you different degrees of exactness. With so many digits	sutra; saukṣmya, against sthaulya, roughness; atisūkṣmatva
@@ -226,10 +237,19 @@ G17.344	text	the reasoning behind the sūtra that begins “For a	the reasoning 
 G17.344	text	for some of the sūtras here and had a	for some of the rules here and had a	sutra; reader 3 (newcomer), 29 Dec: āḍhya; one form of the name
 G17.344	text	here and had a distinguished Kauṣītakin named Nārāyaṇa write out the explanation. That is	here and had a wealthy Kauṣītaki named Nārāyaṇa write the explanation. That is	sutra; reader 3 (newcomer), 29 Dec: āḍhya; one form of the name
 G17.520	text	the half of the sūtra that begins “The square	the half of the verse that begins “The square	sutra
+G17.570	text	the square of the half chord.	the square of the half-chord.	
+G17.580	text	is the proof. The half chord is the base. The	is the proof. The half-chord is the base. The	
+G17.580	text	the square of the half chord, which is the base.	the square of the half-chord, which is the base.	
 G18.9	text	Here is a drawing to show why. On level ground, draw	Here is a drawing for the proof. On level ground, draw	vāsanāchedyaka
 G18.18	text	that the wrong way round, the longer arrow for	that the wrong way around, the longer arrow for	
+G18.29	text	the square of the half chord. Here the chord at	the square of the half-chord. Here the chord at	
 G18.125	text	will be seized. That won’t do. What the calculation	will be seized. That will not do. What the calculation	
+G18.139	text	the Radius by that half chord. Divide one copy of	the Radius by that half-chord. Divide one copy of	
+G18.144	text	do? It transfers the half chord we found earlier to	do? It transfers the half-chord we found earlier to	
+G18.144	text	Radius. How? If the half chord is this much when	Radius. How? If the half-chord is this much when	
+G18.153	text	arcs corresponding to the half chord at the crossing, each	arcs corresponding to the half-chord at the crossing, each	
 G18.178	text	The author of the sūtra already hints at all	The author of the verse already hints at all	sutra
+G18.191	text	those by multiplying the half chord by the radius of	those by multiplying the half-chord by the radius of	
 G18.223	text	measure given by the sūtra beginning “Four more than	measure given by the rule beginning “Four more than	sutra
 G18.225	text	a lunar eclipse, it isn’t right in a solar	a lunar eclipse, it is not right in a solar	
 G20.3	text	discussion in the preceding sūtra, so it is understood	discussion in the preceding verse, so it is understood	sutra
@@ -570,6 +590,7 @@ K12.153	text	fast apogee they go backwards”: here the circles are	fast apogee 
 K12.153	text	for both still go round eastward.	for both still go around eastward.	
 K12.189	text	the true planet goes round on the eccentric circle	the true planet goes around on the eccentric circle	
 K12.197	text	apogee the circles go forwards,” make a rod as	apogee the circles go forward,” make a rod as	
+K12.300	text	the arc of that half chord. Even if you swap	the arc of that half-chord. Even if you swap	
 K12.353	text	by the kindness of a divinity and in the boat of	by the kindness of the deity, in the boat of	devataprasada: the god is the one who came to be by himself (Parameshvara, Suryadeva, and L48.5); 29 December: brahman is no person and not the God of the Bible; “the only true god” was the wording of John 17:3. Bhāskara (629) at this verse: masculine, feminine, and neuter name one thing
 K12.358	text	Here, work backwards from the true orbit	Here, work backward from the true orbit	
 K12.358	text	radius found by working backwards contains the Radius in	radius found by working backward contains the Radius in	
@@ -696,6 +717,7 @@ L17.1	text	turn as it goes round on it. He says:	turn as it goes around on it. H
 L17.2	text	The shining ones see the Sun up	The gods see the Sun up	
 L17.8	text	As the Sun goes round, the two halves go	As the Sun goes around, the two halves go	
 L17.8	text	the two halves go round and the boundary between	the two halves go around and the boundary between	
+L18.21	text	the square of the half chord.” We are told that	the square of the half-chord.” We are told that	
 L18.33	text	and at moonset the setting ascendant is behind by just	and at moonset the descendant is behind by just	
 L19.6	text	and stars that go round there. That is what	and stars that go around there. That is what	
 L19.17	text	add up to 60 ghaṭikās. In the northward half	add up to 60 nāḍikās. In the northward half	yuga, kalpa, divya, ghatika
@@ -730,10 +752,15 @@ L24.30	text	wind carries that point round, and the circle it	wind carries that p
 L24.40	text	already gives it. This sūtra is not there to	already gives it. This verse is not there to	sutra
 L25.21	text	same time to go round. So the day circle	same time to go around. So the day circle	
 L25.21	text	21,600 breaths to go round. It takes one breath,	21,600 breaths to go around. It takes one breath,	
+L27.2	text	of a day less half the ascensional difference, the	of a day less the ascensional difference, the	
+L27.3	text	a full day less half the ascensional difference. The	a full day less the ascensional difference. The	
+L27.3	text	of a day plus half the ascensional difference. He	of a day plus the ascensional difference. He	
+L27.8	text	the corresponding breaths of half the ascensional difference in	the corresponding breaths of the ascensional difference in	
 L27.20	text	that body in a yuga.	that body in a cycle.	yuga, kalpa, divya, ghatika
 L27.21	text	civil days in a yuga for all the planets.	civil days in a cycle for all the planets.	yuga, kalpa, divya, ghatika
 L27.21	text	Earth days of the yuga. Divide the length of	Earth days of the cycle. Divide the length of	yuga, kalpa, divya, ghatika
 L27.21	text	the length of the yuga equally among all those	the length of the cycle equally among all those	yuga, kalpa, divya, ghatika
+L27.34	text	find the breaths of half the ascensional difference. In	find the breaths of the ascensional difference. In	
 L27.49	text	the length of the yuga divided by the number	the length of the cycle divided by the number	yuga, kalpa, divya, ghatika
 L27.49	text	Earth days in the yuga. So divide the number	Earth days in the cycle. So divide the number	yuga, kalpa, divya, ghatika
 L27.49	text	sidereal days in the yuga, which is listed as	sidereal days in the cycle, which is listed as	yuga, kalpa, divya, ghatika
@@ -741,12 +768,25 @@ L27.49	text	Earth days in the yuga. The quotient is the	Earth days in the cycle.
 L27.49	text	Earth days in a yuga is the difference between	Earth days in a cycle is the difference between	yuga, kalpa, divya, ghatika
 L27.62	text	breaths elapsed in the yuga. But in the breaths	breaths elapsed in the cycle. But in the breaths	yuga, kalpa, divya, ghatika
 L27.62	text	correction the other way round. Understand that this is	correction the other way around. Understand that this is	yuga, kalpa, divya, ghatika
+L27.71	text	in that time less half the ascensional difference, since	in that time less the ascensional difference, since	
+L27.77	text	o’clock circle is called half the ascensional difference. So	o’clock circle is called the ascensional difference. So	parts of the ecliptic, from Capricorn to Gemini
+L27.77	text	For all the parts in the northward half of the year the time is shorter	For all the parts on the northward course the time is shorter	parts of the ecliptic, from Capricorn to Gemini
+L27.84	text	getting smaller. For parts in the southward half of the year, the rising ends south	getting smaller. For parts on the southward course, the rising ends south	the same
+L27.84	text	the corresponding portions of half the ascensional difference. In	the corresponding portions of the ascensional difference. In	the same
 L28.1	text	shadow cast by one heavenly light or another. So he	shadow cast by one light in the sky or another. So he	
+L28.9	text	would not be a half chord. You see, a chord	would not be a half-chord. You see, a chord	
+L28.15	text	six o’clock circle, a half chord of the day circle	six o’clock circle, a half-chord of the day circle	
+L28.21	text	This is indeed a half chord. But in the northern	This is indeed a half-chord. But in the northern	
+L28.21	text	o’clock circle is a half chord too. But only that	o’clock circle is a half-chord too. But only that	
+L28.21	text	hypotenuse is not a half chord either. It is a	hypotenuse is not a half-chord either. It is a	
+L28.29	text	vertical circle, is the half chord from the crossing of	vertical circle, is the half-chord from the crossing of	
+L28.35	text	full chord nor a half chord. Here is the shape	full chord nor a half-chord. Here is the shape	
 L28.51	text	left simply by working backwards.	left simply by working backward.	
 L29.3	text	already follows from the sūtra for the rule of three.	already follows from the verse on the rule of three.	sutra
 L29.3	text	wrong with that. This sūtra is there to make	wrong with that. This verse is there to make	sutra
 L30.30	text	That is how the sūtra for the rule of three	That is how the verse on the rule of three	sutra
 L30.30	text	it the other way round, “Multiply the base Sine	it the other way around, “Multiply the base Sine	sutra
+L31.18	text	upright is the desired half chord on the day circle	upright is the desired half-chord on the day circle	
 L31.68	text	the prime vertical worked backwards. To reverse it, first	the prime vertical worked backward. To reverse it, first	
 L32.39	text	just apply this very sūtra again.	just apply this very rule again.	sutra
 L32.88	text	raised, measured along the dṛkkṣepa circle, as the degrees	raised, measured along the ecliptic zenith circle, as the degrees	drkkshepa, drggati; reader 3 (newcomer), 29 Dec
@@ -775,12 +815,14 @@ L33.16	text	the space between the dṛkkṣepa circle and the meridian	the space
 L33.16	text	vertical circle through the rising and setting ascendants and the due east–west	vertical circle through the ascendant and the due east–west	drkkshepa, drggati; easier to read
 L33.16	text	the meridian and the dṛkkṣepa circle to run east	the meridian and the ecliptic zenith circle to run east	drkkshepa, drggati; easier to read
 L33.21	text	as starting at the dṛkkṣepa circle and ending at	as starting at the ecliptic zenith circle and ending at	drkkshepa, drggati
+L33.21	text	meridian cross. For the half chord we need runs from	meridian cross. For the half-chord we need runs from	drkkshepa, drggati
 L33.21	text	is the meridian point’s dṛkkṣepa and whose hypotenuse is	is the meridian point’s ecliptic zenith distance and whose hypotenuse is	drkkshepa, drggati
 L33.25	text	of the meridian point’s dṛkkṣepa that serves as an	of the meridian point’s ecliptic zenith distance that serves as an	drkkshepa, drggati
 L33.25	text	same distance from the dṛkkṣepa circle. That distance here	same distance from the ecliptic zenith circle. That distance here	drkkshepa, drggati
 L33.25	text	far side of the dṛkkṣepa circle. The half that	far side of the ecliptic zenith circle. The half that	drkkshepa, drggati
 L33.25	text	the crossing with the dṛkkṣepa circle equal to the	the crossing with the ecliptic zenith circle equal to the	drkkshepa, drggati
 L33.25	text	vertical circle through the ascendants at that same distance	vertical circle through the ascendant at that same distance	drkkshepa, drggati
+L33.25	text	as the upright the half chord ending at the meridian	as the upright the half-chord ending at the meridian	drkkshepa, drggati
 L33.25	text	Sine of that point’s dṛkkṣepa.	Sine of that point’s ecliptic zenith distance.	drkkshepa, drggati
 L33.34	text	Here the word *dṛkkṣepa* covers the whole separation	Here the term *dṛkkṣepa*, “ecliptic zenith distance,” covers the whole separation	drkkshepa, drggati
 L33.34	text	vertical circle through the ascendants, growing as you go	vertical circle through the ascendant, growing as you go	drkkshepa, drggati
@@ -906,6 +948,9 @@ L34.92	text	same side of the ascendant’s prime vertical, take the difference. 
 L35.25	text	to this correction for visibility. Even when the true	to this correction for the observer. Even when the true	
 L35.38	text	is the other way round: dividing twice the Cosine	is the other way around: dividing twice the Cosine	
 L35.45	text	not the other way round. Otherwise the result will	not the other way around. Otherwise the result will	
+L36.2	text	north, this is subtracted in the northward half of the year and added in the southward half. When it stands in	north, this is subtracted on its northward course and added on its southward course. When it stands in	ayana is here the course of the Moon or the planet, not the season
+L36.2	text	south, it is added in the first and subtracted	south, it is added on the first and subtracted	ayana is here the course of the Moon or the planet, not the season
+L36.2	text	the first and subtracted in the second.	the first and subtracted on the second.	ayana is here the course of the Moon or the planet, not the season
 L36.3	text	be some correction for visibility from the solstices if	be some correction for the observer from the solstices if	
 L36.19	text	be a correction for visibility from the solstices for	be a correction for the observer from the solstices for	
 L36.22	text	so there is no dṛkkṣepa. For the elevation of	so there is no ecliptic zenith distance. For the elevation of	drkkshepa, drggati
@@ -917,6 +962,9 @@ L36.29	text	ecliptic turns. When the start of the northward half of the year ris
 L36.29	text	takes the northern pole to noon in 15 ghaṭikās, for by then the	takes the northern pole up to the meridian in 15 nāḍikās, for by then the	yuga, kalpa, divya, ghatika; drkkshepa, drggati; reader 3 (newcomer), 29 Dec
 L36.37	text	other pole has reached midnight. Take the breaths of	other pole has reached the meridian below. Take the breaths of	drkkshepa, drggati; reader 3 (newcomer), 29 Dec
 L36.37	text	the horizon is the dṛkkṣepa. So subtract the arc	the horizon is the ecliptic zenith distance. So subtract the arc	drkkshepa, drggati; reader 3 (newcomer), 29 Dec
+L36.61	text	For a planet in the northward half of the year, subtract the result for	For a planet on its northward course, subtract the result for	udagayanasthe grahe
+L36.61	text	for a south latitude. In the southward half, add for a north	for a south latitude. On its southward course, add for a north	udagayanasthe grahe
+L36.61	text	the latitude and the half of the year have the same direction,	the latitude and the course have the same direction,	udagayanasthe grahe
 L36.74	text	like this: if the dṛkkṣepa Cosine gives a hypotenuse equal	like this: if the Cosine of the ecliptic zenith distance gives a hypotenuse equal	drkkshepa, drggati
 L36.85	text	pair of corrections for visibility can be made together	pair of corrections for the observer can be made together	
 L36.87	text	latitude Sine and the dṛkkṣepa Sine, multiply it by the	latitude Sine and the Sine of the ecliptic zenith distance, multiply it by the	drkkshepa, drggati
@@ -945,15 +993,22 @@ L36.142	text	When both corrections for visibility have been applied, a	When both
 L36.142	text	longitude less than the setting longitude. A planet above the	longitude less than the descendant. A planet above the	drkkshepa, drggati; reader 3 (newcomer), 29 Dec
 L36.142	text	A planet above the setting longitude and below the rising longitude is in the visible	A planet above the descendant and below the ascendant is in the visible	drkkshepa, drggati; reader 3 (newcomer), 29 Dec
 L38.1	text	lunar eclipses in a yuga and few solar eclipses.	lunar eclipses in a cycle and few solar eclipses.	yuga, kalpa, divya, ghatika
+L38.3	text	the Sun at the true end of a lunar month, or the	the Sun at the end of a true lunar month, or the	sphuṭaśaśimāsānte
+L38.4	text	the Sun at the true end of a lunar month, and when	the Sun at the end of a true lunar month, and when	the same
 L41.11	text	minute in half a ghaṭikā. The difference in motions	minute in half a nāḍikā. The difference in motions	yuga, kalpa, divya, ghatika
+L42.2	text	of the Moon that the shadow of the Earth does not seize.	of the Moon that is not seized.	the last word of the verse in the print, bhūcchāyā, is one too many (slips.tsv)
 L43.11	text	is shown in the sūtra beginning “Subtract the bite.”	is shown in the rule beginning “Subtract the bite.”	sutra; reader 3 (newcomer), 29 Dec
 L43.11	text	The Moon and the darkness are closest only when	The Moon and the Earth’s shadow are closest only when	sutra; reader 3 (newcomer), 29 Dec
 L44.1	text	Like the correction for visibility, it is of two	Like the correction for the observer, it is of two	
 L44.25	text	from noon is 5 ghaṭikās, the center of the	from noon is 5 nāḍikās, the center of the	yuga, kalpa, divya, ghatika
 L44.32	text	So at 5 ghaṭikās from noon it is	So at 5 nāḍikās from noon it is	yuga, kalpa, divya, ghatika
-L44.63	text	the rim of the Sun’s disk or the corresponding disk, or on the circle	the rim of the disk that is eclipsed, the Sun’s or the Moon’s, or on the circle	sutra; reader 3 (newcomer), 29 Dec; easier to read
-L44.63	text	the tooth circle. The sūtra leaves that unspecified so	the tooth circle. The verse leaves that unspecified so	sutra; reader 3 (newcomer), 29 Dec; easier to read
-L44.63	text	choice you like. A sūtra faces every way.	choice you like. A rule like this faces every way.	sutra; reader 3 (newcomer), 29 Dec; easier to read
+L44.45	text	if the planet is in the northward half of the year. In the southward half it is south. This	if the planet is on its northward course. On the southward course it is south. This	uttarāyaṇasthe grahe; ayanavat
+L44.45	text	direction agrees with the half of the year. That is precisely why	direction agrees with the course. That is precisely why	uttarāyaṇasthe grahe; ayanavat
+L44.63	text	In the northward half of the year, face the rim of	On the northward course, face the rim of	sutra; reader 3 (newcomer), 29 Dec; easier to read; the course of the body that is eclipsed; the same
+L44.63	text	the rim of the Sun’s disk or the corresponding disk, or on the circle	the rim of the disk that is eclipsed, the Sun’s or the Moon’s, or on the circle	sutra; reader 3 (newcomer), 29 Dec; easier to read; the course of the body that is eclipsed; the same
+L44.63	text	the arc of deflection. In the southward half, though, that deflection from	the arc of deflection. On the southward course, though, that deflection from	sutra; reader 3 (newcomer), 29 Dec; easier to read; the course of the body that is eclipsed; the same
+L44.63	text	the tooth circle. The sūtra leaves that unspecified so	the tooth circle. The verse leaves that unspecified so	sutra; reader 3 (newcomer), 29 Dec; easier to read; the course of the body that is eclipsed; the same
+L44.63	text	choice you like. A sūtra faces every way.	choice you like. A rule like this faces every way.	sutra; reader 3 (newcomer), 29 Dec; easier to read; the course of the body that is eclipsed; the same
 L45.21	text	inclined circle, anyway? But don’t all the commentators show how to set	inclined circle, anyway? But all the commentators, you may say, show how to set	sutra; reader 3 (newcomer), 29 Dec
 L45.21	text	farthest by the greatest latitude? That construction goes straight	farthest by the greatest latitude. That construction goes straight	sutra; reader 3 (newcomer), 29 Dec
 L45.21	text	goes straight against the sūtra. Āryabhaṭa described latitude quite	goes straight against the verse. Āryabhaṭa described latitude quite	sutra; reader 3 (newcomer), 29 Dec
@@ -1074,6 +1129,7 @@ L47.253	text	the Sine of the dṛggati. This gives the greatest	the Sine of the 
 L47.257	text	in latitude from the dṛkkṣepa. At the equator with	in latitude from the ecliptic zenith distance. At the equator with	drkkshepa, drggati
 L47.264	text	meets its apogee two ghaṭikās into the night:	meets its apogee two nāḍikās into the night:	yuga, kalpa, divya, ghatika
 L47.265	text	Sun in the 20th ghaṭikā, and the node in	Sun in the 20th nāḍikā, and the node in	yuga, kalpa, divya, ghatika
+L47.270	text	with the full base in both halves of the year.	with the full base on both of its courses, northward and southward.	ayanadvaye
 L47.276	text	less 20′. At 15 ghaṭikās from noon, in the	less 20′. At 15 nāḍikās from noon, in the	yuga, kalpa, divya, ghatika; reader 3 (newcomer), 29 Dec
 L47.276	text	from noon, in the quarters of Indra and Varuṇa respectively, increase and decrease	from noon, in the east and in the west respectively, increase and decrease	yuga, kalpa, divya, ghatika; reader 3 (newcomer), 29 Dec
 L47.308	text	Multiply the yugas of the Manu by	Multiply the cycles of the Manu by	yuga, kalpa, divya, ghatika
@@ -1203,8 +1259,9 @@ G02.5	note		ayuta, niyuta, prayuta, koṭi, arbuda, vṛnda: Sanskrit has a word
 G03.5	note		samacaturaśra: The word says no more than this, and Bhāskara explains it so in 629. But he adds that only a figure whose diagonals are equal too is meant, for nobody calls a slanting one by this name.	
 G03.6	note		yojana: The measure for long roads: 8,000 times the height of a man ({{L18.22}}). The Earth is 1,050 of them across ({{K10.82}}).	
 G04.309	note	kratau śālādikarmaṇi: A kratu is a Vedic sacrifice; the śālā here is its ritual hall.	kratu: “An offering,” says Śaṅkara, “is giving up what is one’s own, with a god in mind.” The halls and the brick altars for the great ones have exact measures, and the oldest Indian rules of geometry, Baudhāyana’s among them, were made for them.	
+G04.310	note		George Thibaut asked in 1875 how this value had been found, and “supposed” the same: 12 × 12 × 2 = 288 is one less than 17 × 17, so 1/34 has to go from the 17 (On the Śulvasūtras, pp. 239–241). Nīlakaṇṭha’s answer, more than three hundred years older, was printed in 1930.	
 G04.386	note	Taken as literal dividend and divisor, these quantities do not give the other side; the inverse procedure may be stated elliptically.	Taken word by word, these steps do not give the other side. The verse only hints at how to work backward.	
-G04.390	note	śreḍhīkṣetra: Each row represents one term of the series.	śreḍhīkṣetra: Each row of the figure is one term of the series.	
+G04.390	note	śreḍhīkṣetra: Each row represents one term of the series.	śreḍhīkṣetra: Each row of the figure is one term of the series. The figure is older than Nīlakaṇṭha: Pṛthūdaka names it about 860 in his commentary on Brahmagupta 12.17.	
 G04.40	note	kaṭapayāditvam: A different alphabetic numeral system, named after ka, ṭa, pa, and ya, which all stand for 1 in that system.	kaṭapayādi: Another way to write numbers with letters, named after ka, ṭa, pa, and ya, which all stand for 1 in it.	
 G04.428	note	viśvatomukhatvam: Literally, facing in every direction; here a quality of a sūtra.	viśvatomukhatvam: So that it serves in every case, whichever way one turns.	
 G04.44	note	The example illustrates counting all the consonants in a conjunct, but it contains ungrouped y. Its value of 30 could also be supplied by grouped ṅ and m.	The example does not quite fit, for its y is not one of the grouped letters. The 30 can be written with ṅ and m as well, 5 and 25.	
@@ -1215,6 +1272,7 @@ G05.177	note	agnikoṇe: The southeast is Agni’s corner; its height is given b
 G06.204	note	The orientation of the interval is not clear. Equal steps along a straight hypotenuse give equal changes in height, but the horizontal spacing of the hanging strings measures the other leg.	It is not clear how he measures the interval. From string to string, sideways, it is the other leg that repeats; the upright repeats when one goes up or down.	
 G06.85	note	pātarekhā: Here each of the two segments of the perpendicular from the crossing to the midpoint of a parallel side.	pātarekhā: The two pieces of the line that runs through the crossing of the diagonals, at right angles to the two parallel sides.	
 G07.24	note	dvyaṇukādikrameṇa: A dvyaṇuka is a unit of two atoms in the Vaiśeṣika account of how composite bodies form.	dvyaṇukādikrameṇa: “When two atoms join, a pair arises; out of three pairs, a triad,” and so on up to the great Earth, says Annambhaṭṭa in his Dīpikā on the Tarkasaṅgraha.	
+G08.5	note	niyatam; aniyatam: The distinction is whether the side lengths fix the diagonals. The variable-diagonal “square” and “rectangle” include what are now called a rhombus and an oblique parallelogram, respectively.	niyatam; aniyatam: Whether the lengths of the sides fix the diagonals. The names of the three kinds, samacaturaśra, āyatacaturaśra, viṣamacaturaśra, speak of the sides only. With fixed diagonals the first two are the square and the rectangle; with diagonals that are not fixed they are what is now called a rhombus and an oblique parallelogram.	
 G10.18	note	Said in words, the last digits first: bha = 27 asterisms, nanda = 9 Nandas, agni = 3 sacrificial fires.	Said in words, the last digits first: bha = 27 asterisms, nanda = 9 Nandas, agni = 3 fires.	
 G10.18	note	Said in words, the last digits first: kha = 0, bāṇa = 5 arrows of kāma, sūrya = 12 Suns.	Said in words, the last digits first: kha = 0, bāṇa = 5 arrows of Kāma, the god of love, sūrya = 12 Suns.	
 G10.31	note	Said in words, the last digits first: vibudha = 33 shining ones, netra = 2 eyes, gaja = 8 elephants, ahi = 8 serpents, hutāśana = 3 fires, tri = 3, guṇa = 3 qualities, veda = 4 Vedas, bha = 27 asterisms, vāraṇa = 8 elephants, bāhu = 2 arms.	Said in words, the last digits first: vibudha = 33 gods, netra = 2 eyes, gaja = 8 elephants, ahi = 8 serpents, hutāśana = 3 fires, tri = 3, guṇa = 3 qualities, veda = 4 Vedas, bha = 27 asterisms, vāraṇa = 8 elephants, bāhu = 2 arms.	
@@ -1234,6 +1292,7 @@ G12.1078	note	prastha: A measure of capacity, used here for the paddy.	prastha: 
 G12.1101	note	The text singles out a factor of 4 without identifying the wish for which it is used.	He does not say which Sine he is looking for. The first Sine must go into it 4 times.	
 G12.1117	note	In Āryabhaṭa’s syllables: फ = 22 and खि = 200.	In Āryabhaṭa’s syllables: pha = 22 and khi = 200.	
 G12.1128	note	tarka: Reasoned deliberation that assists a means of knowledge rather than supplying independent evidence.	tarka: “Reasoning is not counted among the means of knowledge, nor is it one more of them. It supports the means of knowledge,” says Vātsyāyana on the Nyāyasūtra (1.1.1). The means of knowledge are ways to come to know something: seeing, inference, the word of somebody who can be relied on.	
+G12.1141	note	In today’s notation: \(2S(h/2)=\sqrt{S(h)^2+s^2},\quad s=R-C(h)\). The full chord of \(h\) from its base Sine and arrow; \(h\) is half the arc subtended by that Sine taken as a half chord.	In today’s notation: \(2S(h/2)=\sqrt{S(h)^2+s^2},\quad s=R-C(h)\). The full chord of \(h\) from its base Sine and arrow; \(h\) is half the arc subtended by that Sine taken as a half-chord.	
 G12.1183	note	The stated proportion holds for the reduced first Sine, not for the perpendicular just found by the rule of three.	This holds of the first Sine after it has been cut down, not of the perpendicular that was just found.	
 G12.121	note	Read as sva-iṣu-gūḍhayoḥ. It could instead be divided as sveṣu gūḍhayoḥ, “hidden in their respective Sines.”	sveṣugūḍhayoḥ: We divide sva-iṣu-gūḍhayoḥ. Sveṣu gūḍhayoḥ is possible too, “hidden in their own.”	
 G12.16	note	vīpsā: Repetition makes an expression apply separately in each case.	vīpsā: The Sanskrit says the word twice, and so it holds of each one by itself.	
@@ -1255,6 +1314,7 @@ G12.900	note		maya: One of the asuras, the rivals of the gods. Near the end of t
 G12.993	note	In Āryabhaṭa’s syllables: स्त combines स् = 90 and त = 16.	In Āryabhaṭa’s syllables: sta combines s = 90 and ta = 16.	
 G12.993	note	In Āryabhaṭa’s syllables: छ = 7; the ending marks “from”.	In Āryabhaṭa’s syllables: cha = 7; the ending marks “from”.	
 G12.995	note	In Āryabhaṭa’s syllables: धा = 19 and ह = 100.	In Āryabhaṭa’s syllables: dhā = 19 and ha = 100.	
+G13.12	note	viṣamacaturaśra: Here the opposite sides are equal but the angles are not right angles.	viṣamacaturaśra: Here the opposite sides are equal but the angles are not right angles. At {{G08.3}} such a figure still goes by the name of its sides.	
 G13.30	note	upādhibhiḥ: The divisions of “across” depend on an external condition, identified below as the turning of the celestial lights.	upādhibhiḥ: By conditions that come from outside. What divides “across” into east, south, and the rest is the turning of the lights in the sky, as he explains below.	
 G13.30	note		jagadaṇḍa: The world is closed like an egg. “It became an egg of gold, bright as the Sun, and in it Brahmā himself was born,” say the Laws of Manu (1.9), and so it is also called the egg of Brahmā. “How then is he born, if he is self-existent?” asks Medhātithi at this verse. Kullūka answers: “The highest self itself came to light there in the form of the golden embryo.”	
 G13.49	note	merau: Meru marks the northern end of the Earth’s axis in this account.	merau: The mountain of the gods, at the north pole ({{L11.2}}).	
@@ -1282,6 +1342,8 @@ G17.9	note		śarasaṃvarga: A chord cuts the circle into two arcs, a small one 
 G17.93	note	The wording is compressed. The exact excess over a quarter of the previous arrow is the new arrow square divided by the diameter.	He says it briefly. What the arrow has over a quarter of the arrow before is the square of the new arrow divided by the diameter.	
 G18.1	note		grāsa: “A mouthful”: how far one disk goes into the other. It is the word for eclipses, in which Rāhu has the Sun or the Moon in his mouth ({{L03.11}}).	
 G18.125	note		grasta: “Swallowed,” that is, eclipsed. The one that covers is said to seize the other.	
+G18.155	note	In today’s notation: \(J_i=Rh/r_i,\qquad a_i=(r_i/R)\operatorname{arc}_R(J_i)\). Scale the common half chord \(h\) to the Radius, then scale the corresponding half arc back to the disk of radius \(r_i\).	In today’s notation: \(J_i=Rh/r_i,\qquad a_i=(r_i/R)\operatorname{arc}_R(J_i)\). Scale the common half-chord \(h\) to the Radius, then scale the corresponding half arc back to the disk of radius \(r_i\).	
+G18.222	note	In today’s notation: \(A_{\mathrm{seized}}=\sum_{i=1}^{2}\bigl[r_i a_i-h(r_i-s_i)\bigr]\). The sum of the two segment areas, with half arcs \(a_i\), common half chord \(h\), and signed distances \(r_i-s_i\).	In today’s notation: \(A_{\mathrm{seized}}=\sum_{i=1}^{2}\bigl[r_i a_i-h(r_i-s_i)\bigr]\). The sum of the two segment areas, with half arcs \(a_i\), common half-chord \(h\), and signed distances \(r_i-s_i\).	
 G19.2	note	The beginning of the sentence is missing in the print.	The beginning of the sentence is lost.	
 G20.42	note	The recap omits the greater case given in {{G20.23}}; “either way” in the next sentence appears to assume both unequal cases.	He names two of the three cases here. The third, in which the product is larger, stands at {{G20.23}}.	
 G23.2	note	samparka: Āryabhaṭa’s word for the sum, glossed by Nīlakaṇṭha with yoga.	samparka: Āryabhaṭa’s word for the sum. Nārāyaṇa explains it with the common word, yoga.	
@@ -1513,6 +1575,7 @@ L24.15	note	ayanaspṛgviṣuvanmaṇḍale: Here viṣuvanmaṇḍala denotes a
 L26.61	note		mahābhāṣya: Patañjali’s great commentary on Pāṇini’s grammar. He says it about rule 2.1.29.	
 L26.62	note	cara: From car, “move.” In the calculations cara can stand for caradala, the interval between rises at the horizon and the six o’clock circle.	cara: From car, “move.” What it measures is said at {{K07.59}}. Often the word stands for half of it, caradala.	
 L27.2	note	hi: The particle is made explicit because {{L27.73}} takes it as a hint at the proof.	The Sanskrit adds a little word, hi, “for.” {{L27.73}} takes it as a hint at the proof.	
+L27.2	note		caradala, literally half of the cara: the time between rising at the horizon and rising at the six o’clock circle, as he says himself at {{L27.78}}. That is what astronomers now call the ascensional difference. The whole day is longer or shorter by twice as much.	
 L27.51	note	In today’s notation: \(\dfrac{B}{C}=1+\dfrac{S}{C},\quad \operatorname{frac}(nB/C)=\operatorname{frac}(nS/C)\). Sidereal days per mean civil day, and the elapsed fraction after \(n\) days; \(B,C,S\) count Earth revolutions, civil days, and Sun revolutions in the yuga.	In today’s notation: \(\dfrac{B}{C}=1+\dfrac{S}{C},\quad \operatorname{frac}(nB/C)=\operatorname{frac}(nS/C)\). Sidereal days per mean civil day, and the elapsed fraction after \(n\) days; \(B,C,S\) count Earth revolutions, civil days, and Sun revolutions in the cycle.	
 L28.29	note	The exact force of pratimaṇḍala here is uncertain; the rest of the sentence identifies the length as the altitude Sine.	dṛṅmaṇḍalapratimaṇḍala: What he means by this word is not quite certain. The length is the Sine of the altitude.	
 L28.5	note	upanayana: The rite that marks entry into Vedic study.	upanayana: The day when a boy is taken to a teacher and receives the girdle, his second birth ({{G01.35}}). It has to fall on a good moment, and so one calculates it beforehand.	
@@ -1550,6 +1613,7 @@ L39.8	note	In Āryabhaṭa’s syllables: ghri = \((4+40)\times100\), ña = 10, 
 L39.8	note	In Āryabhaṭa’s syllables: ñi = \(10\times100\), la = 50, in āryabhaṭa’s notation.	In Āryabhaṭa’s syllables: ñi = \(10\times100\), la = 50.	
 L44.25	note	natakāla: The time measured before or after transit across the meridian.		
 L44.34	note	utkrama: The commentary explains the word as a reckoning upward, not as the Versed Sine. The verse as printed has क्रम.	utkrama: The word can also mean “in reverse,” and utkrama-Sine is the Versed Sine. Our print has krama in the verse, the word for the ordinary Sine.	
+L44.4	note		Nīlakaṇṭha reads madhyāhnāt krama-, the Sine. Govindasvāmin (ninth century) and Someśvara (eleventh century) have madhyāhnotkrama-, the reversed Sine, and Bhāskara I gives the rule with it in his two own books. Michio Yano (1978) takes this for what Āryabhaṭa wrote.	
 L44.40	note	In Āryabhaṭa’s syllables: म is 25; खि is 2 in the hundreds place.	In Āryabhaṭa’s syllables: ma is 25; khi is 2 in the hundreds place.	
 L44.63	note	iḍābhāga; piṅgalābhāga: Iḍā and Piṅgalā name the left and right channels of the body. Here the sides are those of the person facing the rim.	iḍābhāga: The Sanskrit calls left and right by the names of two veins of the body, Iḍā and Piṅgalā.	
 L44.64	note	The text says “from geographical latitude,” although the contrast between the two halves of the year concerns the deflection from the solstices.	“From the solstices” must be meant, for that is the deflection that changes sides with the two halves of the year.	

@@ -91,14 +91,15 @@ G06.279	shared upright minus the ground's line to the crossing.	shared upright m
 G07.9	that way? Just let someone who knows how to draw trace it with the	that way? Just let people skilled in painting trace it with the
 G07.9	the tip of a wick smeared with lampblack or the like.	the tip of a brush dipped in lampblack or the like.
 G07.25	half the diameter. But isn't the length of the	half the diameter. But isn’t the length of the
-G08.3	fixed diagonals or with variable diagonals. In the rectangle, and	fixed diagonals or with diagonals that are not fixed. In the rectangle, and
+G08.3	kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral. Each in turn is	kinds of quadrilateral: the one with equal sides, the long one, and the irregular one. Each in turn is
+G08.3	fixed diagonals or with variable diagonals. In the rectangle, and in the square as well, the two	fixed diagonals or with diagonals that are not fixed. In the long one, and in the one with equal sides as well, the two
 G08.3	Only when they are variable are they unequal. But	Only when they are not fixed are they unequal. But
 G08.3	two kinds. The kind with variable diagonals is itself of two	two kinds. The kind whose diagonals are not fixed is itself of two
 G10.3	is given only as an approximation.	is given only as one that comes close.
 G10.19	numbers too, since there aren’t so many digits to	numbers too, since there are not so many digits to
 G10.32	way you take it. That’s why they say:	way you take it. That is why they say:
 G11.1	in other units. So it’s the diameter you have	in other units. So it is the diameter you have
-G11.3	only the half chords. He’ll say later:	only the half chords. He will say later:
+G11.3	we use only the half chords. He’ll say later:	we use only the half-chords. He will say later:
 G11.7	So it’s these alone that we	So it is these alone that we
 G11.7	positions and the like. That’s why the sūtra in the gītikā chapter	positions and the like. That is why the verse in the gītikā chapter
 G11.7	that principle that this sūtra is meant to show.	that principle that this rule is meant to show.
@@ -165,7 +166,12 @@ G12.463	follows from that very sūtra.	follows from that very rule.
 G12.467	Besides, the very same sūtra lets you find the	Besides, the very same rule lets you find the
 G12.471	the base and upright need not come out with nothing	the base and upright can never come out with nothing
 G12.476	out by the principle for finding the cuts a chord makes. How do you get	out by the principle of subdivision. How do you get
+G12.481	the square of the half chord.	the square of the half-chord.
 G12.482	the principle of that sūtra, which we will come	the principle of that rule, which we will come
+G12.488	the square of the half chord the two arcs share.	the square of the half-chord the two arcs share.
+G12.496	upright belonging to that half chord, I say. You see,	upright belonging to that half-chord, I say. You see,
+G12.508	the square of the half chord of a very small	the square of the half-chord of a very small
+G12.508	the square of the half chord. The square root gives	the square of the half-chord. The square root gives
 G12.508	the rule in my Golasāra:	the rule in my *Golasāra*:
 G12.510	square root: that is very nearly the arc.	square root: that is approximately the arc.
 G12.517	is easy to get a precise result. In this way	is easy to get an exact result. In this way
@@ -233,6 +239,8 @@ G12.1127	reason things out is a virtue in statements meant to	reason things out 
 G12.1127	a rule is right. If it were all stated	a rule is right. And the merit is this: if it were all stated
 G12.1127	not see the reasoning. That is the virtue here.	not see the reasoning.
 G12.1142	it is this very sūtra that Mādhava too has	it is this very rule that Mādhava too has
+G13.10	same way, with a rectangle or a square, it is the two	same way, with a long quadrilateral or one with equal sides, it is the two
+G13.10	unequal, you have an oblique quadrilateral.	unequal, you have an irregular quadrilateral.
 G13.30	the center of the cosmic egg, the Earth comes to	the center of the egg of the world, the Earth comes to
 G13.33	the turning of the celestial lights that divides it up.	the turning of the lights in the sky that divides it up.
 G13.33	very center of the cosmic egg, the shell of Brahmā’s	very center of the egg of the world, of the shell of Brahmā’s
@@ -258,6 +266,7 @@ G16.14	with that. The earlier sūtra is about the radius	with that. The earlier 
 G16.39	ratio to what the sūtra calls “the difference” in	ratio to what the verse calls “the difference” in
 G16.46	That is what this sūtra is here to show.	That is what this verse is here to show.
 G16.46	it follows that the sūtra is not meant to	it follows that the verse is not meant to
+G16.60	the other is an oblique quadrilateral.	the other is an irregular quadrilateral.
 G16.73	base by the gnomon.” Whatever denominator you use, the distance between the	base by the gnomon.” Take the piece of lampstand above the gnomon, which belongs to the upper figure. Whatever fraction of it the distance between the
 G16.73	gnomon and the base is as many parts of the piece of lampstand above the gnomon in the upper figure as the shadow is of the gnomon with that same denominator. The relation	gnomon and the base is, the shadow is that same fraction of the gnomon, with the same numerator and the same denominator. The relation
 G16.78	is. That is what the verse summing up the siddhānta in the discussion of how to establish an invariable connection hints at, beginning “Whatever is fixed in a given way.” The same relation holds	is. That is what is hinted at in the verse that sums up the settled view on how an invariable connection is established, the one beginning “If a thing of a given kind.” The same relation holds
@@ -278,8 +287,10 @@ G16.230	sum of their squares. And the product of their	sum of their squares. Now
 G16.230	their sum and their difference	their sum and their difference:
 G16.231	gives the difference of	that gives the difference of
 G16.231	difference of their squares. Anyone with understanding should know that this holds everywhere.	difference of their squares. A discerning person should know this in every case.
+G17.9	the square of the half chord.	the square of the half-chord.
 G17.20	is exactly what the Sundarī, the commentary on the	is exactly what the *Sundarī*, the commentary on the
 G17.20	the commentary on the Laghubhāskarīya, says:	the commentary on the *Laghubhāskarīya*, says:
+G17.29	The square of that half chord is just a quarter	The square of that half-chord is just a quarter
 G17.95	even if you take each successive arrow square to be a sixteenth	even if you take the square of each arrow to be a sixteenth
 G17.95	can still get an accurate result. This very sūtra, “In a circle, the	can still get an exact result. This very rule, “In a circle, the
 G17.180	itself. When you count metres, on the other hand,	itself. When you count meters, on the other hand,
@@ -297,12 +308,21 @@ G17.344	for some of the sūtras here and had a	for some of the rules here and ha
 G17.344	here and had a distinguished Kauṣītakin named Nārāyaṇa write out the explanation. That is	here and had a wealthy Kauṣītaki named Nārāyaṇa write the explanation. That is
 G17.350	be known as the gnomon's shadow, from its own	be known as the gnomon’s shadow, from its own
 G17.520	the half of the sūtra that begins “The square	the half of the verse that begins “The square
+G17.570	the square of the half chord.	the square of the half-chord.
+G17.580	is the proof. The half chord is the base. The	is the proof. The half-chord is the base. The
+G17.580	the square of the half chord, which is the base.	the square of the half-chord, which is the base.
 G18.9	Here is a drawing to show why. On level ground, draw	Here is a drawing for the proof. On level ground, draw
 G18.18	that the wrong way round, the longer arrow for	that the wrong way around, the longer arrow for
+G18.29	the square of the half chord. Here the chord at	the square of the half-chord. Here the chord at
 G18.110	the rule of three. If the smaller and larger parts of the sum of the	the rule of three. Take the sum of the
 G18.110	sum of the two diameters after the bite is subtracted from each are the smaller and	sum of the two diameters, each less the bite. If its smaller and larger parts are the smaller and
 G18.125	will be seized. That won’t do. What the calculation	will be seized. That will not do. What the calculation
+G18.139	the Radius by that half chord. Divide one copy of	the Radius by that half-chord. Divide one copy of
+G18.144	do? It transfers the half chord we found earlier to	do? It transfers the half-chord we found earlier to
+G18.144	Radius. How? If the half chord is this much when	Radius. How? If the half-chord is this much when
+G18.153	arcs corresponding to the half chord at the crossing, each	arcs corresponding to the half-chord at the crossing, each
 G18.178	The author of the sūtra already hints at all	The author of the verse already hints at all
+G18.191	those by multiplying the half chord by the radius of	those by multiplying the half-chord by the radius of
 G18.223	measure given by the sūtra beginning “Four more than	measure given by the rule beginning “Four more than
 G18.223	of the part seized. The quotient is the fraction of the disk being covered	of the part seized. Divide the disk being covered
 G18.223	the disk being covered that is seized.	the disk being covered into as many parts as the quotient: one such part is what is seized.
@@ -766,6 +786,7 @@ K12.153	for both still go round eastward.	for both still go around eastward.
 K12.189	the true planet goes round on the eccentric circle	the true planet goes around on the eccentric circle
 K12.197	apogee the circles go forwards,” make a rod as	apogee the circles go forward,” make a rod as
 K12.264	the commentary on the Mahābhāskarīya says: “Even if you	the commentary on the *Mahābhāskarīya* says: “Even if you
+K12.300	the arc of that half chord. Even if you swap	the arc of that half-chord. Even if you swap
 K12.307	lies on the mean planet's line. The hypotenuse lies	lies on the mean planet’s line. The hypotenuse lies
 K12.313	Now the mean planet's line runs from the	Now the mean planet’s line runs from the
 K12.319	and the same mean planet's line, just on different	and the same mean planet’s line, just on different
@@ -988,6 +1009,7 @@ L17.1	turn as it goes round on it. He says:	turn as it goes around on it. He say
 L17.2	The shining ones see the Sun up	The gods see the Sun up
 L17.8	As the Sun goes round, the two halves go	As the Sun goes around, the two halves go
 L17.8	the two halves go round and the boundary between	the two halves go around and the boundary between
+L18.21	the square of the half chord.” We are told that	the square of the half-chord.” We are told that
 L18.33	and at moonset the setting ascendant is behind by just	and at moonset the descendant is behind by just
 L19.1	circle that is fixed in the east and	circle that is fixed to the horizon in the east and
 L19.1	two tips of the latitude measured from the horizon, is the six o’clock	two tips of the latitude, is the six o’clock
@@ -1030,12 +1052,17 @@ L25.21	same time to go round. So the day circle	same time to go around. So the d
 L25.21	21,600 breaths to go round. It takes one breath,	21,600 breaths to go around. It takes one breath,
 L26.61	increases and decreases? The Mahābhāṣya itself settles that where	increases and decreases? The *Mahābhāṣya* itself settles that where
 L27.2	For the first and the last	The first and the last
+L27.2	of a day less half the ascensional difference, the	of a day less the ascensional difference, the
+L27.3	a full day less half the ascensional difference. The	a full day less the ascensional difference. The
+L27.3	of a day plus half the ascensional difference. He	of a day plus the ascensional difference. He
 L27.8	and you have the minutes of turning at your	and you have the times of turning at your
+L27.8	the corresponding breaths of half the ascensional difference in	the corresponding breaths of the ascensional difference in
 L27.13	what comes after. The Sūryasiddhānta says of the other	what comes after. The *Sūryasiddhānta* says of the other
 L27.20	that body in a yuga.	that body in a cycle.
 L27.21	civil days in a yuga for all the planets.	civil days in a cycle for all the planets.
 L27.21	Earth days of the yuga. Divide the length of	Earth days of the cycle. Divide the length of
 L27.21	the length of the yuga equally among all those	the length of the cycle equally among all those
+L27.34	find the breaths of half the ascensional difference. In	find the breaths of the ascensional difference. In
 L27.49	the length of the yuga divided by the number	the length of the cycle divided by the number
 L27.49	Earth days in the yuga. So divide the number	Earth days in the cycle. So divide the number
 L27.49	sidereal days in the yuga, which is listed as	sidereal days in the cycle, which is listed as
@@ -1044,8 +1071,20 @@ L27.49	Earth days in a yuga is the difference between	Earth days in a cycle is t
 L27.56	no longer changes it. The 27th verse, in the Āryā meter, tells you how to find	no longer changes it. These twenty-seven āryā verses, taken as one statement, are there to tell you how to find
 L27.62	breaths elapsed in the yuga. But in the breaths	breaths elapsed in the cycle. But in the breaths
 L27.62	correction the other way round. Understand that this is	correction the other way around. Understand that this is
+L27.71	in that time less half the ascensional difference, since	in that time less the ascensional difference, since
+L27.77	o’clock circle is called half the ascensional difference. So	o’clock circle is called the ascensional difference. So
+L27.77	For all the parts in the northward half of the year the time is shorter	For all the parts on the northward course the time is shorter
+L27.84	getting smaller. For parts in the southward half of the year, the rising ends south	getting smaller. For parts on the southward course, the rising ends south
+L27.84	the corresponding portions of half the ascensional difference. In	the corresponding portions of the ascensional difference. In
 L27.93	different parts of the figure, it is easy to	different parts of the ecliptic, it is easy to
 L28.1	shadow cast by one heavenly light or another. So he	shadow cast by one light in the sky or another. So he
+L28.9	would not be a half chord. You see, a chord	would not be a half-chord. You see, a chord
+L28.15	six o’clock circle, a half chord of the day circle	six o’clock circle, a half-chord of the day circle
+L28.21	This is indeed a half chord. But in the northern	This is indeed a half-chord. But in the northern
+L28.21	o’clock circle is a half chord too. But only that	o’clock circle is a half-chord too. But only that
+L28.21	hypotenuse is not a half chord either. It is a	hypotenuse is not a half-chord either. It is a
+L28.29	vertical circle, is the half chord from the crossing of	vertical circle, is the half-chord from the crossing of
+L28.35	full chord nor a half chord. Here is the shape	full chord nor a half-chord. Here is the shape
 L28.51	left simply by working backwards.	left simply by working backward.
 L29.3	Then there is no need to say	But then there was no need to say
 L29.3	need to say that either. It already follows from	need to say that either, was there? It already follows from
@@ -1056,6 +1095,7 @@ L30.30	That is how the sūtra for the rule of three	That is how the verse on the
 L30.30	it the other way round, “Multiply the base Sine	it the other way around, “Multiply the base Sine
 L30.85	at that moment. The Brahmasiddhānta says:	at that moment. The *Brahmasiddhānta* says:
 L30.90	The Sūryasiddhānta also says:	The *Sūryasiddhānta* also says:
+L31.18	upright is the desired half chord on the day circle	upright is the desired half-chord on the day circle
 L31.35	the prime vertical. For the gnomon on the	the prime vertical. For if you divide half the diameter into as many parts as there are units in the Sine of the latitude, the gnomon on the
 L31.35	consists of as many Sine-of-latitude parts of half the diameter as there are units	consists of as many of these parts as there are units
 L31.57	equinoctial shadow give? The Sūryasiddhānta says:	equinoctial shadow give? The *Sūryasiddhānta* says:
@@ -1091,12 +1131,14 @@ L33.16	the space between the dṛkkṣepa circle and the meridian	the space betw
 L33.16	vertical circle through the rising and setting ascendants and the due east–west	vertical circle through the ascendant and the due east–west
 L33.16	the meridian and the dṛkkṣepa circle to run east	the meridian and the ecliptic zenith circle to run east
 L33.21	as starting at the dṛkkṣepa circle and ending at	as starting at the ecliptic zenith circle and ending at
+L33.21	meridian cross. For the half chord we need runs from	meridian cross. For the half-chord we need runs from
 L33.21	is the meridian point’s dṛkkṣepa and whose hypotenuse is	is the meridian point’s ecliptic zenith distance and whose hypotenuse is
 L33.25	of the meridian point’s dṛkkṣepa that serves as an	of the meridian point’s ecliptic zenith distance that serves as an
 L33.25	same distance from the dṛkkṣepa circle. That distance here	same distance from the ecliptic zenith circle. That distance here
 L33.25	far side of the dṛkkṣepa circle. The half that	far side of the ecliptic zenith circle. The half that
 L33.25	the crossing with the dṛkkṣepa circle equal to the	the crossing with the ecliptic zenith circle equal to the
 L33.25	vertical circle through the ascendants at that same distance	vertical circle through the ascendant at that same distance
+L33.25	as the upright the half chord ending at the meridian	as the upright the half-chord ending at the meridian
 L33.25	Sine of that point’s dṛkkṣepa.	Sine of that point’s ecliptic zenith distance.
 L33.34	Here the word *dṛkkṣepa* covers the whole separation	Here the term *dṛkkṣepa*, “ecliptic zenith distance,” covers the whole separation
 L33.34	vertical circle through the ascendants, growing as you go	vertical circle through the ascendant, growing as you go
@@ -1269,6 +1311,9 @@ L35.61	in practice. In the Mānasa, though, it says to	in practice. In the *Mān
 L36.1	ascendant due to a planet's latitude that applies at	ascendant due to a planet’s latitude that applies at
 L36.2	Multiply the Sine reckoned back from the solstice by the Sine of the latitude and by	Multiply the reversed Sine by the latitude and by
 L36.2	latitude and by the Sine of the greatest declination, and divide by the	latitude and by the declination and divide by the
+L36.2	north, this is subtracted in the northward half of the year and added in the southward half. When it stands in	north, this is subtracted on its northward course and added on its southward course. When it stands in
+L36.2	south, it is added in the first and subtracted	south, it is added on the first and subtracted
+L36.2	the first and subtracted in the second.	the first and subtracted on the second.
 L36.3	be some correction for visibility from the solstices if	be some correction for the observer from the solstices if
 L36.19	be a correction for visibility from the solstices for	be a correction for the observer from the solstices for
 L36.22	coincides with the equatorial observer's horizon, which is called	coincides with the equatorial observer’s horizon, which is called
@@ -1289,6 +1334,9 @@ L36.29	takes the northern pole to noon in 15 ghaṭikās, for by then the	takes 
 L36.37	other pole has reached midnight. Take the breaths of	other pole has reached the meridian below. Take the breaths of
 L36.37	the horizon is the dṛkkṣepa. So subtract the arc	the horizon is the ecliptic zenith distance. So subtract the arc
 L36.52	arc. So when the planet's base arc is given	arc. So when the planet’s base arc is given
+L36.61	For a planet in the northward half of the year, subtract the result for	For a planet on its northward course, subtract the result for
+L36.61	for a south latitude. In the southward half, add for a north	for a south latitude. On its southward course, add for a north
+L36.61	the latitude and the half of the year have the same direction,	the latitude and the course have the same direction,
 L36.61	the ascendant at the planet's rising. When the directions	the ascendant at the planet’s rising. When the directions
 L36.61	the difference to the planet's true longitude to get	the difference to the planet’s true longitude to get
 L36.66	planet and the six o'clock circle, on the circle	planet and the six o’clock circle, on the circle
@@ -1345,6 +1393,8 @@ L38.1	The Sun and the Earth's shadow have no latitude,	The Sun and the Earth’s
 L38.1	possible only when the Moon's latitude too is zero	possible only when the Moon’s latitude too is zero
 L38.1	Even then, because the Earth's shadow is large, because	Even then, because the Earth’s shadow is large, because
 L38.1	lunar eclipses in a yuga and few solar eclipses.	lunar eclipses in a cycle and few solar eclipses.
+L38.3	the Sun at the true end of a lunar month, or the	the Sun at the end of a true lunar month, or the
+L38.4	the Sun at the true end of a lunar month, and when	the Sun at the end of a true lunar month, and when
 L38.4	when it enters the Earth's shadow at the end	when it enters the Earth’s shadow at the end
 L38.4	before that time. The Sun's eclipse shifts because of	before that time. The Sun’s eclipse shifts because of
 L38.4	parallax in longitude, the Moon's because of its latitude.	parallax in longitude, the Moon’s because of its latitude.
@@ -1387,6 +1437,7 @@ L40.8	release, it is the Moon's latitude at each of	release, it is the Moon’s 
 L41.11	the time of the Moon's greatest bite shift from	the time of the Moon’s greatest bite shift from
 L41.11	minute in half a ghaṭikā. The difference in motions	minute in half a nāḍikā. The difference in motions
 L42.1	the diameter of the Moon's disk is visible at	the diameter of the Moon’s disk is visible at
+L42.2	of the Moon that the shadow of the Earth does not seize.	of the Moon that is not seized.
 L42.3	the center of the Earth's shadow and the center	the center of the Earth’s shadow and the center
 L42.3	the center of the Moon's disk at the end	the center of the Moon’s disk at the end
 L42.3	is zero then, the Moon's center is right at	is zero then, the Moon’s center is right at
@@ -1420,8 +1471,12 @@ L44.38	the two at the Sun's rim is the deflection	the two at the Sun’s rim is 
 L44.38	figure, take half the Sun's apparent diameter from the	figure, take half the Sun’s apparent diameter from the
 L44.42	That is what the Sūryasiddhānta says, and the arc	That is what the *Sūryasiddhānta* says, and the arc
 L44.43	taken on the Sun's circle, or, for the	taken on the Sun’s circle, or, for the
+L44.45	if the planet is in the northward half of the year. In the southward half it is south. This	if the planet is on its northward course. On the southward course it is south. This
 L44.45	western side of the Earth's shadow with the eastern	western side of the Earth’s shadow with the eastern
+L44.45	direction agrees with the half of the year. That is precisely why	direction agrees with the course. That is precisely why
+L44.63	In the northward half of the year, face the rim of	On the northward course, face the rim of
 L44.63	the rim of the Sun's disk or the corresponding disk, or on the circle	the rim of the disk that is eclipsed, the Sun’s or the Moon’s, or on the circle
+L44.63	the arc of deflection. In the southward half, though, that deflection from	the arc of deflection. On the southward course, though, that deflection from
 L44.63	direction, and draw the Moon's disk at its tip.	direction, and draw the Moon’s disk at its tip.
 L44.63	its tip. Draw the Sun's disk or the disk	its tip. Draw the Sun’s disk or the disk
 L44.63	the disk of the Earth's shadow at the center	the disk of the Earth’s shadow at the center
@@ -1682,6 +1737,7 @@ L47.265	The meeting with the Sun is in the 20th ghaṭikā and the meeting with 
 L47.265	the node in the 22nd. The Sun and the	the node in the 22nd: it meets them both. The Sun and the
 L47.265	Sun and the Moon’s apogee also meet after 6,588 days.	Sun and the Moon’s apogee, too, meet again after 6,588 days.
 L47.268	are complete, the elapsed ghaṭikās are as before. Near	are complete, the elapsed nāḍikās are as before. Near
+L47.270	with the full base in both halves of the year.	with the full base on both of its courses, northward and southward.
 L47.276	circumferences at noon are twice 14° less 20′. At	circumferences at noon are both 14° less 20′. At
 L47.276	less 20′. At 15 ghaṭikās from noon, in the	less 20′. At 15 nāḍikās from noon, in the
 L47.276	from noon, in the quarters of Indra and Varuṇa respectively, increase and decrease	from noon, in the east and in the west respectively, increase and decrease

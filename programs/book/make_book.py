@@ -41,6 +41,7 @@ def with_notes(e, L):      # the English with marks for its notes, then the note
         j = max(j, a); out += e[a:j] + chr(0xE200 + k); a = j
     return out + e[a:], [t for j, t in M]
 def printed(p): n = int(p[1:]); return n - (0 if p[0] != 'G' or n <= 55 else 2 if n <= 87 else 4)
+LAT = {l.split('\t')[0]: l.split('\t')[1] for l in (TR / 'latin.tsv').read_text(encoding='utf-8').split('\n') if l}      # Āryabhaṭa's verses in Latin letters (tr/latin.py)
 NOTES = {}; NB, FB = [], []      # the notes and the formulas in the order of the book, as they stand at its back (since 29 December 2026 there are no footnotes)
 def marks(p, a, b, e):      # the notes of a piece: they go to the back; what stays is a label at the right of the paragraph
     L = [(e.find(w) if w else len(e), w, t) for n in range(a, b + 1) for w, t in NOTES.get('%s.%d' % (p, n), [])]
@@ -64,6 +65,12 @@ def back_lists():
             o.append(row(x))
         (SRC / (name + '.tex')).write_text('\n'.join(o) + '\n', encoding='utf-8', newline='\n')
     print('notes', len(NB), 'formulas', len(FB))
+def need(rows, p, cap=330):      # points that a heading needs with what comes before Āryabhaṭa's verse, and the verse; 0: the ordinary room is enough
+    h = 66
+    for q, a, b, k, e in [r for r in rows if r[0] == p][:5]:
+        if k == 'a': t = [x for x in U[p]['items'] if a <= x['n'] <= b]; h += 20.6 * (1 + sum(x['t'].count('\n') for x in t)) + 13.4 * (1 + LAT['%s.%s' % (p, a if a == b else '%d-%d' % (a, b))].count(' / ')) + 18 * -(-len(e) // 86) + 28; return round(h) if 180 < h <= cap else 0
+        h += 16.6 * -(-len(e) // 90) + 9
+    return 0
 def body(rows):
     out = []; chap = []; seen = set(); page = [None]; cur = HD = None
     for p, a, b, k, e in rows:
@@ -76,14 +83,15 @@ def body(rows):
             if p[0] not in seen:
                 seen.add(p[0]); t = titles.CHAPTERS[p[0]]; key = CH[p[0]]; out.append(r'\HeadB{%s}{%s}{%s}{%s}{%s}{%s}' % (key, pdf(t[0]), en(t[0]), en(t[1]), t[2], t[3])); chap.append((key, en(t[0]), t[2]))
             v = u['verses']; te, ts = titles.T[p]; vs = '%d' % v[0] if len(v) == 1 else '%d–%d' % (v[0], v[-1]) if v else ''; key = 'p' + p
+            n_ = need(rows, p); out += [r'\ifSan\else\par\needspace{%dpt}\fi' % n_] if n_ else []
             out.append(r'\HeadC{%s}{%s}{%s}{%s}{%s}{%s}' % (key, pdf((vs + '. ' if vs else '') + te), ('Verse ' if len(v) == 1 else 'Verses ') + vs if v else '', en(te), ('आर्या ' if len(v) == 1 else 'आर्याः ') + vs.translate(DN) if v else '', ts)); by = 'G18' <= p <= 'G26'; chap.append((key, en(titles.CHAPTERS[p[0]][0]) + (', ' + ('verse ' if len(v) == 1 else 'verses ') + vs if v else '') + (' (Nārāyaṇa)' if by else ''), titles.CHAPTERS[p[0]][2] + (' ' + vs.translate(DN) if v else '') + (' (नारायणः)' if by else '')))
         X = [x for x in u['items'] if a <= x['n'] <= b]; s = ''; me = ''; mk = marks(p, a, b, e); e = en(e)
         if k == 'v' and back.source(p, a, b): e += r' \Src{%s}' % en(back.source(p, a, b))
         for x in X:
             if x['page'] != page[0]: page[0] = x['page']; n = printed(x['page']); s += r'\PrSa{%s}{%d}' % (x['page'], n); me = me or r'\PrEn{%s}{%d}' % (x['page'], n)
             s += sa(x['t'].replace('\n', '\uE000')).replace('\uE000', r'\\ ' if x['k'] in 'av' else ' ') + ' '
-        s = s.strip(); lab = '%d' % a if a == b else '%d–%d' % (a, b)
-        out.append((r'\VerseA{%s%s}{%s}' if k == 'a' else r'\VerseQ{%s%s}{%s}' if k == 'v' else r'\Row{%s%s}{%s}') % (me + mk, e, s))
+        s = s.strip(); lab = '%d' % a if a == b else '%d–%d' % (a, b); la = r'\Lat{%s}' % en(LAT['%s.%s' % (p, lab.replace('–', '-'))]).replace(' / ', r'\\\relax ') if k == 'a' else ''
+        out.append((r'\VerseA{%s%s}{%s}' if k == 'a' else r'\VerseQ{%s%s}{%s}' if k == 'v' else r'\Row{%s%s}{%s}') % (la + me + mk, e, s))
     return out, chap
 def write(name):
     if name == 'final' and (TR / 'notes.json').exists(): NOTES.update(json.load(open(TR / 'notes.json', encoding='utf-8')))

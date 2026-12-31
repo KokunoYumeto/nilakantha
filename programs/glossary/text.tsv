@@ -692,3 +692,21 @@ G05.70	Write the highest digit three times, each time in its own place	Set down 
 G08.3	with fixed diagonals or with variable diagonals	with fixed diagonals or with diagonals that are not fixed	aniyata: the same sides allow other diagonals
 G08.3	Only when they are variable are they unequal.	Only when they are not fixed are they unequal.	aniyata
 G08.3	The kind with variable diagonals is itself	The kind whose diagonals are not fixed is itself	aniyata
+# ---- 31 December 2026, for the next version: after the readings of A. Keller (2006/2022), after the comparison with Bhāskara I, and three slips of the print
+G08.3	There are three kinds of quadrilateral: the square, the rectangle, and the irregular quadrilateral.	There are three kinds of quadrilateral: the one with equal sides, the long one, and the irregular one.	the names speak of the sides only; a square whose diagonals are not fixed is no square
+G08.3	In the rectangle, and in the square as well, the two diagonals are equal when they are fixed.	In the long one, and in the one with equal sides as well, the two diagonals are equal when they are fixed.	the same
+G13.10	with a rectangle or a square, it is the two diagonals	with a long quadrilateral or one with equal sides, it is the two diagonals	the diagonals have yet to show that it is a rectangle or a square
+G13.10	you have an oblique quadrilateral.	you have an irregular quadrilateral.	viṣamacaturaśra, one word for one thing
+G16.60	and the other is an oblique quadrilateral.	and the other is an irregular quadrilateral.	the same
+L27.77	For all the parts in the northward half of the year the time is shorter	For all the parts on the northward course the time is shorter	parts of the ecliptic, from Capricorn to Gemini
+L27.84	For parts in the southward half of the year, the rising ends	For parts on the southward course, the rising ends	the same
+L36.2	When the Moon stands in the north, this is subtracted in the northward half of the year and added in the southward half. When it stands in the south, it is added in the first and subtracted in the second.	When the Moon stands in the north, this is subtracted on its northward course and added on its southward course. When it stands in the south, it is added on the first and subtracted on the second.	ayana is here the course of the Moon or the planet, not the season
+L36.61	For a planet in the northward half of the year, subtract the result for a north latitude and add it for a south latitude. In the southward half, add for a north latitude and subtract for a south latitude. When the latitude and the half of the year have the same direction,	For a planet on its northward course, subtract the result for a north latitude and add it for a south latitude. On its southward course, add for a north latitude and subtract for a south latitude. When the latitude and the course have the same direction,	udagayanasthe grahe
+L38.3	enters the Sun at the true end of a lunar month,	enters the Sun at the end of a true lunar month,	sphuṭaśaśimāsānte
+L38.4	enters the Sun at the true end of a lunar month,	enters the Sun at the end of a true lunar month,	the same
+L42.2	What is left is the part of the Moon that the shadow of the Earth does not seize.	What is left is the part of the Moon that is not seized.	the last word of the verse in the print, bhūcchāyā, is one too many (slips.tsv)
+L44.45	if the planet is in the northward half of the year. In the southward half it is south.	if the planet is on its northward course. On the southward course it is south.	uttarāyaṇasthe grahe
+L44.45	the direction agrees with the half of the year.	the direction agrees with the course.	ayanavat
+L44.63	In the northward half of the year, face the rim of the disk.	On the northward course, face the rim of the disk.	the course of the body that is eclipsed
+L44.63	In the southward half, though,	On the southward course, though,	the same
+L47.270	in both halves of the year.	on both of its courses, northward and southward.	ayanadvaye

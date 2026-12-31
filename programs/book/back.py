@@ -46,18 +46,18 @@ def build(SRC, chap, m, both=True):
 \ENhead{\Series{\ifWithSa SANSKRIT AND ENGLISH\else READING EDITION IN ENGLISH\fi}}\vskip 9mm\SAhead{\fontsize{27}{40}\selectfont\color{Ink}%s}\SAhead{\fontsize{13.4}{21}\selectfont\color{Ink}%s}\vskip 5mm\ENhead{\fontsize{23}{28}\selectfont\color{Ink}%s}\vskip 4pt\ENhead{\fontsize{13}{17}\selectfont\color{Ink}%s}\vskip 5mm\Rule\vskip 6mm''' % (W.COVER['outline'], sa(W.COVER['title_sa']), sa(W.COVER['author_sa']), en(W.COVER['title']), en(W.COVER['author'])))
     F.append(r'\noindent\hbox to\textwidth{\vtop{\vskip 0pt\hsize=84mm\ENset\fontsize{11}{15.4}\selectfont\raggedright %s\par}\hfil\vtop{\vskip 0pt\hbox{\scalebox{.96}{\input{coverfig}}}}}\vskip 7mm' % en(W.COVER['text']))
     PARTS = [('about', *W.HEAD['about']), ('contents', *W.HEAD['contents']), ('ganita', 'Mathematics', 'गणितपादः'), ('kalakriya', 'The Reckoning of Time', 'कालक्रियापादः'), ('gola', 'The Sphere', 'गोलपादः')] + [(k, *W.HEAD[k]) for k in ORDER if both or k not in WITH]
-    F.append(r'\begin{multicols}{2}\raggedcolumns\textwidth\linewidth'); F += [only(k, r'\CRow{%s}{0}{%s}{%s}{0}' % (k, en(e), sa(a))) for k, e, a in PARTS]; F.append(r'\end{multicols}'); F.append(r'\vfill\Rule\vskip 6pt{\ENset\sffamily\fontsize{8.8}{11.8}\selectfont\color{Ink}\noindent\textbf{Earlier translations.} %s\par\vskip 5pt\noindent\textbf{Generated under the coordination of Floris Alderliefste.} %s\par}\clearpage' % (en(W.COVER['earlier']), en(W.COVER['work'])))
+    F.append(r'\begin{multicols}{2}\raggedcolumns'); F += [only(k, r'\CRow{%s}{0}{%s}{%s}{0}' % (k, en(e), sa(a))) for k, e, a in PARTS]; F.append(r'\end{multicols}'); F.append(r'\vfill\Rule\vskip 6pt{\ENset\sffamily\fontsize{8.8}{11.8}\selectfont\color{Ink}\noindent\textbf{Earlier translations.} %s\par\vskip 5pt\noindent\textbf{Generated under the coordination of Floris Alderliefste.} %s\par}\clearpage' % (en(W.COVER['earlier']), en(W.COVER['work'])))
     title = lambda k, over, over_sa: r'\Ptitle{%s}{%s}{%s}{%s}{%s}{%s}' % (k, W.HEAD[k][0], over, W.HEAD[k][0], sa(over_sa), sa(W.HEAD[k][1]))
     OPENING.update({k: title(k, 'AFTER THE TEXT', 'परिशिष्टम्') + '\n' + r'\Full{%s}' % en(t) for k, t in (('notes', W.NOTES_INTRO), ('formulas', W.FORMULAS_INTRO))})
     # ---- about, contents
     F.append(title('about', 'BEFORE THE TEXT', 'उपक्रमः') + r'%s' % '\n'.join(r'\Full{%s%s}' % (r'\textbf{%s} ' % en(h) if h else '', en(t)) for h, t in W.ABOUT))
-    F.append(title('contents', 'BEFORE THE TEXT', 'उपक्रमः'))
+    F.append(title('contents', 'BEFORE THE TEXT', 'उपक्रमः') + '\n' + r'\begin{multicols}{2}\raggedcolumns')
     for p, u in U.items():
         if p[0] != (F[-1] if isinstance(F[-1], str) and len(F[-1]) == 1 else None) and p[1:] == '01': t = titles.CHAPTERS[p[0]]; F.append(r'\CRow{%s}{0}{\textcolor{Ink}{\textbf{%s}}}{\textcolor{Ink}{%s}}{5}' % (m.CH[p[0]], en(t[0]), sa(t[2])))
         v = u['verses']; vs = '%d' % v[0] if len(v) == 1 else '%d–%d' % (v[0], v[-1]) if v else ''; te, ts = titles.T[p]; F.append(r'\CRow{p%s}{5}{%s%s}{%s%s}{0}' % (p, vs + '. ' if vs else '', en(te), sa(vs.translate(DN)) + '. ' if vs else '', sa(ts)))
     F += [only(k, r'\CRow{%s}{0}{%s}{%s}{%d}' % (k, en(W.HEAD[k][0]), sa(W.HEAD[k][1]), 5 if i == 0 else 0)) for i, k in enumerate(k for k in ORDER if both or k not in WITH)]
-    F.append(r'\clearpage\restoregeometry')
-    (SRC / 'sanskrit.tex').write_text(title('sanskrit', 'THE ORIGINAL', 'मूलम्') + '\n' + r'\Full{%s}\Santrue\input{body-1}\input{body-2}\input{body-3}\Sanfalse' % en(W.SANSKRIT_INTRO) + '\n', encoding='utf-8', newline='\n')
+    F.append(r'\end{multicols}\clearpage')
+    (SRC / 'sanskrit.tex').write_text(title('sanskrit', 'THE ORIGINAL', 'मूलम्') + '\n' + r'\Full{%s}\Santrue\global\FirstSantrue\input{body-1}\input{body-2}\input{body-3}\Sanfalse' % en(W.SANSKRIT_INTRO) + '\n', encoding='utf-8', newline='\n')
     N = iter(range(1, 20)); app = lambda k: (lambda n: title(k, 'APPENDIX\\quad /\\quad ' + (r'\ifWithSa %d\else %d\fi' % (n, n - 1) if k in W.LAST[W.LAST.index('readings') + 1:] else str(n)), 'परिशिष्टम् %s' % str(n).translate(DN)))(next(N))
     # ---- glossary
     P.append(r'\WideText'); P.append(app('words') + '\n'.join(r'\Full{%s}' % en(x) for x in W.WORDS_INTRO)); rows = nw = 0; last = None
@@ -117,7 +117,7 @@ def build(SRC, chap, m, both=True):
         P.append(r'\fi')
     # ---- how it was made, credits
     fact = json.load(open(H.parent / 'facts.json', encoding='utf-8')); made = [x.replace('@@PLANTED@@', str(fact['planted'] or '@@PLANTED@@')).replace('@@FOUND@@', str(fact['found'] or '@@FOUND@@')).replace('@@NAMED@@', str(fact['named'])).replace('@@SLIPS@@', str(fact['slips'])) for x in W.MADE]      # facts.json: what is known only at the end
-    P.append(app('english') + '\n'.join(r'\Full{%s}' % en(x) for x in made)); I = (TR / 'instructions.txt').read_text(encoding='utf-8').split('\n'); one, two = [x for x in I if x.strip()][:2]; ex = next(x for x in I if x.startswith('The readers rely on every sentence')); ex = re.sub('([\u0900-\u097F]+(?:, [\u0900-\u097F]+)*)', r'!\1!', ex)
+    P.append(app('english') + '\n'.join(r'\Full{%s}' % (lambda h, y: r'\textbf{%s} %s' % (en(h), en(y)) if h else en(y))(*(x[2:].split('** ', 1) if x.startswith('**') else ('', x))) for x in made)); I = (TR / 'instructions.txt').read_text(encoding='utf-8').split('\n'); one, two = [x for x in I if x.strip()][:2]; ex = next(x for x in I if x.startswith('The readers rely on every sentence')); ex = re.sub('([\u0900-\u097F]+(?:, [\u0900-\u097F]+)*)', r'!\1!', ex)
     P.append(r'\Sub{What the translator was asked}\Full{It was first told this:}\Said{%s}\Said{%s}\Full{And about exactness:}\Said{%s}\Full{%s}' % (en(one), en(two), en(ex), en(W.ASKED_END)))
     P.append(app('edition'))
     for h, X in W.TEXT: P.append(r'\Sub{%s}' % en(h)); P += [r'\Full{%s}' % en(x) for x in X]
