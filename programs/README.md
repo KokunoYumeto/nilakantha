@@ -6,7 +6,8 @@ They stand here as they were used, with the paths taken out, so that the books c
 - `tr/req.py` writes the requests for the translator, `tr/take.py` takes the answers in and checks that every sentence is there once and in order. `tr/read.py` prepares the reading with planted mistakes and counts what was found.
 - `tr/numerals.py` reads numbers written in words for things and in letters, `tr/madhava.py` calculates Mādhava's Sines, `tr/books.py` finds the books from which a verse is quoted.
 - `tr/decide.py` turns the findings of the readers and our own corrections into `edits.tsv`; `tr/choose.py` says which remarks of the translator the reader sees, and in which words.
-- `tr/sky.py` calculates the eclipses and the meetings of planets that the text reports (`tr/sky.json`); it needs `astropy`.
+- The eclipses and the meetings of planets are calculated in the folder [sky](../sky/) of this repository.
+- `tr/manuscripts.tsv` has the places of volume III where the text goes back to the word of the manuscripts.
 - `tr/edit.py` joins the translation with the corrections and notes of the lists `edits.tsv`, `slips.tsv`, `notes_say.tsv`, and `notes_own.tsv` (`tr/final.json`, `tr/notes.json`, `tr/units_final.json`).
 - `book/make_book.py` writes the LaTeX and sets both books with pdfLaTeX; `book/back.py` and `book/words.py` have the pages before and after the text, `book/readings.py` the readings of the editors, `book/deva_tex.py` the Devanagari.
 

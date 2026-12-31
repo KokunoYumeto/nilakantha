@@ -403,7 +403,6 @@ G32	445	I 180	the editors changed it	भगणाद्	भगणान्
 G32	445	I 180	the editors changed it	गतात्	गतान्
 G32	447	I 180	the editors changed it	रवित	रचित
 G32	447	I 180	the editors supplied it	समुद्घाटितगूढार्थे	मुद्घाटितगूढार्थे
-K01	6	II 1	the editors supplied it	द्वितीयो भागः	
 K01	14	II 1	the editors changed it	स्वावयवभूतैर्द्वादशभिर्मासैरारब्धं	स्यावयवभूतैर्द्वादशभिर्मासैरारब्धं
 K01	16	II 1	the editors changed it	तुशब्दोऽनुवर्तनीयः	तुशब्दोऽनुवर्तनीच
 K01	17	II 1	our correction of the print	चशब्देनातःपरविभागसाम्यं	चशब्देनातःपविभागसाम्यं
@@ -577,14 +576,11 @@ K13	218	II 63	the editors changed it	गतिविधौ	गतिवधौ
 K13	222	II 63	the editors supplied it	प्राहुर्वाक्यमितीहास्य	हुर्वाक्यमितीहास्य
 K13	228	II 64	the editors changed it	भाष्ये	गष्यै
 K13	233	II 64	the editors doubt it	भूतवर्गांशवेधस्य	भूतवर्गांशवेधस्य
-L01	6	III 1	the editors supplied it	तृतीयो भागः	
 L03	62	III 6	our correction of the print	विक्षेपस्याविशिष्टमन्दकलाकर्णो	विक्षेपस्यावशिष्टमन्दकलाकर्णो
 L03	86	III 8	our correction of the print	त्रिज्याहृतस्य	त्रिज्याहतस्य
 L03	128	III 10	our correction of the print	अर्धोनचत्वारिंशदधिकशतादेकत्रिंशज्झार्धाद्विशोध्य	अर्धोनचत्वारिंशदधिकशतादेकत्रिंशज्ज्यार्धाद्विशोध्य
 L03	131	III 10	our correction of the print	स्वभूविवरं मध्यमयोजनकर्णेन	स्वभूविवरमध्यमयोजनकर्णेन
 L03	175	III 12	our correction of the print	प्रतिमण्डलस्य विक्षिप्तस्यावधित्वेनाविक्षिप्तमपमण्डलानुसार्येवान्यत्	प्रतिमण्डलस्याविक्षिप्तस्यावधित्वेनाविक्षिप्तमपमण्डलानुसार्येवान्यत्
-L03	188	III 13	the editors supplied it	इति	
-L03	217	III 14	the editors changed it	भवती’त्यनेन	भवती’त्यन्तेन
 L05	36	III 17	our correction of the print	कलात्र्यंशमित	कलापादत्रयमित
 L06	11	III 21	our correction of the print	अवकाशप्रदानात्	अवका शप्रदानात्
 L07	9	III 22	our correction of the print	भूगोलस्य	भगोलस्य
@@ -605,10 +601,8 @@ L27	81	III 54	our correction of the print	समाप्तेश्च	सम�
 L27	82	III 54	our correction of the print	परिसमाप्तेश्चाल्पकालत्वम्	परिसमाप्तिश्चाल्पकालत्वम्
 L30	59	III 61	our correction of the print	भुजाङ्गुलानयनमप्यग्रयोरङ्गुलं	भुजाङ्गुलान यनमप्यग्रयोरङ्गुलं
 L30	87	III 61	our correction of the print	सौम्येतरयोर्गोलयोर्विषुवद्रेखाया	सौम्येतरयोर्गोलर्योर्विषुवद्रेखाया
-L30	106	III 62	the editors supplied it	त्रैराशिकान्तराणि तानि	त्रैराशिकान्तराणि
 L30	109	III 62	our correction of the print	दिनावयवेऽप्यङ्गुलात्मिकाया	दिनावयवेऽप्वङ्गुलात्मिकाया
 L32	14	III 67	our correction of the print	याम्यया	याम्या या
-L33	6	III 72	the editors supplied it	लग्नादध	लग्नाध
 L33	79	III 76	our correction of the print	मध्यज्यावर्गतस्त्यक्त्वा	मध्कज्यावर्गतस्त्यक्त्वा
 L33	93	III 76	our correction of the print	मध्यलग्नासन्नक्षितिजलग्नयोरन्तरालचापम्	मध्यलग्नासन्नक्षितिजलग्नयोरन्तलचापम्
 L33	166	III 80	our correction of the print	यन्मण्डलं	यन्मडलं
@@ -624,19 +618,16 @@ L41	11	III 99	our correction of the print	तत्पार्श्वभे�
 L42	2	III 100	our correction of the print	तच्छशाङ्कस्य	तच्छशाङ्कस्य भूच्छाया
 L44	25	III 103	our correction of the print	घटिकामण्डलद्वादशांशे	घटिकामण्ठलद्वादशांशे
 L44	29	III 103	our correction of the print	कियान्	कियना
-L45	13	III 106	the editors leave it out		तदा
 L45	17	III 106	our correction of the print	मध्यविक्षेपस्येष्टविक्षेपस्य	मध्यविक्षेपस्येष्टवर्गविक्षेपस्य
 L45	66	III 108	our correction of the print	चापद्वयसंयोगस्य	चापद्वथसंयोगस्य
 L45	127	III 111	our correction of the print	तत्कोटिर्ग्रहकोटिद्युज्यातुल्यैव	तत्कोटिर्ग्रहकोटिज्यातुल्यैव
 L45	278	III 118	our correction of the print	विक्षेपमण्डलायनयोः	विक्षेपमण्डलानयनयोः
 L45	391	III 123	our correction of the print	परमदृक्क्षेपानयनविपरीतकर्मणैव	परमविक्षेपानयनविपरीतकर्मणैव
 L45	394	III 123	our correction of the print	विक्षेपकोटिमण्डलगता	दृक्क्षेपकोटिमण्डलगता
-L45	395	III 123	the editors supplied it	विक्षेपमण्डलगता	विमण्डलगता
-L45	395	III 123	our correction of the print	विक्षेपमण्डलगता	विक्षेपमण्लडगता
 L45	447	III 126	our correction of the print	अत एव	अत्र एव
 L47	140	III 137	the editors doubt it	संहितोक्तगुणैर्युक्तदक्षशिष्यगुणान्वितः	संहितोक्तगुणैर्युक्तदक्षशिष्यगुणान्वितः
-L47	166	III 139	the editors changed it	प्रागार्धरात्रिकमीरितम्	प्राहार्धरात्रिकमीरितम्
-L47	174	III 140	the editors changed it	लक्षद्वयतात्	लक्षद्वयहृतः
+L47	166	III 139	our correction of the print	प्रागार्धरात्रिकमीरितम्	प्राहार्धरात्रिकमीरितम्
+L47	174	III 140	our correction of the print	लक्षद्वयहृतात्	लक्षद्वयहृतः
 L47	199	III 142	our correction of the print	गिरीन्द्रैः	गिरी द्रैः
 L47	240	III 145	our correction of the print	खमध्ये	स्वमध्ये
 L47	254	III 147	our correction of the print	लिप्तिकास्तयोः	लिप्तिकान्तयोः

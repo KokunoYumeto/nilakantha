@@ -3,6 +3,7 @@
   python -B -X utf8 nilakantha/tr/edit.py [NAME]      NAME = nila (default) or nila_trial for a test      reads NAME.json, NAME_notes.tsv, verses.json, units.json and the lists below (a line that begins with # is a remark)
     edits.tsv        place | old English | new English | why              place = G10.3 (any sentence of the piece) or H:G17.5 (the heading before the piece with G17.5); the old words stand once in the piece
     verses_other.tsv place | why                                          verses of Aryabhata for which the translator's English is kept instead of ours
+    manuscripts.tsv  place | words of the print | our text | why        where the editor of 1957 put in a word of his own: the word of the manuscripts, or our own correction; nothing = the piece is left out
     slips.tsv        place | words of the print | right words | p or x or - | why      p = slip of the print: the text gets the right words and the list of the readings the place;  x = our typing: put right in text/ and out of here;  - = no slip
     notes_say.tsv    place | kind | the translator's words | text, y or - | words it hangs on      what the note says (written by choose.py); y = as say() makes it; - = no note (numbers need no line)
     notes_own.tsv    place | English words it hangs on, or nothing | text  notes of our own
@@ -72,6 +73,12 @@ if __name__ == '__main__':
         if i is None or L[i][4].count(q[1]) != 1: bad.append(('edit', q[0], L[i][4].count(q[1]) if i is not None else 'no piece', q[1][:70])); continue
         L[i][4] = L[i][4].replace(q[1], q[2]); C['corrections'] += 1
     for r in L: r[4] = alike(r[4])
+    # ---- words of the editor of volume III: the manuscripts have the word, or we correct for a reason of our own
+    for q in tsv('manuscripts.tsv', 3) if name == 'nila' else []:
+        p, a, b = sent(q[0]); X = [x for x in I[p]['items'] if x['n'] == a]; assert len(X) == 1 and X[0]['t'].count(q[1]) == 1, q
+        if q[2]: X[0]['t'] = X[0]['t'].replace(q[1], q[2])
+        else: assert X[0]['t'] == q[1]; I[p]['items'].remove(X[0]); L.pop(at.pop((p, a))); at = {(r[0], n): i for i, r in enumerate(L) if r[0] for n in range(r[1], r[2] + 1)}
+        C['words of the editor of 1957 left out'] += 1
     # ---- slips of the print
     seen = {}
     for q in tsv('slips.tsv', 4):

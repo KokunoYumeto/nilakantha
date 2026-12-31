@@ -102,7 +102,7 @@ def build(SRC, chap, m, both=True):
     for n, w, l, a, b, c, ex, d in M: k = n * 225; P.append(r'%d & $%d^\circ%s$ & \SA{%s} & \emph{%s} & %d & %d & %d & $%s$\\' % (n, k // 60, "%d'" % (k % 60) if k % 60 else '', sa(w), en0(lat(w)), a, b, c, ('%+.2f' % float(d))))
     P.append(r'\bottomrule\end{tabular}}\end{center}')
     # ---- the eclipses and the planets, calculated again
-    R = [l.split('\t') for l in (TR / 'observations.tsv').read_text(encoding='utf-8').split('\n') if l.strip() and l[0] != '#']; P.append(app('sky') + '\n'.join(r'\Full{%s}' % en(x) for x in W.SKY_INTRO))
+    R = [l.split('\t') for l in (TR / 'observations.tsv').read_text(encoding='utf-8').split('\n') if l.strip() and l[0] != '#']; P.append(app('sky') + '\n'.join(r'\Full{%s}' % (r'\textbf{%s} %s' % tuple(en(y) for y in x[2:].split('** ', 1)) if x.startswith('**') else en(x)) for x in W.SKY_INTRO))
     P.append(r'{\ENset\fontsize{9}{11.8}\selectfont\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.105\linewidth}>{\raggedright\arraybackslash}p{.185\linewidth}>{\raggedright\arraybackslash}p{.32\linewidth}>{\raggedright\arraybackslash}p{.325\linewidth}@{}}\toprule Kali day & date & what the text says & what the calculation says\\\midrule\endhead\bottomrule\endfoot')
     P += [r'\Go{pL47}{%s}\newline %s & %s & %s & %s\\' % (n, to(k), en(d), en(a), en(b)) for k, n, d, a, b in R]; P.append(r'\end{longtable}}')
     # ---- readings
@@ -120,7 +120,8 @@ def build(SRC, chap, m, both=True):
     P.append(app('english') + '\n'.join(r'\Full{%s}' % (lambda h, y: r'\textbf{%s} %s' % (en(h), en(y)) if h else en(y))(*(x[2:].split('** ', 1) if x.startswith('**') else ('', x))) for x in made)); I = (TR / 'instructions.txt').read_text(encoding='utf-8').split('\n'); one, two = [x for x in I if x.strip()][:2]; ex = next(x for x in I if x.startswith('The readers rely on every sentence')); ex = re.sub('([\u0900-\u097F]+(?:, [\u0900-\u097F]+)*)', r'!\1!', ex)
     P.append(r'\Sub{What the translator was asked}\Full{It was first told this:}\Said{%s}\Said{%s}\Full{And about exactness:}\Said{%s}\Full{%s}' % (en(one), en(two), en(ex), en(W.ASKED_END)))
     P.append(app('edition'))
-    for h, X in W.TEXT: P.append(r'\Sub{%s}' % en(h)); P += [r'\Full{%s}' % en(x) for x in X]
+    EDS = sum(r[3] in ('changed', 'supplied', 'left out') for r in readings.rows(list(U.values())))      # the readings of the editor of volumes I and II that the text has; volume III has none
+    for h, X in W.TEXT: P.append(r'\Sub{%s}' % en(h)); P += [r'\Full{%s}' % en(x.replace('@@EDITOR@@', str(EDS))) for x in X]
     P.append(r'\Sub{Books and papers}\Full{%s:}' % W.REFS_1); P += [r'\Lit{%s}' % en(x) for x in W.REFS]; P.append(r'\Full{%s:}' % W.REFS_2); P += [r'\Lit{%s}' % en(x) for x in W.MORE]
     for h, x in W.CREDITS: P.append(r'\Sub{%s}\Full{%s}' % (en(h), en(x)))
     chap += [(k, en(W.HEAD[k][0]), W.HEAD[k][1]) for k in W.LAST if both or k != 'readings']; chap[:0] = [(k, en(W.HEAD[k][0]), W.HEAD[k][1]) for k in ('about', 'contents')]
