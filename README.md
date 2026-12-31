@@ -4,6 +4,8 @@
 
 [PDF, Sanskrit and English](nilakantha-aryabhatiyabhashya-sa-en.pdf), 776 pages · [PDF, English](nilakantha-aryabhatiyabhashya-en.pdf), 496 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Nilakantha_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Nilakantha_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 About the year 500 Āryabhaṭa put the mathematics and the astronomy of his time into 108 verses. A thousand years later, in Kerala, Nīlakaṇṭha Somasutvan (born in 1444) explained them sentence by sentence, because he wanted his readers to see why every rule is right. This is the whole commentary, in Sanskrit and in English: the chapters on mathematics, on the reckoning of time with the motion of the planets, and on the sphere.
 
 The English stands first, whole, in one column and without footnotes; Āryabhaṭa's verses stand in it in Sanskrit and in Latin letters too. After it come the notes, his rules in today's notation, and the glossary, and then the whole Sanskrit text. A small label beside a paragraph leads to its notes and formulas, and the page numbers of the print, in the left margin, lead from the English to the Sanskrit and back. (Until 29 December 2026 the two languages stood side by side, with notes at the foot of the page. That was hard to read.)
