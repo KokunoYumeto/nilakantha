@@ -708,3 +708,40 @@ L44.45	the direction agrees with the half of the year.	the direction agrees with
 L44.63	In the northward half of the year, face the rim of the disk.	On the northward course, face the rim of the disk.	the course of the body that is eclipsed
 L44.63	In the southward half, though,	On the southward course, though,	the same
 L47.270	in both halves of the year.	on both of its courses, northward and southward.	ayanadvaye
+# ---- 2 January 2027: the solid pile; the number found by thinking (his own explanation at G32.344; the same words as in Bhāskara I)
+G17.319	A sixth of the product is the pile.	A sixth of the product is the solid pile.	citighana: the solid pile, as in Bhāskara I; citi and upaciti stay the pile
+G21.1	Now he shows how to find the pile:	Now he shows how to find the solid pile:	citighana
+G21.2	A sixth of the product is the pile.	A sixth of the product is the solid pile.	citighana
+G21.3	is the pile for “a pile that begins with 1 and grows by 1.”	is the solid pile for “a pile that begins with 1 and grows by 1.”	citighana
+G21.13	is what he calls “the pile” here.	is what he calls “the solid pile” here.	citighana
+G21.14	another way to find the pile:	another way to find the solid pile:	citighana
+G21.14	This also gives the pile.	This also gives the solid pile.	citighana
+G21.16	and divide it by 6, you get the pile. This is right only if 6 times the pile equals	and divide it by 6, you get the solid pile. This is right only if 6 times the solid pile equals	citighana
+G21.16	can also be made from 6 times the pile.	can also be made from 6 times the solid pile.	citighana
+G21.39	when the pile is multiplied by 6.	when the solid pile is multiplied by 6.	citighana
+G21.86	is equal to 6 times the pile. So it is proved that dividing this product by 6 gives the pile.	is equal to 6 times the solid pile. So it is proved that dividing this product by 6 gives the solid pile.	citighana
+H:G21.16	Preparing the pieces of the pile	Preparing the pieces of the solid pile	citighana
+G32.22	and choose the number thought of only when	and look for the number by thinking only when	matikalpanā
+G32.22	Choose it when you see what it should be.	Settle on it when it comes to mind.	yadā manasi matiḥ pratibhāti tadā matiḥ kalpyā
+G32.22	they can choose it then and there. But what do you do with it once you have chosen it?	they can settle on it then and there. But what do you do with it once you have it?	the same
+G32.28	Now multiply the quotient just above the number thought of by that number and add the last quotient,	Now multiply the quotient just above that number by it, and add the last quotient,	-
+G32.43	so use it to choose the number thought of. Take 2 as the number thought of and multiply that lower number by it.	so it is for this one that you find the number by thinking. Take 2 as the number, and multiply the lower one by it.	tasyaiva matikalpanā kāryā
+G32.43	Multiply the quotient of 1 above the number thought of by that number, 2, and add the last.	Multiply the quotient that stands above it, 1, by that number, 2, and add the last.	-
+G32.104	That makes it easier to choose the number thought of and to do the rest,	That makes it easier to find the number by thinking and to do the rest,	matikalpanādau
+G32.313	Put the number thought of that you have found in the creeper,	Put the number that you have found by thinking in the creeper,	āptāṃ matiṃ
+G32.333	So you can choose the number thought of at the second division itself.	So you can find the number by thinking at the second division itself.	matikalpanā
+G32.342	is the second place to choose the number thought of, and the dividend’s remainder is the third. As you move the choice farther along,	is the second place where you can find the number by thinking, and the dividend’s remainder is the third. As you move that place farther along,	dvitīyamatikalpanāsthānam
+G32.342	Before going on to explain the choice at the remainder left	Before going on to explain how the number is found by thinking at the remainder left	matikalpanāyuktiḥ
+G32.342	Then the multiplier will not really be called a number thought of, since it does not have to be found by deliberation.	Then the multiplier does not even get the name “number found by thinking,” since no thinking is needed to find it.	matyākhyā naiva syād vimṛśyakāryatvābhāvāt
+G32.372	if you choose the number thought of before the second division.	if you find the number by thinking before the second division.	matikalpanāyām
+G32.379	But it is easier to find the number thought of once that dividend,	But it is easier to find the number by thinking once that dividend,	matikalpanāyāṃ lāghavam
+G32.379	All that choosing the number thought of is meant to do is make	All that finding the number by thinking is meant to do is make	matikalpanāyāḥ prayojanam
+G32.379	So whether you use the number thought of chosen for the remainder to multiply just that remainder or the entire dividend,	So whether you multiply just that remainder by the number that was found for it by thinking, or the entire dividend,	-
+G32.389	So you can multiply the second quotient above the number thought of by that number, then use the product	So you can multiply the second quotient, which stands above the number thought of, by that number, then use the product	-
+G32.421	Now suppose you are to multiply the product of the two earlier quotients with 1 added by the number thought of.	Now suppose that the product of the two earlier quotients, with 1 added, is to be multiplied by the number thought of.	-
+G32.421	So multiply the quotient above the number thought of by that number, add	So take the quotient above the number thought of, multiply it by that number, add	-
+G32.435	you obtain the number thought of you would otherwise have had to find for the dividend and divisor	you obtain the number you would otherwise have had to find by thinking for the dividend and divisor	kalpanīyā matiḥ
+G32.435	it is only if the number thought of for the two remainders still does not come to mind	it is only if the number for the two remainders still does not come to mind	matyasphuraṇād eva
+G32.435	The number thought of that would come to mind at the first pair of remainders	The number that would come to mind at the first pair of remainders	yā matiḥ sphuritā
+G32.444	At any place you can choose the number thought of and its quotient in many ways, trimming it down again and again.	At any place you can find the number by thinking, and its quotient, in many ways, trimming it down again and again.	matiḥ phalavatī kāryā
+H:G32.22	Choosing the number thought of	Finding the number by thinking	matikalpanā

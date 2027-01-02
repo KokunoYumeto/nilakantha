@@ -37,7 +37,7 @@ QUOTES_EN = {
  ('अतिदेश', 0): ('Carrying over means that rules given for one thing are taken beyond it and applied to another. Somebody has said, for instance, how Devadatta is to be fed', 'Śabara, *Mīmāṃsābhāṣya* 7.1.12'), ('अतिदेश', 1): ('and carries the same rule over to Yajñadatta: feed Yajñadatta like Devadatta.', 'the same'),
  ('मेधी', 0): ('*Medhi*: the post that is set up on the threshing floor to tie the cattle to.', '*Amarakośa* 2'), ('मेधी', 1): ('It stands there like the post on a threshing floor.', 'Someśvara on *Āryabhaṭīya* 3.15'),
  
- ('तमः', 0): ('The Moon covers the Sun, and the great shadow of the Earth covers the Moon.', '*Āryabhaṭīya* 4.37'), ('मति', 0): ('“Times the number thought of” means: times a number from one’s own mind.', 'Bhāskara on *Āryabhaṭīya* 2.32'),
+ ('तमः', 0): ('The Moon covers the Sun, and the great shadow of the Earth covers the Moon.', '*Āryabhaṭīya* 4.37'), ('मति', 0): ('“Times the number found by thinking” means: times a number from one’s own mind.', 'Bhāskara on *Āryabhaṭīya* 2.32'),
  
  
  'L47.2': ('These leave no room for dispute, because everyone can see for himself whether a reason holds.', ''), 'L49.7': ('In its meaning, then, it is true at all times, because its principles can never be overturned.', ''),
@@ -48,7 +48,7 @@ QUOTES_EN = {
  'G13.53': ('For down is the direction in which heavy things fall.', ''), 'G13.56': ('All things want to fall to the middle of the egg of the world. So all the parts of the Earth fall there too, each one wanting to be first, and because they hold each other up they pack themselves together into the Earth, round as a ball.', ''),
  
  'L37.16': ('That a shadow is darkness is well known in the world: this is what the word “for” points to.', ''),
- 'G32.27': ('What is left of the divisor that belongs to the greater remainder is multiplied by the number thought of. Add this to the difference of the two remainders, divide by the divisor that belongs to the smaller remainder, and let nothing be left over: the number that does this, when one multiplies by it, is what the word *mati* means.', ''),
+ 'G32.27': ('What is left of the divisor that belongs to the greater remainder is multiplied by the number found by thinking. Add this to the difference of the two remainders, divide by the divisor that belongs to the smaller remainder, and let nothing be left over: the number that does this, when one multiplies by it, is what the word *mati* means.', ''),
  
  ('प्रतिकञ्चुक', 0): ('whoever makes a *pratikañcuka* of it, a mirror image', 'Someśvara on *Āryabhaṭīya* 4.50'),
 }

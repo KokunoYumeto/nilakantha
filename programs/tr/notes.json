@@ -1580,19 +1580,19 @@
 "G21.7": [
 [
 "pile",
-"*upacitiḥ*: The terms piled together as a series figure, distinct from the pile of partial sums defined in {{G21.10}}."
+"*upacitiḥ*: The terms piled together as a series figure: 1 + 2 + 3 and so on. The solid pile, defined in {{G21.10}}, is the pile of such piles."
 ]
 ],
 "G21.13": [
 [
 "",
-"In today’s notation: \\(P_n=\\sum_{k=1}^{n}\\sum_{j=1}^{k}j\\). The pile is the sum of the successive partial sums."
+"In today’s notation: \\(P_n=\\sum_{k=1}^{n}\\sum_{j=1}^{k}j\\). The solid pile is the sum of the successive piles: 1, 1 + 2, 1 + 2 + 3, and so on."
 ]
 ],
 "G22.6": [
 [
 "the square of the sum of the terms",
-"*saṅkalitavargaḥ*: What is squared here is 1 + 2 + … + n, not the pile of partial sums in G21."
+"*saṅkalitavargaḥ*: What is squared here is the pile, 1 + 2 + … + n, not the solid pile of the verse before."
 ]
 ],
 "G22.154": [
@@ -1990,7 +1990,7 @@
 "G32.396": [
 [
 "The sum of these products is the multiplier we are looking for here.",
-"The number thought of itself is still missing in this sum. In the finished calculation it is added: {{G32.421}}."
+"The number found by thinking itself is still missing in this sum. In the finished calculation it is added: {{G32.421}}."
 ]
 ],
 "G32.420": [
@@ -6425,8 +6425,8 @@
 ],
 "G12.204": [
 [
-"The number thought of",
-"*mati*: “A thought”: a number that one is free to choose, so that the next division comes out even."
+"The number found by thinking",
+"*mati*: “Insight”: a number that has to be found by thinking, so that the next division comes out even. Where no thinking is needed, he says at {{G32.344}}, it does not even get this name."
 ]
 ],
 "G13.50": [
@@ -6799,6 +6799,12 @@
 [
 "the Sine counted from noon",
 "Nīlakaṇṭha reads *madhyāhnāt krama-*, the Sine. Govindasvāmin (ninth century) and Someśvara (eleventh century) have *madhyāhnotkrama-*, the reversed Sine, and Bhāskara I gives the rule with it in his two own books. Michio Yano (1978) takes this for what Āryabhaṭa wrote."
+]
+],
+"G32.444": [
+[
+"At any place you can find the number by thinking",
+"*matiḥ … kāryā*: The verse has a second sense, for *mati* is insight as well as the number, and *phala* is fruit as well as quotient: at every step insight is to be put to use, and it bears fruit. The rays (*go*) are also the words of the two masters, and *bhāskara* is also the sun."
 ]
 ]
 }

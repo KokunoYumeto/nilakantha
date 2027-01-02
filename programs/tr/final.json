@@ -2839,14 +2839,14 @@ null,
 204,
 204,
 "v",
-"The number thought of is the number you multiply the dividend by. When you use the number thought of for division instead, it trades places with the result."
+"The number found by thinking is the number you multiply the dividend by. When you use the number found by thinking for division instead, it trades places with the result."
 ],
 [
 "G12",
 205,
 208,
 "s",
-"Here the number thought of is the Radius. If the square of the full chord is the multiplier when the divisor is the square of the Radius, what is the multiplier when the divisor equals the Radius? The quotient is twice the first arrow. That is why he says “multiplied by twice the last Sine difference.”"
+"Here the number found by thinking is the Radius. If the square of the full chord is the multiplier when the divisor is the square of the Radius, what is the multiplier when the divisor equals the Radius? The quotient is twice the first arrow. That is why he says “multiplied by twice the last Sine difference.”"
 ],
 [
 "G12",
@@ -3063,7 +3063,7 @@ null,
 304,
 311,
 "s",
-"Like this: half the arc of shortfall or excess is the multiplier of the Sine to be corrected, and the radius is the divisor. Apply “Multiply the divisor” and the rest of that rule, taking 1 as the number thought of, to simplify the divisor. If a multiplier of half the arc gives a divisor equal to the radius, what divisor does a multiplier of 1 give? For this division, multiply both half the arc and the radius by 4. Half the arc taken 4 times is twice the arc of shortfall or excess. And the radius taken 4 times is “13,751.” So divide 13,751 by twice the arc."
+"Like this: half the arc of shortfall or excess is the multiplier of the Sine to be corrected, and the radius is the divisor. Apply “Multiply the divisor” and the rest of that rule, taking 1 as the number found by thinking, to simplify the divisor. If a multiplier of half the arc gives a divisor equal to the radius, what divisor does a multiplier of 1 give? For this division, multiply both half the arc and the radius by 4. Half the arc taken 4 times is twice the arc of shortfall or excess. And the radius taken 4 times is “13,751.” So divide 13,751 by twice the arc."
 ],
 [
 "G12",
@@ -5394,7 +5394,7 @@ null,
 319,
 319,
 "v",
-"For a pile that begins with 1 and grows by 1, multiply three numbers, the first the number of terms and each 1 more than the one before. A sixth of the product is the pile. Or subtract from the cube of the number of terms plus 1 its root, and take a sixth of that."
+"For a pile that begins with 1 and grows by 1, multiply three numbers, the first the number of terms and each 1 more than the one before. A sixth of the product is the solid pile. Or subtract from the cube of the number of terms plus 1 its root, and take a sixth of that."
 ],
 [
 "G17",
@@ -6374,49 +6374,49 @@ null,
 1,
 1,
 "s",
-"Now he shows how to find the pile:"
+"Now he shows how to find the solid pile:"
 ],
 [
 "G21",
 2,
 2,
 "a",
-"For a pile that begins with 1 and grows by 1, multiply three numbers, the first the number of terms and each 1 more than the one before. A sixth of the product is the pile. Or subtract from the cube of the number of terms plus 1 its root, and take a sixth of that."
+"For a pile that begins with 1 and grows by 1, multiply three numbers, the first the number of terms and each 1 more than the one before. A sixth of the product is the solid pile. Or subtract from the cube of the number of terms plus 1 its root, and take a sixth of that."
 ],
 [
 "G21",
 3,
 9,
 "s",
-"The words go together like this: a sixth of the product of the three numbers starting with the number of terms and increasing by 1 is the pile for “a pile that begins with 1 and grows by 1.” The expression *gacchādyekottaratrisaṃvarga*, “multiply three numbers, the first the number of terms and each 1 more than the one before,” means the product of three quantities beginning with the number of terms and each 1 greater than the preceding one. The first quantity is the number of terms itself, the second is the number of terms plus 1, and the third is the number of terms plus 2. Here “pile,” *upaciti*, means the figure of a series made up of the terms piled together. The pile “that begins with 1 and grows by 1” is one whose common difference and first term are both 1. This shows that the calculation is valid only when both the common difference and the first term are 1, not otherwise."
+"The words go together like this: a sixth of the product of the three numbers starting with the number of terms and increasing by 1 is the solid pile for “a pile that begins with 1 and grows by 1.” The expression *gacchādyekottaratrisaṃvarga*, “multiply three numbers, the first the number of terms and each 1 more than the one before,” means the product of three quantities beginning with the number of terms and each 1 greater than the preceding one. The first quantity is the number of terms itself, the second is the number of terms plus 1, and the third is the number of terms plus 2. Here “pile,” *upaciti*, means the figure of a series made up of the terms piled together. The pile “that begins with 1 and grows by 1” is one whose common difference and first term are both 1. This shows that the calculation is valid only when both the common difference and the first term are 1, not otherwise."
 ],
 [
 "G21",
 10,
 13,
 "s",
-"To the sum of all terms, add the sum of the series figure with its last term left out. Then add to that the sum of the figure without its last and next-to-last terms. Keep working back from the last term, dropping one more term at a time and adding the sum of each remaining figure to the running total. The resulting quantity is what he calls “the pile” here."
+"To the sum of all terms, add the sum of the series figure with its last term left out. Then add to that the sum of the figure without its last and next-to-last terms. Keep working back from the last term, dropping one more term at a time and adding the sum of each remaining figure to the running total. The resulting quantity is what he calls “the solid pile” here."
 ],
 [
 "G21",
 14,
 15,
 "s",
-"Now he gives another way to find the pile: “Or subtract from the cube of the number of terms plus 1 its root.” What he means is: add 1 to the number of terms and cube it, subtract its own root, the number of terms plus 1, and divide by 6. This also gives the pile."
+"Now he gives another way to find the solid pile: “Or subtract from the cube of the number of terms plus 1 its root.” What he means is: add 1 to the number of terms and cube it, subtract its own root, the number of terms plus 1, and divide by 6. This also gives the solid pile."
 ],
 [
 null,
 0,
 0,
 "H",
-"Preparing the pieces of the pile"
+"Preparing the pieces of the solid pile"
 ],
 [
 "G21",
 16,
 20,
 "s",
-"Now for the proof. He has said that if you take the product of the three numbers beginning with the number of terms and each increasing by 1, and divide it by 6, you get the pile. This is right only if 6 times the pile equals the product of those three numbers, so let me show that they are equal. By the principle stated in “The product of three equal quantities,” the product of the three quantities beginning with the number of terms and increasing by 1 is just a figure whose height is the number of terms, whose width is the number of terms plus 1, and whose length is the number of terms plus 2. The only difference is that the height and the other dimensions are equal in a product of three equal factors and unequal in a product of three unequal factors. But this same figure can also be made from 6 times the pile."
+"Now for the proof. He has said that if you take the product of the three numbers beginning with the number of terms and each increasing by 1, and divide it by 6, you get the solid pile. This is right only if 6 times the solid pile equals the product of those three numbers, so let me show that they are equal. By the principle stated in “The product of three equal quantities,” the product of the three quantities beginning with the number of terms and increasing by 1 is just a figure whose height is the number of terms, whose width is the number of terms plus 1, and whose length is the number of terms plus 2. The only difference is that the height and the other dimensions are equal in a product of three equal factors and unequal in a product of three unequal factors. But this same figure can also be made from 6 times the solid pile."
 ],
 [
 "G21",
@@ -6437,7 +6437,7 @@ null,
 34,
 39,
 "s",
-"Next, take the sum of all terms without the last and next-to-last terms and multiply it by 6. This gives six series figures with those two terms left out. Make three rectangles from them as before. By the same reasoning, these are 1 fingerbreadth shorter and 1 fingerbreadth narrower than the set before them. Keep doing the same thing: take the successive parts of the series figure, each with one more term omitted and each still starting at the first term, and multiply each by 6. Make three figures from each of these, 1 fingerbreadth shorter and 1 fingerbreadth narrower than the figures in the preceding set. So there are as many sets of three as there are terms. These are the figures you get when the pile is multiplied by 6."
+"Next, take the sum of all terms without the last and next-to-last terms and multiply it by 6. This gives six series figures with those two terms left out. Make three rectangles from them as before. By the same reasoning, these are 1 fingerbreadth shorter and 1 fingerbreadth narrower than the set before them. Keep doing the same thing: take the successive parts of the series figure, each with one more term omitted and each still starting at the first term, and multiply each by 6. Make three figures from each of these, 1 fingerbreadth shorter and 1 fingerbreadth narrower than the figures in the preceding set. So there are as many sets of three as there are terms. These are the figures you get when the solid pile is multiplied by 6."
 ],
 [
 null,
@@ -6500,7 +6500,7 @@ null,
 78,
 87,
 "s",
-"Once you have placed as many sets of three as the number of terms less 1, that same number of fingerbreadths of the height, length, and width is filled. The space still unfilled is then 3 fingerbreadths long, since the length of the solid is the number of terms plus 2. It is 2 fingerbreadths wide, since the width of the solid is the number of terms plus 1. It is 1 fingerbreadth high, since the height of the solid is the number of terms. Now set the northern and western pieces in place. The space still unfilled is 2 fingerbreadths long. Its width and height are each 1 fingerbreadth. The pieces in the last set of three are themselves each 2 fingerbreadths long, 1 wide and 1 high. So when the third piece is set there, the solid is filled. Thus the product of the three numbers beginning with the number of terms and increasing by 1 is equal to 6 times the pile. So it is proved that dividing this product by 6 gives the pile."
+"Once you have placed as many sets of three as the number of terms less 1, that same number of fingerbreadths of the height, length, and width is filled. The space still unfilled is then 3 fingerbreadths long, since the length of the solid is the number of terms plus 2. It is 2 fingerbreadths wide, since the width of the solid is the number of terms plus 1. It is 1 fingerbreadth high, since the height of the solid is the number of terms. Now set the northern and western pieces in place. The space still unfilled is 2 fingerbreadths long. Its width and height are each 1 fingerbreadth. The pieces in the last set of three are themselves each 2 fingerbreadths long, 1 wide and 1 high. So when the third piece is set there, the solid is filled. Thus the product of the three numbers beginning with the number of terms and increasing by 1 is equal to 6 times the solid pile. So it is proved that dividing this product by 6 gives the solid pile."
 ],
 [
 null,
@@ -6542,35 +6542,35 @@ null,
 1,
 1,
 "s",
-"Now he tells us how to find the pile of squares and the pile of cubes:"
+"Now he tells us how to find the solid pile of squares and the solid pile of cubes:"
 ],
 [
 "G22",
 2,
 2,
 "a",
-"Multiply together the number of terms plus 1, this with the number of terms added, and the number of terms. A sixth of the product is the pile of squares. And the square of the pile is the pile of cubes."
+"Multiply together the number of terms plus 1, this with the number of terms added, and the number of terms. A sixth of the product is the solid pile of squares. And the square of the pile is the solid pile of cubes."
 ],
 [
 "G22",
 3,
 7,
 "s",
-"By *saikasagacchapadānām* he means “the number of terms plus 1, this with the number of terms added, and the number of terms.” In *trisaṃvargitasya*, *saṃvargita* means the same as *saṃvarga*, “product.” So the phrase means “of the product” of the three. “The square of the pile” is the square of the sum of the terms. What this says is that a sixth of the product of the number of terms plus 1, this with the number of terms added, and the number of terms is the pile of squares, and that the square of the pile is the pile of cubes."
+"By *saikasagacchapadānām* he means “the number of terms plus 1, this with the number of terms added, and the number of terms.” In *trisaṃvargitasya*, *saṃvargita* means the same as *saṃvarga*, “product.” So the phrase means “of the product” of the three. “The square of the pile” is the square of the sum of the terms. What this says is that a sixth of the product of the number of terms plus 1, this with the number of terms added, and the number of terms is the solid pile of squares, and that the square of the pile is the solid pile of cubes."
 ],
 [
 "G22",
 8,
 14,
 "s",
-"To the square of the number of terms, add the square of the number of terms after leaving out the last term. To that, add the square of the number of terms after leaving out the last and next-to-last terms. Then add the square of the number of terms after leaving out three terms. Keep leaving out one more term at a time, squaring the number of terms left, and adding the square to the running total. The resulting quantity is what he calls “the pile of squares” here. The same principle applies to the pile of cubes. The only difference is that you start with the cube of the number of terms and add the other cubes to it."
+"To the square of the number of terms, add the square of the number of terms after leaving out the last term. To that, add the square of the number of terms after leaving out the last and next-to-last terms. Then add the square of the number of terms after leaving out three terms. Keep leaving out one more term at a time, squaring the number of terms left, and adding the square to the running total. The resulting quantity is what he calls “the solid pile of squares” here. The same principle applies to the solid pile of cubes. The only difference is that you start with the cube of the number of terms and add the other cubes to it."
 ],
 [
 "G22",
 15,
 19,
 "s",
-"Now for the proof. First comes the proof for the pile of squares. He has said that a sixth of the product of the three quantities starting with the number of terms plus 1 is the pile of squares. This is right only if 6 times the pile of squares equals the product of the three quantities, so let me show that they are equal. The product of the three quantities is a figure whose height is the number of terms, whose width is the number of terms plus 1, and whose length is that width with the number of terms added. This figure can also be made from 6 times the pile of squares."
+"Now for the proof. First comes the proof for the solid pile of squares. He has said that a sixth of the product of the three quantities starting with the number of terms plus 1 is the solid pile of squares. This is right only if 6 times the solid pile of squares equals the product of the three quantities, so let me show that they are equal. The product of the three quantities is a figure whose height is the number of terms, whose width is the number of terms plus 1, and whose length is that width with the number of terms added. This figure can also be made from 6 times the solid pile of squares."
 ],
 [
 "G22",
@@ -6668,7 +6668,7 @@ null,
 98,
 101,
 "s",
-"Now for the proof for the pile of cubes. He has said that “the square of the pile is the pile of cubes.” This is right only if the square of the pile and the pile of cubes are equal. They are equal if we can make the pile of cubes from the square of the pile. Here is how. First make the figure representing the square of the pile, with its base and upright each equal to the pile and its height 1 fingerbreadth."
+"Now for the proof for the solid pile of cubes. He has said that “the square of the pile is the solid pile of cubes.” This is right only if the square of the pile and the solid pile of cubes are equal. They are equal if we can make the solid pile of cubes from the square of the pile. Here is how. First make the figure representing the square of the pile, with its base and upright each equal to the pile and its height 1 fingerbreadth."
 ],
 [
 "G22",
@@ -7445,7 +7445,7 @@ null,
 2,
 2,
 "a",
-"Divide the divisor with the greater remainder by the divisor with the smaller remainder. Divide what is left and the other by each other in turn. Multiply by the number thought of, and add this to the difference of the remainders."
+"Divide the divisor with the greater remainder by the divisor with the smaller remainder. Divide what is left and the other by each other in turn. Multiply by the number found by thinking, and add this to the difference of the remainders."
 ],
 [
 "G32",
@@ -7494,21 +7494,21 @@ null,
 0,
 0,
 "H",
-"Choosing the number thought of"
+"Finding the number by thinking"
 ],
 [
 "G32",
 22,
 27,
 "s",
-"Take the divisions two at a time like this, and choose the number thought of only when what is left of the divisor with the greater remainder is the smaller of the two. Choose it when you see what it should be. If the divisor with the greater remainder is already the smaller one and a number happens to occur to someone even before the reciprocal divisions, they can choose it then and there. But what do you do with it once you have chosen it? Multiply what is left of the divisor with the greater remainder. Add that product to “the difference of the remainders,” that is, the difference between the two remainders given in the problem, and divide by the divisor with the smaller remainder as it now stands. The “number thought of” is just the number you multiply by to make that division leave zero."
+"Take the divisions two at a time like this, and look for the number by thinking only when what is left of the divisor with the greater remainder is the smaller of the two. Settle on it when it comes to mind. If the divisor with the greater remainder is already the smaller one and a number happens to occur to someone even before the reciprocal divisions, they can settle on it then and there. But what do you do with it once you have it? Multiply what is left of the divisor with the greater remainder. Add that product to “the difference of the remainders,” that is, the difference between the two remainders given in the problem, and divide by the divisor with the smaller remainder as it now stands. The “number found by thinking” is just the number you multiply by to make that division leave zero."
 ],
 [
 "G32",
 28,
 33,
 "s",
-"Set the number thought of below the pairs of quotients. Multiply what is left of the divisor with the greater remainder by the number thought of, add the difference of the remainders, and divide by what is left of the divisor with the smaller remainder. Set the resulting quotient below the number thought of. Now multiply the quotient just above the number thought of by that number and add the last quotient, the one below it. Go on multiplying the one below by the one above it, over and over. When you have multiplied the one above by the one below, add to their product whatever number is last at that step. Go on multiplying the one below by the one above it like this, and add the last each time. When working up the creeper leaves only two numbers, the operation is finished: if you multiplied the one below by the one above, there would be no last number besides the multiplier to add."
+"Set the number found by thinking below the pairs of quotients. Multiply what is left of the divisor with the greater remainder by the number found by thinking, add the difference of the remainders, and divide by what is left of the divisor with the smaller remainder. Set the resulting quotient below the number found by thinking. Now multiply the quotient just above that number by it, and add the last quotient, the one below it. Go on multiplying the one below by the one above it, over and over. When you have multiplied the one above by the one below, add to their product whatever number is last at that step. Go on multiplying the one below by the one above it like this, and add the last each time. When working up the creeper leaves only two numbers, the operation is finished: if you multiplied the one below by the one above, there would be no last number besides the multiplier to add."
 ],
 [
 "G32",
@@ -7529,7 +7529,7 @@ null,
 43,
 49,
 "s",
-"The lower one is what remains of the divisor with the greater remainder, so use it to choose the number thought of. Take 2 as the number thought of and multiply that lower number by it. Add the product to 2, the difference between the remainders 5 and 3, and divide by 2, the upper remainder. Nothing is left over. The quotient is 2. Multiply the quotient of 1 above the number thought of by that number, 2, and add the last. You get 4. Multiply the 2 above that by 4 and add the last, 2. You get 10. Multiply the 1 above that by 10 and add the last, 4. That makes 14. Multiply the 1 above that by 14 and add the last, 10. The upper number is 24."
+"The lower one is what remains of the divisor with the greater remainder, so it is for this one that you find the number by thinking. Take 2 as the number, and multiply the lower one by it. Add the product to 2, the difference between the remainders 5 and 3, and divide by 2, the upper remainder. Nothing is left over. The quotient is 2. Multiply the quotient that stands above it, 1, by that number, 2, and add the last. You get 4. Multiply the 2 above that by 4 and add the last, 2. You get 10. Multiply the 1 above that by 10 and add the last, 4. That makes 14. Multiply the 1 above that by 14 and add the last, 10. The upper number is 24."
 ],
 [
 "G32",
@@ -7620,7 +7620,7 @@ null,
 104,
 105,
 "s",
-"Now where you can reduce the dividend and divisor, you can also do the grinding with the reduced numbers. That makes it easier to choose the number thought of and to do the rest, so we should show why reduction works too. Bhāskara too makes it a first step of grinding to reduce the dividend and divisor to a pair that cannot be reduced further:"
+"Now where you can reduce the dividend and divisor, you can also do the grinding with the reduced numbers. That makes it easier to find the number by thinking and to do the rest, so we should show why reduction works too. Bhāskara too makes it a first step of grinding to reduce the dividend and divisor to a pair that cannot be reduced further:"
 ],
 [
 "G32",
@@ -7977,28 +7977,28 @@ null,
 291,
 296,
 "s",
-"Multiply the remainder 129 by a number such that, after adding or subtracting the stated remainder, it equals some multiple of the remainder 149. The factor multiplying the smaller number, the dividend, is the number thought of. The factor multiplying the divisor to make it equal to the dividend with the remainder added is the quotient. As the rule says, “The number of times the divisor can be subtracted from the last part of the dividend is the quotient.” Multiply the corresponding day counts by the same factors as their respective remainders and add them. That is just what working back up the creeper does. If you multiply the remainder from the very first division of the divisor by the number thought of, multiply its quotient by that number too. For when the multiplier equals the first quotient, the first remainder itself is the remainder still to go. And if you multiply that remainder by some number, the multiplier for a remainder still to go of that size is the same multiple of the earlier multiplier. That is why both the remainder and the quotient are multiplied by the number thought of."
+"Multiply the remainder 129 by a number such that, after adding or subtracting the stated remainder, it equals some multiple of the remainder 149. The factor multiplying the smaller number, the dividend, is the number found by thinking. The factor multiplying the divisor to make it equal to the dividend with the remainder added is the quotient. As the rule says, “The number of times the divisor can be subtracted from the last part of the dividend is the quotient.” Multiply the corresponding day counts by the same factors as their respective remainders and add them. That is just what working back up the creeper does. If you multiply the remainder from the very first division of the divisor by the number found by thinking, multiply its quotient by that number too. For when the multiplier equals the first quotient, the first remainder itself is the remainder still to go. And if you multiply that remainder by some number, the multiplier for a remainder still to go of that size is the same multiple of the earlier multiplier. That is why both the remainder and the quotient are multiplied by the number found by thinking."
 ],
 [
 "G32",
 297,
 305,
 "s",
-"Divide that remainder, multiplied by the number thought of, by the dividend. The quotient tells you by how many days to increase the multiplier. What is left is the remainder still to go at that point. If instead you first take away the stated remainder and then divide by the dividend, and the division is exact, then just what you took away is the remainder still to go. The division takes away the dividend multiplied by the number of days given by the quotient. Since that amount is an elapsed remainder, the part you set aside is the remainder still to go. If you do not subtract the stated remainder, the quantity multiplied by the number thought of exceeds the other quantity, the elapsed remainder, by just that remainder. So the remainder still to go is greater by that much. If you do subtract the stated remainder, it is the result of the subtraction that divides exactly. The factor by which the dividend was multiplied to take that amount away is the quotient for the number thought of. Adding that many days increases the remainder by the corresponding amount, and it is the elapsed remainder that increases. So the remainder still to go must decrease instead."
+"Divide that remainder, multiplied by the number found by thinking, by the dividend. The quotient tells you by how many days to increase the multiplier. What is left is the remainder still to go at that point. If instead you first take away the stated remainder and then divide by the dividend, and the division is exact, then just what you took away is the remainder still to go. The division takes away the dividend multiplied by the number of days given by the quotient. Since that amount is an elapsed remainder, the part you set aside is the remainder still to go. If you do not subtract the stated remainder, the quantity multiplied by the number found by thinking exceeds the other quantity, the elapsed remainder, by just that remainder. So the remainder still to go is greater by that much. If you do subtract the stated remainder, it is the result of the subtraction that divides exactly. The factor by which the dividend was multiplied to take that amount away is the quotient for the number found by thinking. Adding that many days increases the remainder by the corresponding amount, and it is the elapsed remainder that increases. So the remainder still to go must decrease instead."
 ],
 [
 "G32",
 306,
 312,
 "s",
-"Suppose you neither subtract nor add the stated remainder, but just multiply the first remainder by the number thought of and divide by the dividend. Then, because of the excess in the remainder still to go, at a day count equal to the old quotient times the number thought of plus the quotient just found, there must be a shortfall equal to the remainder of that division. If the division is exact, the multiplier is the divisor itself, since there can be no exact division otherwise. Now multiply the first remainder by the number thought of or by any other number you like and divide by the dividend. If you take the remainder still to go in that division, that is how much the product falls short of the other quantity. The elapsed remainder is greater by just that amount. And since the multiplied dividend represents an elapsed remainder, there is just that much elapsed remainder on that day. Here too the multiplier is the sum of the earlier quotient multiplied by the number thought of and the quotient for the number thought of. At that multiplier, then, what is left is an elapsed remainder. So if you add some remainder, divide the adjusted remainder from the divisor, and work back up the creeper, the resulting day count has an elapsed remainder equal to what you added. If you take away some remainder and the dividend then divides the result exactly, the remainder still to go is greater by just that much, and that is the remainder you get. Adding and subtracting would thus be the other way around, since the instructions say to subtract an elapsed remainder and add a remainder still to go:"
+"Suppose you neither subtract nor add the stated remainder, but just multiply the first remainder by the number found by thinking and divide by the dividend. Then, because of the excess in the remainder still to go, at a day count equal to the old quotient times the number found by thinking plus the quotient just found, there must be a shortfall equal to the remainder of that division. If the division is exact, the multiplier is the divisor itself, since there can be no exact division otherwise. Now multiply the first remainder by the number found by thinking or by any other number you like and divide by the dividend. If you take the remainder still to go in that division, that is how much the product falls short of the other quantity. The elapsed remainder is greater by just that amount. And since the multiplied dividend represents an elapsed remainder, there is just that much elapsed remainder on that day. Here too the multiplier is the sum of the earlier quotient multiplied by the number found by thinking and the quotient for the number found by thinking. At that multiplier, then, what is left is an elapsed remainder. So if you add some remainder, divide the adjusted remainder from the divisor, and work back up the creeper, the resulting day count has an elapsed remainder equal to what you added. If you take away some remainder and the dividend then divides the result exactly, the remainder still to go is greater by just that much, and that is the remainder you get. Adding and subtracting would thus be the other way around, since the instructions say to subtract an elapsed remainder and add a remainder still to go:"
 ],
 [
 "G32",
 313,
 313,
 "v",
-"Work out what you can multiply this by so that, after taking away its remainder, it divides exactly. Put the number thought of that you have found in the creeper, and always put the quotient next in order below it."
+"Work out what you can multiply this by so that, after taking away its remainder, it divides exactly. Put the number that you have found by thinking in the creeper, and always put the quotient next in order below it."
 ],
 [
 "G32",
@@ -8033,7 +8033,7 @@ null,
 318,
 323,
 "s",
-"Suppose that after just one division it is still the original dividend that stands above. Multiply it by some number and divide by the divisor’s remainder. If what is left is an elapsed remainder, find the corresponding day count by adding to the product of the first and second quotients the number you used in place of the number thought of to multiply the dividend. That gives the day count. Put the quotient for the number thought of below the earlier quotient. Put the number that serves as the number thought of below that, since it is to be added to the product of the quotients. If, when applying “Multiply the one below by the one above it and add the last,” you put that quotient at the very bottom and the dividend’s multiplier above it, multiplying the next-to-last entry by the one above it will not give the number you want. The reasoning just given shows that here too it is the dividend’s own multiplier that must be added to the product of the quotients. So set down the number thought of and its quotient in the reverse of the order Bhāskara gives."
+"Suppose that after just one division it is still the original dividend that stands above. Multiply it by some number and divide by the divisor’s remainder. If what is left is an elapsed remainder, find the corresponding day count by adding to the product of the first and second quotients the number you used in place of the number found by thinking to multiply the dividend. That gives the day count. Put the quotient for the number found by thinking below the earlier quotient. Put the number that serves as the number found by thinking below that, since it is to be added to the product of the quotients. If, when applying “Multiply the one below by the one above it and add the last,” you put that quotient at the very bottom and the dividend’s multiplier above it, multiplying the next-to-last entry by the one above it will not give the number you want. The reasoning just given shows that here too it is the dividend’s own multiplier that must be added to the product of the quotients. So set down the number found by thinking and its quotient in the reverse of the order Bhāskara gives."
 ],
 [
 "G32",
@@ -8047,14 +8047,14 @@ null,
 333,
 341,
 "s",
-"The factor by which the first remainder is multiplied gives the corresponding quotient when you multiply 1 by it. And when the dividend is divided by the first remainder, the first remainder is multiplied by the resulting quotient: the quotient is precisely the factor by which you multiply the divisor to subtract it. So the first quotient is taken as many times as the second quotient. At a multiplier equal to the product of the two quotients, the remainder still to go is just the first remainder multiplied by the second quotient. But the multiplier is greater than the product of the quotients by as many days as the number by which you multiply the dividend before dividing it. The remainder is increased by that multiple of the dividend and decreased by the first remainder multiplied by the second quotient. So the difference between those two is the remainder there. That difference is itself part of the dividend multiplied by the number thought of. For when you multiply the dividend by the number thought of and divide by the first remainder, you get a quotient and a remainder, and the remainder is a part of the number being divided. Since the dividend multiplied by the number thought of is greater than the first remainder multiplied by the second quotient, what remains is an elapsed remainder. So you can choose the number thought of at the second division itself. There is no rule that you first have to divide and then multiply only what is left by the number thought of."
+"The factor by which the first remainder is multiplied gives the corresponding quotient when you multiply 1 by it. And when the dividend is divided by the first remainder, the first remainder is multiplied by the resulting quotient: the quotient is precisely the factor by which you multiply the divisor to subtract it. So the first quotient is taken as many times as the second quotient. At a multiplier equal to the product of the two quotients, the remainder still to go is just the first remainder multiplied by the second quotient. But the multiplier is greater than the product of the quotients by as many days as the number by which you multiply the dividend before dividing it. The remainder is increased by that multiple of the dividend and decreased by the first remainder multiplied by the second quotient. So the difference between those two is the remainder there. That difference is itself part of the dividend multiplied by the number found by thinking. For when you multiply the dividend by the number found by thinking and divide by the first remainder, you get a quotient and a remainder, and the remainder is a part of the number being divided. Since the dividend multiplied by the number found by thinking is greater than the first remainder multiplied by the second quotient, what remains is an elapsed remainder. So you can find the number by thinking at the second division itself. There is no rule that you first have to divide and then multiply only what is left by the number found by thinking."
 ],
 [
 "G32",
 342,
 348,
 "s",
-"The dividend itself, then, is the second place to choose the number thought of, and the dividend’s remainder is the third. As you move the choice farther along, you have to consider what changes in the way you work back up the creeper and in the rest of the procedure. We have explained the principle of multiplying the first remainder by the number thought of. Before going on to explain the choice at the remainder left when the first remainder divides the dividend, we must show what changes from the earlier operation if you multiply the dividend itself by the number thought of and divide by the first remainder. So we turn now to the reasoning for that earlier operation. Without adding or subtracting an additive, let us work out just the day count for the remainder as it comes out. Then the multiplier will not really be called a number thought of, since it does not have to be found by deliberation. Start with just this, then: multiply the dividend by any number you like and divide by the first remainder from the divisor. If what is left is the amount of the remainder of the revolution or the like, what is the day count? That alone will make the reasoning for working back up the creeper clear, for you cannot come to know different things all at once. After all, it is a sign of the mind that acts of knowing do not arise simultaneously. So let the question of why we add or subtract a remainder wait."
+"The dividend itself, then, is the second place where you can find the number by thinking, and the dividend’s remainder is the third. As you move that place farther along, you have to consider what changes in the way you work back up the creeper and in the rest of the procedure. We have explained the principle of multiplying the first remainder by the number found by thinking. Before going on to explain how the number is found by thinking at the remainder left when the first remainder divides the dividend, we must show what changes from the earlier operation if you multiply the dividend itself by the number found by thinking and divide by the first remainder. So we turn now to the reasoning for that earlier operation. Without adding or subtracting an additive, let us work out just the day count for the remainder as it comes out. Then the multiplier does not even get the name “number found by thinking,” since no thinking is needed to find it. Start with just this, then: multiply the dividend by any number you like and divide by the first remainder from the divisor. If what is left is the amount of the remainder of the revolution or the like, what is the day count? That alone will make the reasoning for working back up the creeper clear, for you cannot come to know different things all at once. After all, it is a sign of the mind that acts of knowing do not arise simultaneously. So let the question of why we add or subtract a remainder wait."
 ],
 [
 null,
@@ -8075,21 +8075,21 @@ null,
 357,
 365,
 "s",
-"To find the multiplier, which is the day count for that elapsed remainder, add together the product of the two quotients and the dividend’s multiplier. It takes just as many days as the dividend’s multiplier to build up an increase equal to that multiple of the dividend, since the day count is multiplied by the dividend. So each day the increase is just the dividend. The decrease you take from that accumulation for each year is the first remainder from the division. That is the remainder still to go for a day count equal to the first quotient. Take that quotient as many times as you take the remainder before subtracting it from the other quantity. At a day count equal to that product, the remainder still to go is just the first remainder times the second quotient. Since it is a remainder still to go, it counts as a decrease, and you subtract it from the dividend multiplied by the chosen number. So you add just those days to the product of the quotients, without multiplying them by anything. Thus the chosen multiplier of the dividend, which serves in place of the number thought of, is simply added to the product of the quotients. For the day count given by the product plus that number has the second remainder itself as its elapsed remainder."
+"To find the multiplier, which is the day count for that elapsed remainder, add together the product of the two quotients and the dividend’s multiplier. It takes just as many days as the dividend’s multiplier to build up an increase equal to that multiple of the dividend, since the day count is multiplied by the dividend. So each day the increase is just the dividend. The decrease you take from that accumulation for each year is the first remainder from the division. That is the remainder still to go for a day count equal to the first quotient. Take that quotient as many times as you take the remainder before subtracting it from the other quantity. At a day count equal to that product, the remainder still to go is just the first remainder times the second quotient. Since it is a remainder still to go, it counts as a decrease, and you subtract it from the dividend multiplied by the chosen number. So you add just those days to the product of the quotients, without multiplying them by anything. Thus the chosen multiplier of the dividend, which serves in place of the number found by thinking, is simply added to the product of the quotients. For the day count given by the product plus that number has the second remainder itself as its elapsed remainder."
 ],
 [
 "G32",
 366,
 371,
 "s",
-"So put the dividend’s multiplier at the very bottom: it is to be added to the product of the quotients, not used to multiply another number. It is only “the last” that is said to be added, in “Multiply the one below by the one above it and add the last.” The multiplier has to be added to the product of the first and second quotients, one standing above the other. So put the number that serves as the number thought of below its quotient. Of two remainders, then, when the larger is multiplied by the number thought of and divided by the smaller, put the quotient for the number thought of immediately below the previous quotient. Put the number thought of below that. Once you work back up the creeper as instructed, at the day count equal to the resulting multiplier the remainder still to go is just the remainder from the second division. The rule applies to this too, since all it says is “Divide what is left and the other by each other in turn. Multiply by the number thought of.”"
+"So put the dividend’s multiplier at the very bottom: it is to be added to the product of the quotients, not used to multiply another number. It is only “the last” that is said to be added, in “Multiply the one below by the one above it and add the last.” The multiplier has to be added to the product of the first and second quotients, one standing above the other. So put the number that serves as the number found by thinking below its quotient. Of two remainders, then, when the larger is multiplied by the number found by thinking and divided by the smaller, put the quotient for the number found by thinking immediately below the previous quotient. Put the number found by thinking below that. Once you work back up the creeper as instructed, at the day count equal to the resulting multiplier the remainder still to go is just the remainder from the second division. The rule applies to this too, since all it says is “Divide what is left and the other by each other in turn. Multiply by the number found by thinking.”"
 ],
 [
 "G32",
 372,
 378,
 "s",
-"There is nothing in those words to indicate that you must multiply by the number thought of after the divisions in turn. All they say is that whenever you divide, the two numbers must take turns. They do not rule out including the multiplication by the number thought of in the divisions themselves. That is, they do not say you must not multiply by the number thought of before doing the second division. Besides, if you divide first and then multiply the smaller remainder by the number thought of, you divide that same entry again. That would make the divisions uneven. The entry in the divisor’s place would be divided just once, but the entry in the dividend’s place would be divided twice. They would no longer be taking turns, and it would be the entry in the dividend’s place that lost out. So the wording is more straightforward if you choose the number thought of before the second division."
+"There is nothing in those words to indicate that you must multiply by the number found by thinking after the divisions in turn. All they say is that whenever you divide, the two numbers must take turns. They do not rule out including the multiplication by the number found by thinking in the divisions themselves. That is, they do not say you must not multiply by the number found by thinking before doing the second division. Besides, if you divide first and then multiply the smaller remainder by the number found by thinking, you divide that same entry again. That would make the divisions uneven. The entry in the divisor’s place would be divided just once, but the entry in the dividend’s place would be divided twice. They would no longer be taking turns, and it would be the entry in the dividend’s place that lost out. So the wording is more straightforward if you find the number by thinking before the second division."
 ],
 [
 null,
@@ -8103,28 +8103,28 @@ null,
 379,
 388,
 "s",
-"But it is easier to find the number thought of once that dividend, too, has been divided by the divisor’s remainder. It makes no difference if you multiply by that same number beforehand. All that choosing the number thought of is meant to do is make the division exact after the stated remainder has been subtracted from the remainder multiplied by it. That works even if you multiply the whole dividend by the same number. For the part other than the remainder has already been divided exactly, and any multiple of that part will also divide exactly by the same remainder from the divisor. The only difference is that the quotient for that part is now the earlier quotient times the number thought of. The part divided out of the remainder on the dividend side consists entirely of repetitions of the divisor’s remainder. Only the leftover part is smaller than the divisor’s remainder and does not fit it exactly. The part divided out does fit. Any multiple of that part is just a sum of copies of it. If each copy fits, their sum must fit too. So whether you use the number thought of chosen for the remainder to multiply just that remainder or the entire dividend, the difference consists only of copies of the part divided out before multiplication, and it can always be divided exactly. If adding or subtracting the desired remainder makes the multiplied leftover part divide exactly, then you can divide the whole dividend exactly too, after multiplying it by that same number thought of and making the desired correction."
+"But it is easier to find the number by thinking once that dividend, too, has been divided by the divisor’s remainder. It makes no difference if you multiply by that same number beforehand. All that finding the number by thinking is meant to do is make the division exact after the stated remainder has been subtracted from the remainder multiplied by it. That works even if you multiply the whole dividend by the same number. For the part other than the remainder has already been divided exactly, and any multiple of that part will also divide exactly by the same remainder from the divisor. The only difference is that the quotient for that part is now the earlier quotient times the number found by thinking. The part divided out of the remainder on the dividend side consists entirely of repetitions of the divisor’s remainder. Only the leftover part is smaller than the divisor’s remainder and does not fit it exactly. The part divided out does fit. Any multiple of that part is just a sum of copies of it. If each copy fits, their sum must fit too. So whether you multiply just that remainder by the number that was found for it by thinking, or the entire dividend, the difference consists only of copies of the part divided out before multiplication, and it can always be divided exactly. If adding or subtracting the desired remainder makes the multiplied leftover part divide exactly, then you can divide the whole dividend exactly too, after multiplying it by that same number found by thinking and making the desired correction."
 ],
 [
 "G32",
 389,
 396,
 "s",
-"For the part of the dividend equal to the divisor’s remainder times the second quotient divides exactly. The part equal to what was left over also divides exactly once it has been multiplied by the number thought of and corrected by the remainder. There is no third part, and neither part is short of its full amount. So the whole dividend, multiplied by the number thought of and corrected by the desired remainder, leaves a quantity made up of those two parts and divides exactly. Either way you get the multiplier you want. Here put the number thought of itself in the quotient’s place below the two quotients, and put its quotient below it. For here the number thought of multiplies the product of the two quotients, while its quotient multiplies only the first quotient. Multiplying the first quotient by the second quotient times the number thought of gives the same result as multiplying the product of the two quotients by the number thought of. So you can multiply the second quotient above the number thought of by that number, then use the product to multiply the first quotient at the very top. It is the first quotient itself that has to be multiplied by the quotient for the number thought of. Add the quotient for the number thought of to the product of the number thought of and the second quotient, which is the multiplier of the first quotient. When you multiply the first quotient by that sum, you get the earlier product of the quotients times the number thought of, together with the first quotient times the quotient for the number thought of. The sum of these products is the multiplier we are looking for here."
+"For the part of the dividend equal to the divisor’s remainder times the second quotient divides exactly. The part equal to what was left over also divides exactly once it has been multiplied by the number found by thinking and corrected by the remainder. There is no third part, and neither part is short of its full amount. So the whole dividend, multiplied by the number found by thinking and corrected by the desired remainder, leaves a quantity made up of those two parts and divides exactly. Either way you get the multiplier you want. Here put the number found by thinking itself in the quotient’s place below the two quotients, and put its quotient below it. For here the number found by thinking multiplies the product of the two quotients, while its quotient multiplies only the first quotient. Multiplying the first quotient by the second quotient times the number found by thinking gives the same result as multiplying the product of the two quotients by the number found by thinking. So you can multiply the second quotient, which stands above the number found by thinking, by that number, then use the product to multiply the first quotient at the very top. It is the first quotient itself that has to be multiplied by the quotient for the number found by thinking. Add the quotient for the number found by thinking to the product of the number found by thinking and the second quotient, which is the multiplier of the first quotient. When you multiply the first quotient by that sum, you get the earlier product of the quotients times the number found by thinking, together with the first quotient times the quotient for the number found by thinking. The sum of these products is the multiplier we are looking for here."
 ],
 [
 "G32",
 397,
 404,
 "s",
-"How is that the multiplier there? Here is why. We have already shown that when the remainder to be added equals what was left from dividing the divisor by the dividend, the quotient of that division is itself the multiplier. And we have shown that when you divide the dividend by that remainder, the multiplier for an elapsed remainder equal to the new remainder of the dividend is the product of the two quotients plus 1. Since you divide the dividend alone there, the number thought of is 1. It is that very 1, in the place of the number thought of, that is added after multiplying the lower entry by the upper one. The instruction is to put the quotient above and the number thought of below. So the 1 comes last and is to be added to the product of the two quotients, one above the other. Thus when the remainder to be subtracted equals the second remainder, the multiplier is the product of the quotients plus 1."
+"How is that the multiplier there? Here is why. We have already shown that when the remainder to be added equals what was left from dividing the divisor by the dividend, the quotient of that division is itself the multiplier. And we have shown that when you divide the dividend by that remainder, the multiplier for an elapsed remainder equal to the new remainder of the dividend is the product of the two quotients plus 1. Since you divide the dividend alone there, the number found by thinking is 1. It is that very 1, in the place of the number found by thinking, that is added after multiplying the lower entry by the upper one. The instruction is to put the quotient above and the number found by thinking below. So the 1 comes last and is to be added to the product of the two quotients, one above the other. Thus when the remainder to be subtracted equals the second remainder, the multiplier is the product of the quotients plus 1."
 ],
 [
 "G32",
 405,
 408,
 "s",
-"But the desired remainder may be some other number. There is no rule that the questioner must specify one of the remainders that arise when the dividend and the divisor are divided in turn. So to find the day count belonging to the stated remainder, multiply one of the remainders from the divisions by the number thought of, make the correction for the stated remainder, and divide exactly. Merely changing the value of the remainder does not change the way you work back up the creeper or the reasoning behind it. So you can show the reasoning for working back up the creeper and the rest with any remainder you choose."
+"But the desired remainder may be some other number. There is no rule that the questioner must specify one of the remainders that arise when the dividend and the divisor are divided in turn. So to find the day count belonging to the stated remainder, multiply one of the remainders from the divisions by the number found by thinking, make the correction for the stated remainder, and divide exactly. Merely changing the value of the remainder does not change the way you work back up the creeper or the reasoning behind it. So you can show the reasoning for working back up the creeper and the rest with any remainder you choose."
 ],
 [
 null,
@@ -8138,7 +8138,7 @@ null,
 409,
 416,
 "s",
-"Here too, when the dividend and divisor are divided in turn, the remainder from the dividend is 129. Let us first show the reasoning with 109 as the remainder to be subtracted. The number thought of is 2 and the quotient is 1. We have shown that when the second remainder itself, 129, is the remainder to be subtracted, the multiplier is the product of the quotients plus 1. If you double that remainder, you double the multiplier. So the earlier multiplier times the number thought of is the multiplier for a remainder of twice 129. But the remainder we want is 149 less than that. Find the day count with a remainder still to go of just the amount we need to take away, and add that count to the multiplier already multiplied by the number thought of. That gives what we want. Because that much is still to go, you have to give up that part of the multiplied remainder to make up the quotient. Take it away and the desired remainder is left. Since we want a remainder smaller by that much, subtracting the desired remainder also lets the division come out exactly. Thus, when you subtract the desired remainder from the second remainder multiplied by the number thought of, what is left equals the first remainder, the one in the divisor’s place. Divide by it and the quotient is 1."
+"Here too, when the dividend and divisor are divided in turn, the remainder from the dividend is 129. Let us first show the reasoning with 109 as the remainder to be subtracted. The number found by thinking is 2 and the quotient is 1. We have shown that when the second remainder itself, 129, is the remainder to be subtracted, the multiplier is the product of the quotients plus 1. If you double that remainder, you double the multiplier. So the earlier multiplier times the number found by thinking is the multiplier for a remainder of twice 129. But the remainder we want is 149 less than that. Find the day count with a remainder still to go of just the amount we need to take away, and add that count to the multiplier already multiplied by the number found by thinking. That gives what we want. Because that much is still to go, you have to give up that part of the multiplied remainder to make up the quotient. Take it away and the desired remainder is left. Since we want a remainder smaller by that much, subtracting the desired remainder also lets the division come out exactly. Thus, when you subtract the desired remainder from the second remainder multiplied by the number found by thinking, what is left equals the first remainder, the one in the divisor’s place. Divide by it and the quotient is 1."
 ],
 [
 "G32",
@@ -8152,7 +8152,7 @@ null,
 421,
 429,
 "s",
-"In other cases too, the multiplier is the sum of two quantities: the product of the two quotients plus 1, multiplied by the number thought of, and the first quotient multiplied by the quotient for the number thought of. Now suppose you are to multiply the product of the two earlier quotients with 1 added by the number thought of. If you separate off the 1 and multiply the product alone, you have to add back the number thought of itself. For the separated 1, when multiplied by the number thought of, equals that number, and the other part as multiplied falls short by exactly that much. Adding the number thought of makes up that part. The other part, though, is the first quotient times the quotient for the number thought of. To get it, you have to multiply the first quotient by that quotient. But if you multiply the first quotient at the top by the product of the number thought of and the second quotient with the quotient for the number thought of added, you get both parts. That multiplication is already included, then, and need not be done separately. So multiply the quotient above the number thought of by that number, add the quotient for the number thought of, and use the result to multiply the quotient above. This gives the multiplier you want. That is why the quotient for the number thought of must go below it, so that the quotient comes last. For it is only the last entry that you add to the product of the next-to-last and the entry above it. And here the quotient for the number thought of is to be added to the second quotient times the number thought of. This is always the order of the quotient entries when you multiply the smaller remainder by the number thought of. When you multiply the larger, the order is reversed."
+"In other cases too, the multiplier is the sum of two quantities: the product of the two quotients plus 1, multiplied by the number found by thinking, and the first quotient multiplied by the quotient for the number found by thinking. Now suppose that the product of the two earlier quotients, with 1 added, is to be multiplied by the number found by thinking. If you separate off the 1 and multiply the product alone, you have to add back the number found by thinking itself. For the separated 1, when multiplied by the number found by thinking, equals that number, and the other part as multiplied falls short by exactly that much. Adding the number found by thinking makes up that part. The other part, though, is the first quotient times the quotient for the number found by thinking. To get it, you have to multiply the first quotient by that quotient. But if you multiply the first quotient at the top by the product of the number found by thinking and the second quotient with the quotient for the number found by thinking added, you get both parts. That multiplication is already included, then, and need not be done separately. So take the quotient above the number found by thinking, multiply it by that number, add the quotient for the number found by thinking, and use the result to multiply the quotient above. This gives the multiplier you want. That is why the quotient for the number found by thinking must go below it, so that the quotient comes last. For it is only the last entry that you add to the product of the next-to-last and the entry above it. And here the quotient for the number found by thinking is to be added to the second quotient times the number found by thinking. This is always the order of the quotient entries when you multiply the smaller remainder by the number found by thinking. When you multiply the larger, the order is reversed."
 ],
 [
 null,
@@ -8166,28 +8166,28 @@ null,
 430,
 434,
 "s",
-"The principle shown for dividing in turn is the same one you apply however often you repeat the divisions. The very same reasoning shows why you reverse addition and subtraction at an odd place. It also shows what changes according to whether the smaller or the larger of the two remainders is multiplied by the number thought of. So the principle used at the first exchange is the one to apply at each exchange thereafter. The instruction to divide in turn covers this whole set of principles. In every case trim the multiplier by the divisor and the quotient by the dividend, both to lighten the calculation and to discard the extra cycles that have been included."
+"The principle shown for dividing in turn is the same one you apply however often you repeat the divisions. The very same reasoning shows why you reverse addition and subtraction at an odd place. It also shows what changes according to whether the smaller or the larger of the two remainders is multiplied by the number found by thinking. So the principle used at the first exchange is the one to apply at each exchange thereafter. The instruction to divide in turn covers this whole set of principles. In every case trim the multiplier by the divisor and the quotient by the dividend, both to lighten the calculation and to discard the extra cycles that have been included."
 ],
 [
 "G32",
 435,
 440,
 "s",
-"Thus, by using the number thought of for the pair of remainders as a multiplier, working back up the creeper, and trimming, you obtain the number thought of you would otherwise have had to find for the dividend and divisor as they stood before any division, and its quotient. If that number occurs to you at the start, you do not have to divide or do any of the rest. It is only because it does not come to mind that you divide in turn and go through the rest. Even after you have divided in turn, it is only if the number thought of for the two remainders still does not come to mind that you divide in turn again. The number thought of that would come to mind at the first pair of remainders can itself be obtained by working back up the creeper just as far as that place. Then trim by the dividend and divisor remainders at that place to get the quotient and the number thought of that belong there."
+"Thus, by using the number found by thinking for the pair of remainders as a multiplier, working back up the creeper, and trimming, you obtain the number you would otherwise have had to find by thinking for the dividend and divisor as they stood before any division, and its quotient. If that number occurs to you at the start, you do not have to divide or do any of the rest. It is only because it does not come to mind that you divide in turn and go through the rest. Even after you have divided in turn, it is only if the number for the two remainders still does not come to mind that you divide in turn again. The number that would come to mind at the first pair of remainders can itself be obtained by working back up the creeper just as far as that place. Then trim by the dividend and divisor remainders at that place to get the quotient and the number found by thinking that belong there."
 ],
 [
 "G32",
 441,
 443,
 "s",
-"If you do no trimming along the way, the two results are large when you work back up the entire creeper and trim at the end. The principle is the same throughout, so the multiplier in grinding without remainders follows from just this much of the rule: “Divide what is left and the other by each other in turn. Multiply by the number thought of, and add this to the difference of the remainders. Multiply the one below by the one above it and add the last. Divide by the divisor with the smaller remainder,” and take “what is left.” That is all there is to the grinding itself."
+"If you do no trimming along the way, the two results are large when you work back up the entire creeper and trim at the end. The principle is the same throughout, so the multiplier in grinding without remainders follows from just this much of the rule: “Divide what is left and the other by each other in turn. Multiply by the number found by thinking, and add this to the difference of the remainders. Multiply the one below by the one above it and add the last. Divide by the divisor with the smaller remainder,” and take “what is left.” That is all there is to the grinding itself."
 ],
 [
 "G32",
 444,
 444,
 "v",
-"The grinding is clear now, lit by the rays of Āryabhaṭa and Bhāskara. At any place you can choose the number thought of and its quotient in many ways, trimming it down again and again."
+"The grinding is clear now, lit by the rays of Āryabhaṭa and Bhāskara. At any place you can find the number by thinking, and its quotient, in many ways, trimming it down again and again."
 ],
 [
 "G32",

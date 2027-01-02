@@ -21,8 +21,8 @@ G17|The arrows of a circle|वृत्तशरसंवर्गः
 G18|Two circles that overlap|ग्राससम्पातशरौ
 G19|The sum of a series|श्रेढीगणितम्
 G20|The number of terms|गच्छानयनम्
-G21|The pile|चितिघनः
-G22|The piles of squares and of cubes|वर्गचितिघनो घनचितिघनश्च
+G21|The solid pile|चितिघनः
+G22|The solid piles of squares and of cubes|वर्गचितिघनो घनचितिघनश्च
 G23|A product from squares|संवर्गानयनम्
 G24|Two factors from their product and their difference|गुणकारद्वयानयनम्
 G25|Interest on interest|मूलफलानयनम्
